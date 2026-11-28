@@ -14,25 +14,25 @@ const FOTMOB_OYUNCU_DATA = {
     { oyuncu: "Gionnaitis", takim: "Kasımpaşa", deger: "%76,9", fiyat: "4.5M" }
   ],
   "90 Dakikada Yenilen Gol": [
-    { oyuncu: "Moldovan", takim: "Eyüpspor", deger: "2,5", fiyat: "4M" },
-    { oyuncu: "Okan", takim: "Samsunspor", deger: "2,4", fiyat: "4.5M" },
-    { oyuncu: "Felipe", takim: "Çorum FK", deger: "1,9", fiyat: "4M" },
-    { oyuncu: "İrfan", takim: "Gençlerbirliği", deger: "1,8", fiyat: "4.5M" },
-    { oyuncu: "Victor", takim: "Alanyaspor", deger: "1,7", fiyat: "4.5M" }
+    { oyuncu: "Emre", takim: "Eyüpspor", deger: "2,67", fiyat: "4M" },
+    { oyuncu: "Felipe", takim: "Çorum FK", deger: "2,08", fiyat: "4M" },
+    { oyuncu: "Bilal", takim: "Samsunspor", deger: "2,0", fiyat: "4M" },
+    { oyuncu: "İrfan", takim: "Gençlerbirliği", deger: "1,85", fiyat: "4.5M" },
+    { oyuncu: "Victor", takim: "Alanyaspor", deger: "1,69", fiyat: "4.5M" }
   ],
   "90 Dakikada xG (Beklenen Gol)": [
     { oyuncu: "Osimhen", takim: "Galatasaray", deger: "1,19", fiyat: "12M" },
     { oyuncu: "Vlahovic", takim: "Beşiktaş", deger: "0,90", fiyat: "10M" },
     { oyuncu: "Efkan", takim: "Göztepe", deger: "0,88", fiyat: "5M" },
     { oyuncu: "Vedat", takim: "Fenerbahçe", deger: "0,78", fiyat: "9M" },
-    { oyuncu: "Orban", takim: "Amed SF", deger: "0,75", fiyat: "6M" }
+    { oyuncu: "Orban", takim: "Amed SF", deger: "0,77", fiyat: "6M" }
   ],
   "90 Dakikada xA (Beklenen Asist)": [
-    { oyuncu: "Dompe", takim: "Konyaspor", deger: "0,44", fiyat: "5M" },
+    { oyuncu: "Dompe", takim: "Konyaspor", deger: "0,42", fiyat: "5M" },
     { oyuncu: "Sara", takim: "Galatasaray", deger: "0,42", fiyat: "7M" },
     { oyuncu: "Kerem", takim: "Fenerbahçe", deger: "0,40", fiyat: "8.5M" },
-    { oyuncu: "Hajradinovic", takim: "Kasımpaşa", deger: "0,40", fiyat: "5.5M" },
-    { oyuncu: "Sebahattin", takim: "Gaziantep FK", deger: "0,40", fiyat: "4M" }
+    { oyuncu: "Sebahattin", takim: "Gaziantep FK", deger: "0,40", fiyat: "4M" },
+    { oyuncu: "Hajradinovic", takim: "Kasımpaşa", deger: "0,39", fiyat: "5.5M" }
   ]
 };
 
@@ -159,7 +159,7 @@ export default function OyuncularIstatistikSayfasi() {
           istatistikler["90 Dakikada Yenilen Gol"], 
           "🥅", 
           "ist-yenilentop",
-          "Maç başına kalesinde en çok gol gören veya kalesini gole kapatmakta zorlanan savunma hatlarının güncel analizi, kadro mühendisliği süreçlerinizde savunma zafiyeti yaşayan ekipleri belirlemek için titizlikle incelenmelidir. Maç başına 3,2 gol yeme istatistikli olan Deniz ile 3,1 istatistikli Luka artık as oyuncu olmadıkları için listeden silinmiştir; Fofana ve Tobiasz sırasıyla listenin devamında yer alıyor."
+          "Maç başına kalesinde en çok gol gören veya kalesini gole kapatmakta zorlanan savunma hatlarının güncel analizi, kadro mühendisliği süreçlerinizde savunma zafiyeti yaşayan ekipleri belirlemek için titizlikle incelenmelidir. Parantez içinde isimleri ve istatistikleri yazılan kaleciler kadro dışı veya yedek oldukları için listeye dahil edilmemiştir. (Luka 3.1, Deniz D. 3.0, Deniz E. 2.6, Okan 2.4, Moldovan 2.4, Fofana 1.5). Tobiasz ve Uğurcan maç başına en çok gol yiyen altıncı ve yedinci kaleci."
         )}
 
         {/* 🎯 DİĞER İKİ İSTATİSTİK KUTUSU (Ofans Departmanı) */}
