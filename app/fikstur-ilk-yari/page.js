@@ -152,7 +152,7 @@ const DATA = {
     "Samsunspor 3-1 Gençlerbirliği | Cumartesi 16:00",
     "Gaziantep FK 1-2 Amed SF | Cumartesi 19:00",
     "Çorum FK 0-1 Kocaelispor | Pazar 13:30",
-    "Eyüpspor 1-4 Başakşehir | Pazar 16:00",
+    "Eyüpspor 1-5 Başakşehir | Pazar 16:00",
     "Fenerbahçe-Erzurumspor | Pazar 19:00",
     "Göztepe-Trabzonspor | Pazartesi 19:00",
     "Beşiktaş-Galatasaray | Pazartesi 21:00"

@@ -11,7 +11,7 @@ const PUAN_DATA = [
   { sira: 2, takim: "Trabzonspor", o: 12, g: 9, b: 1, m: 2, ag: 27, yg: 8, av: 19, p: 28 },
   { sira: 3, takim: "Amed SF", o: 13, g: 8, b: 2, m: 3, ag: 30, yg: 18, av: 12, p: 26 },
   { sira: 4, takim: "Beşiktaş", o: 12, g: 8, b: 1, m: 3, ag: 27, yg: 14, av: 13, p: 25 },
-  { sira: 5, takim: "Başakşehir", o: 13, g: 7, b: 2, m: 4, ag: 27, yg: 20, av: 7, p: 23 }, // 🟢 3 puan ve +2 averaj eklendi, 8. sıradan 5. sıraya yükseldi (Atılan gol fazlasıyla Kasımpaşa'nın önünde).
+  { sira: 5, takim: "Başakşehir", o: 13, g: 7, b: 2, m: 4, ag: 28, yg: 20, av: 8, p: 23 }, // 🟢 3 puan ve +2 averaj eklendi, 8. sıradan 5. sıraya yükseldi (Atılan gol fazlasıyla Kasımpaşa'nın önünde).
   { sira: 6, takim: "Kasımpaşa", o: 13, g: 6, b: 5, m: 2, ag: 21, yg: 15, av: 6, p: 23 }, // 🔻 6. sıraya geriledi.
   { sira: 7, takim: "Kocaelispor", o: 13, g: 7, b: 2, m: 4, ag: 16, yg: 11, av: 5, p: 23 }, // 🔻 7. sıraya geriledi.
   { sira: 8, takim: "Fenerbahçe", o: 12, g: 6, b: 2, m: 4, ag: 31, yg: 12, av: 19, p: 20 }, // 🔻 8. sıraya geriledi.
@@ -24,7 +24,7 @@ const PUAN_DATA = [
   { sira: 15, takim: "Konyaspor", o: 13, g: 3, b: 2, m: 8, ag: 10, yg: 19, av: -9, p: 11 },
   { sira: 16, takim: "Samsunspor", o: 13, g: 3, b: 1, m: 9, ag: 15, yg: 29, av: -14, p: 10 },
   { sira: 17, takim: "Gaziantep FK", o: 13, g: 2, b: 2, m: 9, ag: 10, yg: 22, av: -12, p: 8 },
-  { sira: 18, takim: "Eyüpspor", o: 13, g: 1, b: 0, m: 12, ag: 4, yg: 35, av: -31, p: 3 } // 🟡 Mağlubiyet ve -2 averaj işlendi, sırası değişmedi.
+  { sira: 18, takim: "Eyüpspor", o: 13, g: 1, b: 0, m: 12, ag: 4, yg: 36, av: -32, p: 3 } // 🟡 Mağlubiyet ve -2 averaj işlendi, sırası değişmedi.
 ];
 
 
