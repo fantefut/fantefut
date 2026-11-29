@@ -14,11 +14,11 @@ const SUPER_LIG_TAKIMLARI = [
 const IC_DIS_SAHA_VERILERI = {
   "Alanyaspor": { icSaha: "GBBMMM", disSaha: "BMGGMMM" }, 
   "Amed Sportif Faaliyetler": { icSaha: "GGGGGGM", disSaha: "MBBGMG" }, 
-  "Başakşehir": { icSaha: "GBMGGGG", disSaha: "MMBMG" }, 
+  "Başakşehir": { icSaha: "GBMGGGG", disSaha: "MMBMGG" }, 
   "Beşiktaş": { icSaha: "GGGGGG", disSaha: "MGMMBG" }, 
   "Çorum FK": { icSaha: "MGMGMM", disSaha: "BMGGMGM" }, 
   "Erzurumspor FK": { icSaha: "MGGGMM", disSaha: "MBMBGM" }, 
-  "Eyüpspor": { icSaha: "MGMMMM", disSaha: "MMMMMM" }, 
+  "Eyüpspor": { icSaha: "MGMMMMM", disSaha: "MMMMMM" }, 
   "Fenerbahçe": { icSaha: "GMGGM", disSaha: "MGBGMGB" }, 
   "Galatasaray": { icSaha: "BGGGGGG", disSaha: "GGMGG" }, 
   "Gaziantep FK": { icSaha: "BMBMMMM", disSaha: "GGMMMM" }, 
