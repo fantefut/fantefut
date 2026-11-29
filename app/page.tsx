@@ -14,8 +14,8 @@ const SUPER_LIG_TAKIMLARI = [
 
 const ILK_OYUNCULAR = {
   "Alanyaspor": "", "Amed Sportif Faaliyetler": "Ballet - Cezalı - Kırmızı kart - 14. hafta\nDellova - Sakat - Belli değil - Aralık ayı\nKrasniqi - Şüpheli - Darbe - Belli değil\nAli Turap - Şüpheli - Belli değil - Belli değil\nDiagne - Ayrıldı - Bilinmiyor - Fesih", "Başakşehir": "Emin - Sakat - Ameliyat - Sezon sonu\nOperi - Sakat - Ameliyat - Mart ayı\nYusuf - Sakat - Menisküs - Aralık sonu\nFayzullayev - Şüpheli - Belli değil - Belli değil\nBa - Şüpheli - Belli değil - Belli değil", "Beşiktaş": "", "Çorum FK": "Diabate - Cezalı - Sarı kart - 15. hafta\nCengiz - Şüpheli - Belli değil - Belli değil\nBerat - Sakat - Adale - Ocak ayı\nSmolcic - Sakat - Adale - Belli değil\nGökhan - Sakat - Adale - Belli değil", 
-  "Erzurumspor FK": "Orhan - Sakat - Kasık - Aralık ayı\nEbosele - Sakat - Hamstring - Ocak ayı", "Eyüpspor": "Moldovan - Kadro dışı - Yönetim - Transfer\nEl Yamiq - Kadro dışı - Yönetim - Transfer\nSabiri - Kadro dışı - Yönetim - Transfer\nPintor - Şüpheli - Belli değil - Belli değil\nBoutobba - Kadro dışı - Yönetim - Transfer", 
-  "Fenerbahçe": "Oosterwolde - Liste dışı - Ameliyat oldu - Aralık\nAke - Sakat - Adale - Aralık ayı\nAsensio - Sakat - Diz - Ocak sonu\nAmara Diouf - Liste dışı - Özel program - Belli değil",
+  "Erzurumspor FK": "Ebosele - Sakat - Hamstring - Ocak ayı", "Eyüpspor": "Moldovan - Kadro dışı - Yönetim - Transfer\nEl Yamiq - Kadro dışı - Yönetim - Transfer\nSabiri - Kadro dışı - Yönetim - Transfer\nPintor - Şüpheli - Belli değil - Belli değil\nBoutobba - Kadro dışı - Yönetim - Transfer", 
+  "Fenerbahçe": "Oppong - Şüpheli - Hasta - Belli değil\nOosterwolde - Liste dışı - Ameliyat oldu - Aralık\nAke - Sakat - Adale - Aralık ayı\nAsensio - Sakat - Diz - Ocak sonu\nAmara Diouf - Liste dışı - Özel program - Belli değil",
   "Galatasaray": "Leao - Sakat - Adale - Aralık sonu", "Gaziantep FK": "Fuat Bavuk - Sakat - Ayak b. - Belli değil\nStewart - Şüpheli - Belli değil - Belli değil\nSylla - Şüpheli - Belli değil - Belli değil", 
   "Gençlerbirliği": "Pedro P. - Şüpheli - Belli değil - Belli değil\nTongya - Şüpheli - Belli değil - Belli değil\nK. Rodrigues - Sakat - Adale - Belli değil\nGoutas - Sakat - Çapraz bağ - Sezon sonu\nThalisson - Sakat - Belli değil - Belli değil\nEnsar - Sakat - Belli değil - Kasım sonu\nAbdurrahim - Sakat - Belli değil - Aralık ayı\nGökhan - Sakat - Belli değil - Belli değil", 
   "Göztepe": "Luka - Kadro dışı - Soruşturma - Belli değil\nAndre - Şüpheli - Kafa - 14. hafta\nFurkan B. - Sakat - Belli değil - Belli değil", 
@@ -225,7 +225,7 @@ export default function Home() {
             14. Hafta Öncesi Öne Çıkan Sakat ve Cezalı Oyuncular
           </h4>
           <p style={{ margin: '0 0 12px 0' }}>
-            İçinde bulunduğumuz haftadaki güncel gelişmelere baktığımızda; Kasımpaşa'da Ali Yavuz Kol cezalı duruma düştü. Gençlerbirliği'nde Perdo sakatlanıp çıktı. Çorum FK - Kocaelispor maçında ise ilk yarıda sakatlık yaşayan Agyei ve Cengiz Ünder maça devam edemezken 45+2'de sarı gören Diabate haftaya sahada olmayacak aynı şekilde son anlarda kart gören Susoho da. Leao'nun sakatlığı sürüyor. Birçok oyuncu da kart sınırına ulaştı.
+            İçinde bulunduğumuz haftadaki güncel gelişmelere baktığımızda; Kasımpaşa'da Ali Yavuz Kol cezalı duruma düştü. Gençlerbirliği'nde Perdo sakatlanıp çıktı. Çorum FK - Kocaelispor maçında ise ilk yarıda sakatlık yaşayan Agyei ve Cengiz Ünder maça devam edemezken 45+2'de sarı gören Diabate haftaya sahada olmayacak aynı şekilde son anlarda kart gören Susoho da. Leao'nun sakatlığı sürüyor. Birçok oyuncu da kart sınırına ulaştı. Oppong, hastalığı nedeniyle Fenerbahçe forması giyemedi bu hafta.
           </p>
 
           <h4 style={{ margin: '14px 0 6px 0', fontSize: '1.05em' }}>
