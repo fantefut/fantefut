@@ -7,49 +7,49 @@ import ScrollToTop from '../ScrollToTop';
 // 📊 YENİ ÖZGÜN VE ESNEK OYUNCU ÖNERİLERİ HAVUZU (Takım ve Fiyat Bilgisiyle)
 const REHBER_DATA = {
   "Kaleci": [
-    { isim: "Muhammed Ⓚ", takim: "Başakşehir", fiyat: "4.5M" },
-    { isim: "Ederson", takim: "Fenerbahçe", fiyat: "5M" },
-    { isim: "Serhat", takim: "Kocaelispor", fiyat: "4M" },
-    { isim: "Bilal", takim: "Samsunspor", fiyat: "4M" }
+    { isim: "Serhat Ⓚ", takim: "Kocaelispor", fiyat: "4M" },
+    { isim: "Lafont", takim: "Amed SF", fiyat: "4M" },
+    { isim: "Uğurcan", takim: "Galatasaray", fiyat: "5.5M" },
+    { isim: "Nübel", takim: "Beşiktaş", fiyat: "5M" }
   ],
   "Defans": [
-    { isim: "Archie Ⓚ", takim: "Fenerbahçe", fiyat: "5M" },
-    { isim: "Karbownik", takim: "Başakşehir", fiyat: "4.5M" },
-    { isim: "Tomasson", takim: "Samsunspor", fiyat: "4.5M" },
-    { isim: "Opoku", takim: "Başakşehir", fiyat: "5M" },
-    { isim: "Hadergjonaj", takim: "Alanyaspor", fiyat: "5M" },
-    { isim: "Skriniar", takim: "Fenerbahçe", fiyat: "5.5M" },
-    { isim: "Dijksteel", takim: "Kocaelispor", fiyat: "4.5M" },
-    { isim: "Sorescu", takim: "Gaziantep FK", fiyat: "4.5M" }
+    { isim: "Dijksteel Ⓚ", takim: "Kocaelispor", fiyat: "4.5M" },
+    { isim: "Maglica", takim: "Kocaelispor", fiyat: "4.5M" },
+    { isim: "Abdülkerim", takim: "Galatasaray", fiyat: "5.5M" },
+    { isim: "Davinson", takim: "Galatasaray", fiyat: "5.5M" },
+    { isim: "Murillo", takim: "Beşiktaş", fiyat: "5M" },
+    { isim: "Archie", takim: "Fenerbahçe", fiyat: "5M" },
+    { isim: "Winck", takim: "Kasımpaşa", fiyat: "4.5M" },
+    { isim: "Pina", takim: "Trabzonspor", fiyat: "5M" }
   ],
   "Orta Saha": [
-    { isim: "Olsen Ⓚ", takim: "Başakşehir", fiyat: "6M" },
-    { isim: "Tanguy", takim: "Samsunspor", fiyat: "4.5M" },
+    { isim: "Salah Ⓚ", takim: "Trabzonspor", fiyat: "12M" },
+    { isim: "Muçi", takim: "Trabzonspor", fiyat: "8M" },
+    { isim: "Dia Saba", takim: "Amed SF", fiyat: "5.5M" },
+    { isim: "Berkan", takim: "Kocaelispor", fiyat: "4.5M" },
+    { isim: "Dompe", takim: "Konyaspor", fiyat: "5M" },
     { isim: "Greenwood", takim: "Fenerbahçe", fiyat: "11M" },
-    { isim: "Brnic", takim: "Başakşehir", fiyat: "5M" },
-    { isim: "Oğuz", takim: "Fenerbahçe", fiyat: "5.5M" },
-    { isim: "Sekongo", takim: "Samsunspor", fiyat: "5.5M" },
-    { isim: "İrfan", takim: "Fenerbahçe", fiyat: "6M" },
-    { isim: "Dia Saba", takim: "Amed SF", fiyat: "5.5M" }
+    { isim: "Trossard", takim: "Beşiktaş", fiyat: "9.5M" },
+    { isim: "Orkun", takim: "Beşiktaş", fiyat: "9M" }
   ],
   "Forvet": [
-    { isim: "Bayo Ⓚ", takim: "Samsunspor", fiyat: "6.5M" },
-    { isim: "Shomurodov", takim: "Başakşehir", fiyat: "7.5M" },
+    { isim: "Osimhen Ⓚ", takim: "Galatasaray", fiyat: "12M" },
     { isim: "Orban", takim: "Amed SF", fiyat: "6M" },
-    { isim: "Osimhen", takim: "Galatasaray", fiyat: "12M" },
-    { isim: "Ali Sowe", takim: "Rizespor", fiyat: "6M" }
+    { isim: "Dju ?", takim: "Trabzonspor", fiyat: "9.5M" },
+    { isim: "Juan", takim: "Göztepe", fiyat: "6.5M" },
+    { isim: "Vedat", takim: "Fenerbahçe", fiyat: "9M" }
   ]
 };
 
 // 📝 ADSENSE DOSTU TABLO ALTI ANALİZ METİNLERİ
 const REHBER_ANALIZLERI = {
-  "Kaleci": <>Haftalık kaleci performans analizlerinde; o haftaki rakipleri, kurtarış yüzdeleri ve takımların savunma direnci çok önemlidir. <strong>Ağır favoriler Fenerbahçe ve Başakşehir'den kaleci almak mantıklı ama Başakşehir'de stoper sıkıntısı sürüyor, Eyüpspor'un gol atma ihtimali her zamankinden fazla.</strong> Rakiplerine karşı kuvvetli gördüğümüz ekipler ile seçimleri tamamladık. Fantezi lig kadronuza kaleci seçerken bütçenize göre bu önerileri değerlendirebilirsiniz.</>,
+  "Kaleci": <>Haftalık kaleci performans analizlerinde; o haftaki rakipleri, kurtarış yüzdeleri ve takımların savunma direnci çok önemlidir. <strong>Güçlü savunma takımı Kocaelispor ile favori ev sahiplerinden almak mantıklı bu hafta kaleciyi.</strong> Rakiplerine karşı kuvvetli gördüğümüz ekipler ile seçimleri tamamladık. Fantezi lig kadronuza kaleci seçerken bütçenize göre bu önerileri değerlendirebilirsiniz.</>,
   
-  "Defans": <>Defans oyuncusu seçimlerinde hem gol yememe (clean sheet) potansiyeli yüksek takımlara hem hücuma katkı sağlayan beklere hem de duran toptan goller atan stoperlere yönelmek puanınızı katlayacaktır. On üçüncü hafta eşleşmelerine göre yaptığımız analizlerde öne çıkan isimleri sizin için derledik. <strong>Gol yemez Opoku ve Karbownik, penaltıcı Hadergjonaj, hücumcu Archie öne çıkıyor. Anlık sakatlıkları ana sayfadan ve sosyal medya hesaplarımızdan takip edip kadronuzu güncelleyebilirsiniz.</strong> Archie yerine Levent oynar mı takip etmek lazım. Samsunspor'un yeni hocası savunmaya önem veriyor, değerlendirilebilir.</>,
+  "Defans": <>Defans oyuncusu seçimlerinde hem gol yememe (clean sheet) potansiyeli yüksek takımlara hem hücuma katkı sağlayan beklere hem de duran toptan goller atan stoperlere yönelmek puanınızı katlayacaktır. On dördüncü hafta eşleşmelerine göre yaptığımız analizlerde öne çıkan isimleri sizin için derledik. <strong>Gol yemez Dijksteel ve Maglica, duran toplarda kafa golleri için Galatasaray'ın stoperleri öne çıkıyor. Anlık sakatlıkları ana sayfadan ve sosyal medya hesaplarımızdan takip edip kadronuzu güncelleyebilirsiniz.</strong> Archie yerine Levent oynar mı takip etmek lazım. Samsunspor'un yeni hocası savunmaya önem veriyor, değerlendirilebilir.</>,
   
-  "Orta Saha": <>Orta saha tercihleri fantezi ligin çok puan getiren omurgasıdır. Asist beklentisi yüksek, kilit pas atan ve duran topları kullanan yaratıcı oyuncular arasından seçim yapmak, haftayı lider kapatmanızda doğrudan rol oynayacaktır. <strong>Fenerbahçe'den uzaktan goller, Skov Olsen'den katkı bekliyoruz. Greenwood ve Oğuz çok efor sarfetti, İrfan ve Kerem(ilk 11 başlarsa) başrolde olabilir.</strong> Yanlarına beğendiğimiz ve etkili olabileceğine inandığımız orta alan oyuncularını ekledik.</>,
+  "Orta Saha": <>Orta saha tercihleri fantezi ligin çok puan getiren omurgasıdır. Asist beklentisi yüksek, kilit pas atan ve duran topları kullanan yaratıcı oyuncular arasından seçim yapmak, haftayı lider kapatmanızda doğrudan rol oynayacaktır. <strong>Salah ve Muçi bu hafta kesinlikle yazılmalı, hatta kaptan seçimini bunlardan yapabilirsiniz.</strong> Yanlarına beğendiğimiz ve etkili olabileceğine inandığımız orta alan oyuncularını ekledik.</>,
   
-  "Forvet": <>Gol yollarında bitiriciliği yüksek ve takımının penaltıcısı olan forvetleri kadroya dahil etmek her zaman güvenli bir limandır. <strong>Favorileri öne koyduk, sürpriz arayanlar Alanyaspor'dan forvet alabilir, mesela Hwang. Vedat yerine Lukaku oynayabilir o yüzden çıkarıp yerine Ali Sowe yazdık.</strong> İyileşirse Osimhen değerlendirilmeli. Formda gördüğümüz hücumcularla listemize devam ettik. Avrupa maçlarından dolayı rotasyonların dikkatle takip edilmesi gerekir. Kadro kaydetme saatine kadar güncel futbol haberlerini kontrol etmeye devam ediyoruz.</>
+  "Forvet": <>Gol yollarında bitiriciliği yüksek ve takımının penaltıcısı olan forvetleri kadroya dahil etmek her zaman güvenli bir limandır. <strong>Favorileri öne koyduk, farklı tercih yapmak isteyenlere Benedyczak ve Muleka deriz.</strong> Formda gördüğümüz hücumcularla listemize devam ettik. Avrupa maçlarından dolayı rotasyonların dikkatle takip edilmesi gerekir. Kadro kaydetme saatine kadar güncel futbol haberlerini kontrol etmeye devam ediyoruz.</>
 };
 
 export default function HaftaninAnaliziSayfasi() {
@@ -128,7 +128,7 @@ export default function HaftaninAnaliziSayfasi() {
           fontFamily: ICERIK_FONTU, fontWeight: 'bold', 
           letterSpacing: '0.5px', textAlign: 'left', width: '100%' 
         }}>
-          Fantezi Lig On Üçüncü Hafta Kadronuz İçin Oyuncu Önerileri ve Kaptan Seçimi
+          Fantezi Lig On Dördüncü Hafta Kadronuz İçin Oyuncu Önerileri ve Kaptan Seçimi
         </h2>
 
         {/* 🧤 KALECİLER BÖLÜMÜ */}
@@ -191,7 +191,7 @@ export default function HaftaninAnaliziSayfasi() {
           color: '#475569',
           fontFamily: ICERIK_FONTU
         }}>
-          <strong>Haftanın Fantezi Futbol Tüyoları:</strong> Fantezi lig uygulamasında kadro stratejilerinizi geliştirmeniz ve değerlendirmelerimizi takip etmeniz için hazırlanan içerikler burada mevcuttur. Her alanda kadro yapınızı güçlendirecek önemli veriler yer almaktadır. Ligde bu hafta kadrolarınıza dahil edebileceğiniz en formda ve bütçe dostu oyuncu önerileri listelenmektedir. Kaleci, defans, orta saha ve forvet mevkileri için özel olarak hazırlanan bu rehberde; oyuncuların takımları ve oyun içi fiyatları yer almaktadır. Haftalık kadro güncellemelerinizi yapmadan önce tüyolarımıza mutlaka göz atın. <strong>Rakiplerine karşı oyun güçleriyle 13. haftanın öne çıkan gol yemez takımı Başakşehir, atar takımı Fenerbahçe olarak görünüyor. Derbiden ve Göztepe - Trabzonspor eşleşmesinden şimdilik uzak duruyoruz. Yetişmesi durumunda Osimhen değerlendirilebilir.</strong> Temsilcilerimizin Avrupa sahnesinde yapacağı maçlar, sakatlık ve rotasyon senaryoları açısından kritik bir öneme sahiptir. Teknik ekiplerden gelen haberleri yakından incelemeye devam ediyoruz.
+          <strong>Haftanın Fantezi Futbol Tüyoları:</strong> Fantezi lig uygulamasında kadro stratejilerinizi geliştirmeniz ve değerlendirmelerimizi takip etmeniz için hazırlanan içerikler burada mevcuttur. Her alanda kadro yapınızı güçlendirecek önemli veriler yer almaktadır. Ligde bu hafta kadrolarınıza dahil edebileceğiniz en formda ve bütçe dostu oyuncu önerileri listelenmektedir. Kaleci, defans, orta saha ve forvet mevkileri için özel olarak hazırlanan bu rehberde; oyuncuların takımları ve oyun içi fiyatları yer almaktadır. Haftalık kadro güncellemelerinizi yapmadan önce tüyolarımıza mutlaka göz atın. <strong>Rakiplerine karşı oyun güçleriyle 14. haftanın öne çıkan gol yemez takımı Kocaelispor, atar takımı Trabzonspor olarak görünüyor. İç saha avantajlarıyla Galatasaray, Amed SF ve Beşiktaş değerlendirilmeli. Yetişmemesi durumunda Dju değiştirilebilir.</strong> Temsilcilerimizin Avrupa sahnesinde yapacağı maçlar, sakatlık ve rotasyon senaryoları açısından kritik bir öneme sahiptir. Teknik ekiplerden gelen haberleri yakından incelemeye devam ediyoruz.
         </div>
 
         {/* 4. 📝 GENEL ANALİZ KUTUSU (UZUN SEO REHBERİ) */}
