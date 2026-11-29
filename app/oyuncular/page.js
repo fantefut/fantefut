@@ -16,7 +16,7 @@ const FOTMOB_OYUNCU_DATA = {
   "90 Dakikada Yenilen Gol": [
     { oyuncu: "Emre", takim: "Eyüpspor", deger: "2,67", fiyat: "4M" },
     { oyuncu: "Felipe", takim: "Çorum FK", deger: "2,08", fiyat: "4M" },
-    { oyuncu: "Bilal", takim: "Samsunspor", deger: "2,0", fiyat: "4M" },
+    { oyuncu: "Bilal", takim: "Samsunspor", deger: "2,00", fiyat: "4M" },
     { oyuncu: "İrfan", takim: "Gençlerbirliği", deger: "1,85", fiyat: "4.5M" },
     { oyuncu: "Victor", takim: "Alanyaspor", deger: "1,69", fiyat: "4.5M" }
   ],
