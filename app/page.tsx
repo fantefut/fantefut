@@ -13,13 +13,13 @@ const SUPER_LIG_TAKIMLARI = [
 ];
 
 const ILK_OYUNCULAR = {
-  "Alanyaspor": "", "Amed Sportif Faaliyetler": "Ballet - Cezalı - Kırmızı kart - 14. hafta\nDellova - Sakat - Belli değil - Aralık ayı\nKrasniqi - Şüpheli - Darbe - Belli değil\nAli Turap - Şüpheli - Belli değil - Belli değil\nDiagne - Ayrıldı - Bilinmiyor - Fesih", "Başakşehir": "Emin - Sakat - Ameliyat - Sezon sonu\nOperi - Sakat - Ameliyat - Mart ayı\nYusuf - Sakat - Menisküs - Aralık sonu\nFayzullayev - Şüpheli - Belli değil - Belli değil\nBa - Şüpheli - Belli değil - Belli değil", "Beşiktaş": "", "Çorum FK": "Berat - Sakat - Adale - Ocak ayı\nSmolcic - Sakat - Adale - Belli değil\nGökhan - Sakat - Adale - Belli değil", 
+  "Alanyaspor": "", "Amed Sportif Faaliyetler": "Ballet - Cezalı - Kırmızı kart - 14. hafta\nDellova - Sakat - Belli değil - Aralık ayı\nKrasniqi - Şüpheli - Darbe - Belli değil\nAli Turap - Şüpheli - Belli değil - Belli değil\nDiagne - Ayrıldı - Bilinmiyor - Fesih", "Başakşehir": "Emin - Sakat - Ameliyat - Sezon sonu\nOperi - Sakat - Ameliyat - Mart ayı\nYusuf - Sakat - Menisküs - Aralık sonu\nFayzullayev - Şüpheli - Belli değil - Belli değil\nBa - Şüpheli - Belli değil - Belli değil", "Beşiktaş": "", "Çorum FK": "Diabate - Cezalı - Sarı kart - 15. hafta\nCengiz - Şüpheli - Belli değil - Belli değil\nBerat - Sakat - Adale - Ocak ayı\nSmolcic - Sakat - Adale - Belli değil\nGökhan - Sakat - Adale - Belli değil", 
   "Erzurumspor FK": "Orhan - Sakat - Kasık - Aralık ayı\nEbosele - Sakat - Hamstring - Ocak ayı", "Eyüpspor": "Moldovan - Kadro dışı - Yönetim - Transfer\nEl Yamiq - Kadro dışı - Yönetim - Transfer\nSabiri - Kadro dışı - Yönetim - Transfer\nPintor - Şüpheli - Belli değil - Belli değil\nBoutobba - Kadro dışı - Yönetim - Transfer\nTalha - Şüpheli - Belli değil - TD kararı\nGiordano - Şüpheli - Belli değil - Belli değil", 
   "Fenerbahçe": "Oosterwolde - Liste dışı - Ameliyat oldu - Aralık\nAke - Sakat - Adale - Aralık ayı\nAsensio - Sakat - Diz - Ocak sonu\nAmara Diouf - Liste dışı - Özel program - Belli değil",
   "Galatasaray": "Leao - Sakat - Adale - Aralık sonu", "Gaziantep FK": "Fuat Bavuk - Sakat - Ayak b. - Belli değil\nStewart - Şüpheli - Belli değil - Belli değil\nSylla - Şüpheli - Belli değil - Belli değil", 
   "Gençlerbirliği": "Pedro P. - Şüpheli - Belli değil - Belli değil\nTongya - Şüpheli - Belli değil - Belli değil\nK. Rodrigues - Sakat - Adale - Belli değil\nGoutas - Sakat - Çapraz bağ - Sezon sonu\nThalisson - Sakat - Belli değil - Belli değil\nEnsar - Sakat - Belli değil - Kasım sonu\nAbdurrahim - Sakat - Belli değil - Aralık ayı\nGökhan - Sakat - Belli değil - Belli değil", 
   "Göztepe": "Luka - Kadro dışı - Soruşturma - Belli değil\nAndre - Şüpheli - Kafa - 14. hafta\nFurkan B. - Sakat - Belli değil - Belli değil", 
-  "Kasımpaşa": "Ali Yavuz - Cezalı - Sarı kart - 14. hafta\nKamil Ahmet - Sakat - Aşil - Sezon sonu\nMouanga - Şüpheli - Belli değil - Belli değil\nDiabate - Şüpheli - Darbe - Belli değil", "Kocaelispor": "Show - Şüpheli - Adale - Belli değil\nPetkovic - Şüpheli - Maç ritmi - Belli değil\nHaidara - Sakat - Tendon - 2027\nZoukrou - Şüpheli - Hamstring - Belli değil", "Konyaspor": "Adil - Sakat - Çapraz bağ - Sezon sonu\nAwaziem - Sakat - Hamstring - Belli değil\nBahadır - Şüpheli - Belli değil - Belli değil", "Rizespor": "Alikulov - Şüpheli - Maç ritmi - TD kararı\nCan - Sakat - Fbf - Ocak ayı\nMihaila - Şüpheli - Belli değil - Belli değil\nTaha - Şüpheli - Belli değil - Belli değil\nFofana - Şüpheli - Belli değil - Belli değil", "Samsunspor": "Celil - Şüpheli - Uyluk - Belli değil", "Trabzonspor": "Okay - Sakat - Bireysel - 2027\nDju - Şüpheli - Uyluk - 14. hafta\nAral - Şüpheli - Adale - 14. hafta\nBatagov - Şüpheli - Antrenman - 14. hafta\nFolcarelli - Şüpheli - Belli değil - 14. hafta"
+  "Kasımpaşa": "Ali Yavuz - Cezalı - Sarı kart - 14. hafta\nKamil Ahmet - Sakat - Aşil - Sezon sonu\nMouanga - Şüpheli - Belli değil - Belli değil\nDiabate - Şüpheli - Darbe - Belli değil", "Kocaelispor": "Agyei - Şüpheli - Belli değil - Belli değil\nShow - Şüpheli - Adale - Belli değil\nHaidara - Sakat - Tendon - 2027", "Konyaspor": "Adil - Sakat - Çapraz bağ - Sezon sonu\nAwaziem - Sakat - Hamstring - Belli değil\nBahadır - Şüpheli - Belli değil - Belli değil", "Rizespor": "Alikulov - Şüpheli - Maç ritmi - TD kararı\nCan - Sakat - Fbf - Ocak ayı\nMihaila - Şüpheli - Belli değil - Belli değil\nTaha - Şüpheli - Belli değil - Belli değil\nFofana - Şüpheli - Belli değil - Belli değil", "Samsunspor": "Celil - Şüpheli - Uyluk - Belli değil", "Trabzonspor": "Okay - Sakat - Bireysel - 2027\nDju - Şüpheli - Uyluk - 14. hafta\nAral - Şüpheli - Adale - 14. hafta\nBatagov - Şüpheli - Antrenman - 14. hafta"
 };
 
 export default function Home() {
@@ -104,7 +104,7 @@ export default function Home() {
   fontFamily: ICERIK_FONTU,
   width: '100%'
 }}>
-  <strong>Eksik Listesi Analizi:</strong> Süper Lig'de her hafta yeni heyecan başlarken, fantezi futbol kadrolarında değişikliğe gidecek katılımcılar için sakat ve cezalı oyuncular büyük önem taşıyor. Beklenmedik puan kayıpları yaşamamak adına, takımların güncel eksiklerini aşağıdan inceleyebilirsiniz. Sarı kart sınırındaki oyuncular, eksik listesinin altına eklendi. Havuzumuzdaki veriler resmi açıklamalar doğrultusunda anlık güncellenmektedir. Son güncelleme: 29.11.2026 11:08
+  <strong>Eksik Listesi Analizi:</strong> Süper Lig'de her hafta yeni heyecan başlarken, fantezi futbol kadrolarında değişikliğe gidecek katılımcılar için sakat ve cezalı oyuncular büyük önem taşıyor. Beklenmedik puan kayıpları yaşamamak adına, takımların güncel eksiklerini aşağıdan inceleyebilirsiniz. Sarı kart sınırındaki oyuncular, eksik listesinin altına eklendi. Havuzumuzdaki veriler resmi açıklamalar doğrultusunda anlık güncellenmektedir. Son güncelleme: 29.11.2026 14:12
 </div>
 
         {/* Tüm takımların listelendiği ana döngü */}
@@ -147,7 +147,7 @@ export default function Home() {
           <li><strong style={{ color: '#1e293b' }}>Amed Sportif Faaliyetler:</strong> Orban, Ermal Krasniqi, Dia Saba, Rayan Raveloson, Lafont, Furkan, Umut</li>
           <li><strong style={{ color: '#1e293b' }}>Başakşehir:</strong> Ousseynou Ba, Oliver Kemen, Umut Güneş</li>
           <li><strong style={{ color: '#1e293b' }}>Beşiktaş:</strong> Emirhan Topçu, Murillo, Leandro Trossard</li>
-          <li><strong style={{ color: '#1e293b' }}>Çorum FK:</strong> Diomande</li>
+          <li><strong style={{ color: '#1e293b' }}>Çorum FK:</strong> Kart sınırında oyuncu bulunmamaktadır.</li>
           <li><strong style={{ color: '#1e293b' }}>Erzurumspor FK:</strong> Kart sınırında oyuncu bulunmamaktadır.</li>
           <li><strong style={{ color: '#1e293b' }}>Eyüpspor:</strong> Anıl Yaşar</li>
           <li><strong style={{ color: '#1e293b' }}>Fenerbahçe:</strong> Milan Skriniar, Nélson Semedo</li>
@@ -222,10 +222,10 @@ export default function Home() {
           </p>
 
           <h4 style={{ margin: '14px 0 6px 0', fontSize: '1.05em' }}>
-            13. Hafta Öncesi Öne Çıkan Sakat ve Cezalı Oyuncular
+            14. Hafta Öncesi Öne Çıkan Sakat ve Cezalı Oyuncular
           </h4>
           <p style={{ margin: '0 0 12px 0' }}>
-            İçinde bulunduğumuz haftadaki güncel gelişmelere baktığımızda; Gaziantep FK'den Abena, kafa travması nedeniyle Gençlerbirliği maçında ambulansla oyundan çıktı, Diabate devrede değişti. Leao'nun sakatlığı sürüyor. Cezalı oyunculara baktığımızda ise Amed SF'den Ballet göze çarpıyor. Krasniqi, Rizespor maçının devre arasında yerini Cisse'ye bıraktı. Skriniar, Camara, Umut gördükleri kartlar ile sınıra ulaştılar. Göztepe'de Andre sakatlanıp sedyeyle çıktı. Ayberk maçta sarı kart görüp cezalı duruma duruma düştü. Başakşehir'de ise Emin Bayram maçın başlarında oyundan çıktı, muhtemelen sezonu kapattı. Erzurumspor'da Ebosele ve Orhan Ovacıklı birkaç hafta forma giyemeyecek.
+            İçinde bulunduğumuz haftadaki güncel gelişmelere baktığımızda; Kasımpaşa'da Ali Yavuz Kol cezalı duruma düştü. Gençlerbirliği'nde Perdo sakatlanıp çıktı. Çorum FK - Kocaelispor maçında ise ilk yarıda sakatlık yaşayan Agyei ve Cengiz Ünder maça devam edemezken 45+2'de sarı gören Diabate haftaya sahada olmayacak.. Leao'nun sakatlığı sürüyor. Birçok oyuncu da kart sınırına ulaştı.
           </p>
 
           <h4 style={{ margin: '14px 0 6px 0', fontSize: '1.05em' }}>
