@@ -5,27 +5,28 @@ import { Navbar, Header, Footer, BAŞLIK_FONTU, ICERIK_FONTU } from '../utils';
 import ScrollToTop from '../ScrollToTop';
 
 
-// 📊 GÜNCELLENMİŞ EN SON VERİ HAVUZU (Amed SF 2-1 Gaziantep FK Skoru Eklendi)
+// 📊 GÜNCELLENMİŞ EN SON VERİ HAVUZU (Kocaelispor 1-0 Çorum FK Skoru Eklendi)
 const PUAN_DATA = [
   { sira: 1, takim: "Galatasaray", o: 12, g: 10, b: 1, m: 1, ag: 29, yg: 16, av: 13, p: 31 },
   { sira: 2, takim: "Trabzonspor", o: 12, g: 9, b: 1, m: 2, ag: 27, yg: 8, av: 19, p: 28 },
-  { sira: 3, takim: "Amed SF", o: 13, g: 8, b: 2, m: 3, ag: 30, yg: 18, av: 12, p: 26 }, // 🟢 3 puan ve +1 averaj eklendi, 4. sıradan 3. sıraya yükseldi.
-  { sira: 4, takim: "Beşiktaş", o: 12, g: 8, b: 1, m: 3, ag: 27, yg: 14, av: 13, p: 25 }, // 🔻 4. sıraya geriledi.
+  { sira: 3, takim: "Amed SF", o: 13, g: 8, b: 2, m: 3, ag: 30, yg: 18, av: 12, p: 26 },
+  { sira: 4, takim: "Beşiktaş", o: 12, g: 8, b: 1, m: 3, ag: 27, yg: 14, av: 13, p: 25 },
   { sira: 5, takim: "Kasımpaşa", o: 13, g: 6, b: 5, m: 2, ag: 21, yg: 15, av: 6, p: 23 },
-  { sira: 6, takim: "Fenerbahçe", o: 12, g: 6, b: 2, m: 4, ag: 31, yg: 12, av: 19, p: 20 },
-  { sira: 7, takim: "Başakşehir", o: 12, g: 6, b: 2, m: 4, ag: 23, yg: 19, av: 4, p: 20 },
-  { sira: 8, takim: "Kocaelispor", o: 12, g: 6, b: 2, m: 4, ag: 15, yg: 11, av: 4, p: 20 },
+  { sira: 6, takim: "Kocaelispor", o: 13, g: 7, b: 2, m: 4, ag: 16, yg: 11, av: 5, p: 23 }, // 🟢 3 puan ve +1 averaj eklendi, 8. sıradan 6. sıraya yükseldi.
+  { sira: 7, takim: "Fenerbahçe", o: 12, g: 6, b: 2, m: 4, ag: 31, yg: 12, av: 19, p: 20 }, // 🔻 7. sıraya geriledi.
+  { sira: 8, takim: "Başakşehir", o: 12, g: 6, b: 2, m: 4, ag: 23, yg: 19, av: 4, p: 20 }, // 🔻 8. sıraya geriledi.
   { sira: 9, takim: "Rizespor", o: 13, g: 6, b: 2, m: 5, ag: 18, yg: 18, av: 0, p: 20 },
   { sira: 10, takim: "Göztepe", o: 12, g: 5, b: 3, m: 4, ag: 23, yg: 19, av: 4, p: 18 },
-  { sira: 11, takim: "Çorum FK", o: 12, g: 5, b: 1, m: 6, ag: 23, yg: 25, av: -2, p: 16 },
+  { sira: 11, takim: "Çorum FK", o: 13, g: 5, b: 1, m: 7, ag: 23, yg: 26, av: -3, p: 16 }, // 🟡 Mağlubiyet ve -1 averaj işlendi, sırası değişmedi.
   { sira: 12, takim: "Erzurumspor FK", o: 12, g: 4, b: 2, m: 6, ag: 10, yg: 18, av: -8, p: 14 },
   { sira: 13, takim: "Gençlerbirliği", o: 13, g: 4, b: 2, m: 7, ag: 14, yg: 24, av: -10, p: 14 },
   { sira: 14, takim: "Alanyaspor", o: 13, g: 3, b: 3, m: 7, ag: 11, yg: 22, av: -11, p: 12 },
   { sira: 15, takim: "Konyaspor", o: 13, g: 3, b: 2, m: 8, ag: 10, yg: 19, av: -9, p: 11 },
   { sira: 16, takim: "Samsunspor", o: 13, g: 3, b: 1, m: 9, ag: 15, yg: 29, av: -14, p: 10 },
-  { sira: 17, takim: "Gaziantep FK", o: 13, g: 2, b: 2, m: 9, ag: 10, yg: 22, av: -12, p: 8 }, // 🟡 Mağlubiyet ve -1 averaj işlendi, sırası değişmedi.
+  { sira: 17, takim: "Gaziantep FK", o: 13, g: 2, b: 2, m: 9, ag: 10, yg: 22, av: -12, p: 8 },
   { sira: 18, takim: "Eyüpspor", o: 12, g: 1, b: 0, m: 11, ag: 3, yg: 31, av: -28, p: 3 }
 ];
+
 
 
 
