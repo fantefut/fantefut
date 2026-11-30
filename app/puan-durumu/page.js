@@ -5,18 +5,18 @@ import { Navbar, Header, Footer, BAŞLIK_FONTU, ICERIK_FONTU } from '../utils';
 import ScrollToTop from '../ScrollToTop';
 
 
-// 📊 GÜNCELLENMİŞ EN SON VERİ HAVUZU (Trabzonspor 1-0 Göztepe Skoru Eklendi)
+// 📊 GÜNCELLENMİŞ EN SON VERİ HAVUZU (Beşiktaş 1-1 Galatasaray Skoru Eklendi)
 const PUAN_DATA = [
-  { sira: 1, takim: "Trabzonspor", o: 13, g: 10, b: 1, m: 2, ag: 28, yg: 8, av: 20, p: 31 }, // 🟢 3 puan ve +1 averaj eklendi, 2. sıradan 1. sıraya yükseldi.
-  { sira: 2, takim: "Galatasaray", o: 12, g: 10, b: 1, m: 1, ag: 29, yg: 16, av: 13, p: 31 }, // 🔻 Averajla 2. sıraya geriledi (1 maçı eksik).
-  { sira: 3, takim: "Amed SF", o: 13, g: 8, b: 2, m: 3, ag: 30, yg: 18, av: 12, p: 26 },
-  { sira: 4, takim: "Beşiktaş", o: 12, g: 8, b: 1, m: 3, ag: 27, yg: 14, av: 13, p: 25 },
+  { sira: 1, takim: "Galatasaray", o: 13, g: 10, b: 2, m: 1, ag: 30, yg: 17, av: 13, p: 32 }, // 🟢 1 puan eklendi, maç eksiğini tamamlayıp liderliğe yükseldi.
+  { sira: 2, takim: "Trabzonspor", o: 13, g: 10, b: 1, m: 2, ag: 28, yg: 8, av: 20, p: 31 }, // 🔻 2. sıraya geriledi.
+  { sira: 3, takim: "Beşiktaş", o: 13, g: 8, b: 2, m: 3, ag: 28, yg: 15, av: 13, p: 26 }, // 🟢 1 puan eklendi, +13 averajla (+12 averajlı Amed SF'yi geçip) 3. sıraya çıktı.
+  { sira: 4, takim: "Amed SF", o: 13, g: 8, b: 2, m: 3, ag: 30, yg: 18, av: 12, p: 26 }, // 🔻 Averajla 4. sıraya geriledi.
   { sira: 5, takim: "Fenerbahçe", o: 13, g: 7, b: 2, m: 4, ag: 34, yg: 12, av: 22, p: 23 },
   { sira: 6, takim: "Başakşehir", o: 13, g: 7, b: 2, m: 4, ag: 28, yg: 20, av: 8, p: 23 },
   { sira: 7, takim: "Kasımpaşa", o: 13, g: 6, b: 5, m: 2, ag: 21, yg: 15, av: 6, p: 23 },
   { sira: 8, takim: "Kocaelispor", o: 13, g: 7, b: 2, m: 4, ag: 16, yg: 11, av: 5, p: 23 },
   { sira: 9, takim: "Rizespor", o: 13, g: 6, b: 2, m: 5, ag: 18, yg: 18, av: 0, p: 20 },
-  { sira: 10, takim: "Göztepe", o: 13, g: 5, b: 3, m: 5, ag: 23, yg: 20, av: 3, p: 18 }, // 🔻 Mağlubiyet ve -1 averaj işlendi, 10. sıradaki yerini korudu.
+  { sira: 10, takim: "Göztepe", o: 13, g: 5, b: 3, m: 5, ag: 23, yg: 20, av: 3, p: 18 },
   { sira: 11, takim: "Çorum FK", o: 13, g: 5, b: 1, m: 7, ag: 23, yg: 26, av: -3, p: 16 },
   { sira: 12, takim: "Gençlerbirliği", o: 13, g: 4, b: 2, m: 7, ag: 14, yg: 24, av: -10, p: 14 },
   { sira: 13, takim: "Erzurumspor FK", o: 13, g: 4, b: 2, m: 7, ag: 10, yg: 21, av: -11, p: 14 },
@@ -26,6 +26,7 @@ const PUAN_DATA = [
   { sira: 17, takim: "Gaziantep FK", o: 13, g: 2, b: 2, m: 9, ag: 10, yg: 22, av: -12, p: 8 },
   { sira: 18, takim: "Eyüpspor", o: 13, g: 1, b: 0, m: 12, ag: 4, yg: 36, av: -32, p: 3 }
 ];
+
 
 
 
