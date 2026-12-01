@@ -7,7 +7,7 @@ import ScrollToTop from '../ScrollToTop';
 // 🏆 FOTMOB İSTATİSTİK VERİ HAVUZU (AdSense Dostu: Takım ve Fantezi Lig Fiyatları Eklenmiş Hali)
 const FOTMOB_OYUNCU_DATA = {
   "Kurtarma Yüzdesi": [
-    { oyuncu: "Onana", takim: "Trabzonspor", deger: "%85,7", fiyat: "5M" },
+    { oyuncu: "Onana", takim: "Trabzonspor", deger: "%87,3", fiyat: "5M" },
     { oyuncu: "Ederson", takim: "Fenerbahçe", deger: "%84,3", fiyat: "5M" },
     { oyuncu: "Bahadır", takim: "Konyaspor", deger: "%80,8", fiyat: "4.5M" },
     { oyuncu: "Serhat", takim: "Kocaelispor", deger: "%79,5", fiyat: "4M" },
@@ -22,10 +22,10 @@ const FOTMOB_OYUNCU_DATA = {
   ],
   "90 Dakikada xG (Beklenen Gol)": [
     { oyuncu: "Osimhen", takim: "Galatasaray", deger: "1,19", fiyat: "12M" },
-    { oyuncu: "Vlahovic", takim: "Beşiktaş", deger: "0,90", fiyat: "10M" },
-    { oyuncu: "Efkan", takim: "Göztepe", deger: "0,88", fiyat: "5M" },
+    { oyuncu: "Vlahovic", takim: "Beşiktaş", deger: "0,94", fiyat: "10M" },
     { oyuncu: "Vedat", takim: "Fenerbahçe", deger: "0,84", fiyat: "9M" },
-    { oyuncu: "Orban", takim: "Amed SF", deger: "0,81", fiyat: "6M" }
+    { oyuncu: "Orban", takim: "Amed SF", deger: "0,81", fiyat: "6M" },
+    { oyuncu: "Leao", takim: "Galatasaray", deger: "0,71", fiyat: "10.5M" }
   ],
   "90 Dakikada xA (Beklenen Asist)": [
     { oyuncu: "Dompe", takim: "Konyaspor", deger: "0,52", fiyat: "5M" },
@@ -168,7 +168,7 @@ export default function OyuncularIstatistikSayfasi() {
           istatistikler["90 Dakikada xG (Beklenen Gol)"], 
           "🔥", 
           "ist-xg",
-          "Süper Lig'de oynadığı 90 dakika başına en yüksek gol beklentisi (xG) yakalayan hücumcular burada listelenmektedir. Şansları gole çevirme oranlarına da dikkat edilmesi gereken bu isimler, ceza sahası içinde en çok topla buluşan ve fantezi lig kadrolarının değişmez golcü adayları olan oyunculardır. 0.80 xG 90' istatistikli Diagne, kadro dışı kaldığı için listeden çıkarılmıştır. Leao ve Juan bu hafta altıncı ve yedinci sıradalar."
+          "Süper Lig'de oynadığı 90 dakika başına en yüksek gol beklentisi (xG) yakalayan hücumcular burada listelenmektedir. Şansları gole çevirme oranlarına da dikkat edilmesi gereken bu isimler, ceza sahası içinde en çok topla buluşan ve fantezi lig kadrolarının değişmez golcü adayları olan oyunculardır. 0.80 xG 90' istatistikli Diagne, kadro dışı kaldığı için listeden çıkarılmıştır. Shomurodov ve Juan bu hafta altıncı ve yedinci sıradalar."
         )}
         
         {renderTablo(

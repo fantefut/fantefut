@@ -7,48 +7,48 @@ import ScrollToTop from '../ScrollToTop';
 // 🏆 1. VERİ HAVUZU: GEÇEN HAFTANIN EN İYİLERİ
 const GEÇEN_HAFTA_DATA = {
   "Kaleciler": [
-    { oyuncu: "Arda", takim: "Göztepe", puan: 10 },
-    { oyuncu: "Zafer", takim: "Rizespor", puan: 9 },
-    { oyuncu: "İrfan", takim: "Gençlerbirliği", puan: 8 }
+    { oyuncu: "Onana", takim: "Trabzonspor", puan: 11 },
+    { oyuncu: "Serhat", takim: "Kocaelispor", puan: 9 },
+    { oyuncu: "Ederson", takim: "Fenerbahçe", puan: 6 }
   ],
   "Defanslar": [
-    { oyuncu: "Pina", takim: "Trabzonspor", puan: 12 },
-    { oyuncu: "Maglica", takim: "Kocaelispor", puan: 10 },
-    { oyuncu: "Hadergjonaj", takim: "Alanyaspor", puan: 9 }
+    { oyuncu: "Skriniar", takim: "Fenerbahçe", puan: 14 },
+    { oyuncu: "Onur", takim: "Başakşehir", puan: 10 },
+    { oyuncu: "Winck", takim: "Kasımpaşa", puan: 10 }
   ],
   "Orta Sahalar": [
-    { oyuncu: "Traore", takim: "Gençlerbirliği", puan: 11 },
-    { oyuncu: "Berkan", takim: "Kocaelispor", puan: 10 },
-    { oyuncu: "Ozan", takim: "Trabzonspor", puan: 10 }
+    { oyuncu: "Greenwood", takim: "Fenerbahçe", puan: 17 },
+    { oyuncu: "Coulibaly", takim: "Samsunspor", puan: 15 },
+    { oyuncu: "Visca", takim: "Başakşehir", puan: 12 }
   ],
   "Forvetler": [
-    { oyuncu: "Bertuğ", takim: "Başakşehir", puan: 16 },
-    { oyuncu: "Ali Sowe", takim: "Rizespor", puan: 13 },
-    { oyuncu: "Vlahovic", takim: "Beşiktaş", puan: 13 }
+    { oyuncu: "Orban", takim: "Amed SF", puan: 12 },
+    { oyuncu: "Umut", takim: "Başakşehir", puan: 10 },
+    { oyuncu: "Vlahovic", takim: "Beşiktaş", puan: 9 }
   ]
 };
 
 // 📊 2. VERİ HAVUZU: TOPLAM OYUNCU PUANLARI
 const GENEL_TOPLAM_DATA = {
   "Kaleciler": [
-    { oyuncu: "Onana", takim: "Trabzonspor", puan: 74 },
-    { oyuncu: "Ederson", takim: "Fenerbahçe", puan: 61 },
-    { oyuncu: "Serhat", takim: "Kocaelispor", puan: 58 }
+    { oyuncu: "Onana", takim: "Trabzonspor", puan: 85 },
+    { oyuncu: "Ederson", takim: "Fenerbahçe", puan: 67 },
+    { oyuncu: "Serhat", takim: "Kocaelispor", puan: 67 }
   ],
   "Defanslar": [
-    { oyuncu: "Pina", takim: "Trabzonspor", puan: 68 },
-    { oyuncu: "Winck", takim: "Kasımpaşa", puan: 62 },
-    { oyuncu: "Skriniar", takim: "Fenerbahçe", puan: 60 }
+    { oyuncu: "Pina", takim: "Trabzonspor", puan: 76 },
+    { oyuncu: "Skriniar", takim: "Fenerbahçe", puan: 74 },
+    { oyuncu: "Winck", takim: "Kasımpaşa", puan: 72 }
   ],
   "Orta Sahalar": [
-    { oyuncu: "Salah", takim: "Trabzonspor", puan: 99 },
-    { oyuncu: "Berkan", takim: "Kocaelispor", puan: 77 },
-    { oyuncu: "Dia Saba-Greenwood", takim: "Amd-Fen", puan: 71 }
+    { oyuncu: "Salah", takim: "Trabzonspor", puan: 107 },
+    { oyuncu: "Greenwood", takim: "Fenerbahçe", puan: 88 },
+    { oyuncu: "Berkan", takim: "Kocaelispor", puan: 80 }
   ],
   "Forvetler": [
-    { oyuncu: "Orban", takim: "Amed SF", puan: 86 },
-    { oyuncu: "Benedyczak", takim: "Kasımpaşa", puan: 84 },
-    { oyuncu: "Shomurodov", takim: "Başakşehir", puan: 77 }
+    { oyuncu: "Orban", takim: "Amed SF", puan: 98 },
+    { oyuncu: "Benedyczak", takim: "Kasımpaşa", puan: 86 },
+    { oyuncu: "Vlahovic", takim: "Beşiktaş", puan: 83 }
   ]
 };
 
@@ -103,7 +103,7 @@ export default function HaftaninYildizlariSayfasi() {
   fontFamily: ICERIK_FONTU,
   width: '100%'
 }}>
-  <strong>Veri Güncelleme Notu:</strong> Fantezi lig haftalık ve toplam en çok puan kazananlar tablolarımız, maçlardan sonra puanlar kesinleşince ve hafta bitiminde resmi bilgilendirmeler doğrultusunda düzenli olarak işlenmektedir. Bu veriler ışığında hem haftalık çıkış yakalayan sürpriz isimleri hem de sezon boyunca istikrarını koruyan güvenilir oyuncuları tek ekranda karşılaştırabilirsiniz..
+  <strong>Veri Güncelleme Notu:</strong> Fantezi lig haftalık ve toplam en çok puan kazananlar tablolarımız, maçlardan sonra puanlar kesinleşince ve hafta bitiminde resmi bilgilendirmeler doğrultusunda düzenli olarak işlenmektedir. Bu veriler ışığında hem haftalık çıkış yakalayan sürpriz isimleri hem de sezon boyunca istikrarını koruyan güvenilir oyuncuları tek ekranda karşılaştırabilirsiniz.
 </div>
 
 
@@ -130,7 +130,7 @@ export default function HaftaninYildizlariSayfasi() {
           color: '#334155',
           fontFamily: ICERIK_FONTU
         }}>
-          🎯 Kaotik, sürprizlerle dolu 12. haftanın en iyi oyuncularından ikisi, 'Tüyolar' sekmesindeki analizlerimizde yer buldu. <strong>Arda Özçimen ve Benedyczak</strong> seçeneklerimizi değerlendiren fantezi futbol severler kritik puanlar kazandı. Kaleci tercihlerimizden <strong>Onana</strong> ile savunmada güvendiğimiz <strong>Savic ile Arda Okan</strong> haftayı gol yemeden kapatırken, forvet hattındaki diğer seçimlerimiz <strong>Shomurodov ve Juan</strong> görevini başarıyla tamamladı. Orta sahada iş yapar dediğimiz oyunculardan <strong>Trossard skor yapıp 9 puan,</strong> Hajradinovic ve Sara asist yaparak 5'er puan alarak yine zirve yarışında fark yaratmamıza yardımcı oldular, Salah ise herkes gibi bizi de yaktı. On ikinci haftayı geride bırakırken, on üçüncü hafta için güncel kadro analizleri ve önerileri sistemimizde aktif olarak yayınlanmaya devam edecektir.
+          🎯 14. haftanın en iyi beş oyuncusundan dördü, 'Tüyolar' sekmesindeki analizlerimizde yer buldu. <strong>Greenwood, Coulibaly, Skriniar ve Orban</strong> seçeneklerimizi değerlendiren fantezi futbol severler kritik puanlar kazandı. Kaleci tercihlerimiz <strong>Serhat ve Ederson</strong> ile savunmada güvendiğimiz <strong>Skriniar, Dijksteel, Archie</strong> haftayı gol yemeden kapatırken, forvet hattındaki diğer seçimlerimizden <strong>Bayo</strong> görevini başarıyla tamamladı. Orta sahada iş yapar dediğimiz diğer oyunculardan <strong>Oğuz, Skov Olsen, Dia Saba, Sekongo</strong> katkılarını yaparak yine zirve yarışında fark yaratmamıza yardımcı oldular. On üçüncü haftayı geride bırakırken, on dördüncü hafta için güncel kadro analizleri ve önerileri sistemimizde aktif olarak yayınlanmaya devam edecektir.
         </div>
 
         {/* 📊 2. SET: TOPLAM OYUNCU PUANLARI */}
@@ -156,7 +156,7 @@ export default function HaftaninYildizlariSayfasi() {
           color: '#334155',
           fontFamily: ICERIK_FONTU
         }}>
-          <strong>Salah</strong>, bu hafta herkesi yıksa da en yüksek puan toplayan oyuncu konumunda ve orta sahadaki liderliğini bu hafta da koruyor. Kalecilerde değişiklik yok ilk üçte. En iyi forvetler sıralamasına Orban zirvede yer alıyor. Kaleciler bölümünde, yüksek kurtarış yüzdelerine sahip eldivenlerin performansları puan tablosuna da doğrudan yansırken, savunma hattının lideri ise Pina oldu. Genel toplam tabloları sezon başından bu yana istikrarını koruyan en güvenilir kaptan adaylarını belirlemeniz için büyük önem taşır. Sitemizin diğer sekmelerindeki haberler ve oyuncu durumları ile buradaki genel istatistikleri harmanlayarak fantezi futbol kadrolarınızı en doğru verilere dayalı olarak optimize edebilirsiniz.
+          <strong>Salah</strong>, bu hafta puanlarına asist katarak en yüksek puan toplayan oyuncu konumunda ve orta sahadaki liderliğini bu hafta da koruyor. Greenwood ise Berkan'ı geride bırakıp ikinci oldu. En iyi forvetler sıralamasına Orban zirvede yer almaya devam ederken Vlahovic, Shomurodov'u geride bırakıp 3.lüğe yükseldi. Kaleci tablosunda değişiklik yok ilk üçte. Kaleciler bölümünde, yüksek kurtarış yüzdelerine sahip eldivenlerin performansları puan tablosuna da doğrudan yansırken, savunma hattında Skriniar ikinciliğe yükseldi. Genel toplam tabloları sezon başından bu yana istikrarını koruyan en güvenilir kaptan adaylarını belirlemeniz için büyük önem taşır. Sitemizin diğer sekmelerindeki haberler ve oyuncu durumları ile buradaki genel istatistikleri harmanlayarak fantezi futbol kadrolarınızı en doğru verilere dayalı olarak optimize edebilirsiniz.
         </div>
 
 {/* 🎯 KADRO YÖNLENDİRME */}
