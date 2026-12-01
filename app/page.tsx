@@ -104,7 +104,7 @@ export default function Home() {
   fontFamily: ICERIK_FONTU,
   width: '100%'
 }}>
-  <strong>Eksik Listesi Analizi:</strong> Süper Lig'de her hafta yeni heyecan başlarken, fantezi futbol kadrolarında değişikliğe gidecek katılımcılar için sakat ve cezalı oyuncular büyük önem taşıyor. Beklenmedik puan kayıpları yaşamamak adına, takımların güncel eksiklerini aşağıdan inceleyebilirsiniz. Sarı kart sınırındaki oyuncular, eksik listesinin altına eklendi. Havuzumuzdaki veriler resmi açıklamalar doğrultusunda anlık güncellenmektedir. Son güncelleme: 30.11.2026 21:10
+  <strong>Eksik Listesi Analizi:</strong> Süper Lig'de her hafta yeni heyecan başlarken, fantezi futbol kadrolarında değişikliğe gidecek katılımcılar için sakat ve cezalı oyuncular büyük önem taşıyor. Beklenmedik puan kayıpları yaşamamak adına, takımların güncel eksiklerini aşağıdan inceleyebilirsiniz. Sarı kart sınırındaki oyuncular, eksik listesinin altına eklendi. Havuzumuzdaki veriler resmi açıklamalar doğrultusunda anlık güncellenmektedir. Son güncelleme: 01.12.2026 11:26
 </div>
 
         {/* Tüm takımların listelendiği ana döngü */}
@@ -151,7 +151,7 @@ export default function Home() {
           <li><strong style={{ color: '#1e293b' }}>Erzurumspor FK:</strong> Kart sınırında oyuncu bulunmamaktadır.</li>
           <li><strong style={{ color: '#1e293b' }}>Eyüpspor:</strong> Anıl Yaşar</li>
           <li><strong style={{ color: '#1e293b' }}>Fenerbahçe:</strong> Milan Skriniar, Nélson Semedo</li>
-          <li><strong style={{ color: '#1e293b' }}>Galatasaray:</strong> Davinson Sánchez, Roland Sallai, Rafael Leão</li>
+          <li><strong style={{ color: '#1e293b' }}>Galatasaray:</strong> Barış Alper, Davinson Sánchez, Roland Sallai, Rafael Leão</li>
           <li><strong style={{ color: '#1e293b' }}>Gaziantep FK:</strong> Kacper Kozłowski, Camara, Meleke</li>
           <li><strong style={{ color: '#1e293b' }}>Gençlerbirliği:</strong> Kart sınırında oyuncu bulunmamaktadır.</li>
           <li><strong style={{ color: '#1e293b' }}>Göztepe:</strong> Arda Okan Kurtulan, Alexis Antunes, Juan</li>
@@ -225,7 +225,7 @@ export default function Home() {
             14. Hafta Öncesi Öne Çıkan Sakat ve Cezalı Oyuncular
           </h4>
           <p style={{ margin: '0 0 12px 0' }}>
-            İçinde bulunduğumuz haftadaki güncel gelişmelere baktığımızda; Kasımpaşa'da Ali Yavuz Kol cezalı duruma düştü. Gençlerbirliği'nde Perdo sakatlanıp çıktı. Çorum FK - Kocaelispor maçında ise ilk yarıda sakatlık yaşayan Agyei ve Cengiz Ünder maça devam edemezken 45+2'de sarı gören Diabate haftaya sahada olmayacak aynı şekilde son anlarda kart gören Susoho da. Leao'nun sakatlığı sürüyor. Birçok oyuncu da kart sınırına ulaştı. Oppong, hastalığı nedeniyle Fenerbahçe forması giyemedi bu hafta. Mujakic ise ilk yarıda iki kez yere bıraktı kendini ve oyuna devam edemedi. Göztepe - Trabzonspor maçında, Miroshi sakatlanıp çıktı, Savic ve Matos cezalı duruma düştü.
+            İçinde bulunduğumuz haftadaki güncel gelişmelere baktığımızda; Kasımpaşa'da Ali Yavuz Kol cezalı duruma düştü. Gençlerbirliği'nde Perdo sakatlanıp çıktı. Çorum FK - Kocaelispor maçında ise ilk yarıda sakatlık yaşayan Agyei ve Cengiz Ünder maça devam edemezken 45+2'de sarı gören Diabate haftaya sahada olmayacak aynı şekilde son anlarda kart gören Susoho da. Leao'nun sakatlığı sürüyor. Birçok oyuncu da kart sınırına ulaştı. Oppong, hastalığı nedeniyle Fenerbahçe forması giyemedi bu hafta. Mujakic ise ilk yarıda iki kez yere bıraktı kendini ve oyuna devam edemedi. Göztepe - Trabzonspor maçında, Miroshi sakatlanıp çıktı, Savic ve Matos cezalı duruma düştü. Galatasaray'da Barış Alper de 3 sarı karta ulaşanlardan oldu.
           </p>
 
           <h4 style={{ margin: '14px 0 6px 0', fontSize: '1.05em' }}>
