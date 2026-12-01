@@ -7,32 +7,32 @@ import ScrollToTop from '../ScrollToTop';
 // 🏆 SEÇKİN TAKIM İSTATİSTİK VERİ HAVUZU (Savunma Odaklı xGA ve Yenilenen Sıralama)
 const TAKIM_ISTATISTIK_DATA = {
   "xG (Gol Beklentisi)": [
-{ takim: "Galatasaray", deger: "27,0", ekBilgi: "1" },
-{ takim: "Fenerbahçe", deger: "25,6", ekBilgi: "5" },
-{ takim: "Trabzonspor", deger: "24,4", ekBilgi: "2" },
-{ takim: "Amed SF", deger: "24,3", ekBilgi: "3" },
-{ takim: "Beşiktaş", deger: "23,2", ekBilgi: "4" }
+{ takim: "Galatasaray", deger: "28,0", ekBilgi: "1" },
+{ takim: "Fenerbahçe", deger: "25,7", ekBilgi: "5" },
+{ takim: "Amed SF", deger: "25,6", ekBilgi: "4" },
+{ takim: "Trabzonspor", deger: "25,2", ekBilgi: "2" },
+{ takim: "Beşiktaş", deger: "24,3", ekBilgi: "3" }
   ],
   "xGA (Verilen Gol Beklentisi)": [
-{ takim: "Beşiktaş", deger: "10,8", ekBilgi: "4" },
-{ takim: "Galatasaray", deger: "12,9", ekBilgi: "1" },
-{ takim: "Amed SF", deger: "13,2", ekBilgi: "3" },
-{ takim: "Kocaelispor", deger: "15,2", ekBilgi: "8" },
-{ takim: "Kasımpaşa", deger: "16,2", ekBilgi: "7" }
+  { takim: "Beşiktaş", deger: "11,8", ekBilgi: "3" },
+  { takim: "Amed SF", deger: "13,4", ekBilgi: "4" },
+  { takim: "Galatasaray", deger: "14,1", ekBilgi: "1" },
+  { takim: "Kocaelispor", deger: "15,1", ekBilgi: "8" },
+  { takim: "Rizespor", deger: "15,5", ekBilgi: "9" }
   ],
   "Topla Oynama": [
-{ takim: "Beşiktaş", deger: "%62,6", ekBilgi: "4" },
-{ takim: "Galatasaray", deger: "%59,4", ekBilgi: "1" },
-{ takim: "Fenerbahçe", deger: "%56,4", ekBilgi: "5" },
-{ takim: "Ç. Rizespor", deger: "%54,1", ekBilgi: "9" },
-{ takim: "Trabzonspor", deger: "%53,9", ekBilgi: "2" }
+{ takim: "Beşiktaş", deger: "%60,8", ekBilgi: "3" },
+{ takim: "Galatasaray", deger: "%58,3", ekBilgi: "1" },
+{ takim: "Fenerbahçe", deger: "%57,1", ekBilgi: "5" },
+{ takim: "Trabzonspor", deger: "%54,9", ekBilgi: "2" },
+{ takim: "Ç. Rizespor", deger: "%53,3", ekBilgi: "9" }
   ],
   "Karşılıklı Gol": [
-{ takim: "Kasımpaşa", deger: "%69", ekBilgi: "ev Göztepe" },
-{ takim: "Göztepe", deger: "%67", ekBilgi: "ev Trabzonspor" },
-{ takim: "Amed SF", deger: "%62", ekBilgi: "ev Alanyaspor" },
-{ takim: "Başakşehir", deger: "%62", ekBilgi: "ev Fenerbahçe" },
-{ takim: "Galatasaray", deger: "%58", ekBilgi: "dep Beşiktaş" }
+  { takim: "Kasımpaşa", deger: "%69", ekBilgi: "ev Göztepe" },
+  { takim: "Göztepe", deger: "%62", ekBilgi: "dep Kasımpaşa" },
+  { takim: "Amed SF", deger: "%62", ekBilgi: "ev Alanyaspor" },
+  { takim: "Başakşehir", deger: "%62", ekBilgi: "ev Fenerbahçe" },
+  { takim: "Galatasaray", deger: "%62", ekBilgi: "ev Rizespor" }
   ]
 };
 
@@ -151,7 +151,7 @@ export default function TakimlarIstatistikSayfasi() {
           "⚽", 
           "ist-takimxg",
           "Lig Sıralaması",
-          "Takımların girdikleri gol pozisyonlarının kalitesini belirleyen gelişmiş gol beklentisi (xG) verisi, maç başına hücum üretkenliği en yüksek kulüpleri ortaya koyar. Rakip ceza sahasında sürekli tehlike yaratan ve hücum gücü yüksek olan ekiplerin as forvetlerine yönelmek fantezi lig puanlarınızı doğrudan artıracaktır. Ligde 5. sırada olmasına rağmen Fenerbahçe bu alanda ikinci."
+          "Takımların girdikleri gol pozisyonlarının kalitesini belirleyen gelişmiş gol beklentisi (xG) verisi, maç başına hücum üretkenliği en yüksek kulüpleri ortaya koyar. Rakip ceza sahasında sürekli tehlike yaratan ve hücum gücü yüksek olan ekiplerin as forvetlerine yönelmek fantezi lig puanlarınızı doğrudan artıracaktır. Ligde 5. sırada olmasına rağmen Fenerbahçe bu alanda bu hafta da ikinci sırada."
         )}
 
         {/* 2. 🧱 xGA (VERİLEN GOL BEKLENTİSİ) TABLOSU - EN DÜŞÜK DEĞER ODDAKLI */}
@@ -161,7 +161,7 @@ export default function TakimlarIstatistikSayfasi() {
           "🧱", 
           "ist-takimxga",
           "Lig Sıralaması",
-          "Kalesinde rakiplerine en az net gol şansı tanıyan, savunma disiplini en yüksek takımların listesidir. Fantezi lig kadrolarınıza kaleci ve savunma oyuncusu transfer ederken bu tablonun üst sıralarındakilerden tercih etmek, kalesini gole kapatma (Clean Sheet) puanı alma ihtimalinizi en üste çıkarır. Beşiktaş'ın oyun anlayışı bu listede neden zirvede olduğunun en net göstergesi."
+          "Kalesinde rakiplerine en az net gol şansı tanıyan, savunma disiplini en yüksek takımların listesidir. Fantezi lig kadrolarınıza kaleci ve savunma oyuncusu transfer ederken bu tablonun üst sıralarındakilerden tercih etmek, kalesini gole kapatma (Clean Sheet) puanı alma ihtimalinizi en üste çıkarır. Beşiktaş'ın oyun anlayışı bu listede neden zirvede olduğunun en net göstergesi. Ligde 8. ve 9. olan Kocaelispor ve Rizespor bu listenin dikkat çekenleri."
         )}
 
         {/* 3. 👟 TOPLA OYNAMA TABLOSU */}
@@ -181,7 +181,7 @@ export default function TakimlarIstatistikSayfasi() {
           "🤝", 
           "ist-takimkg",
           "Gelecek Maç",
-          "Hem hücumda üretken olan hem de kalesini kapatmakta zorlanan, yani maçları bol gollü geçen ekiplerin Karşılıklı Gol Var yüzdeleridir. Bu takımların sıradaki rakiplerine bakarak hem hücum hattından güvenle oyuncu seçebilir hem de gol yememe bonusu beklediğiniz kaleci ve stoper tercihlerinizde bu ekiplerden uzak durabilirsiniz."
+          "Hem hücumda üretken olan hem de kalesini kapatmakta zorlanan, yani maçları bol gollü geçen ekiplerin Karşılıklı Gol Var yüzdeleridir. Bu takımların sıradaki rakiplerine bakarak hem hücum hattından güvenle oyuncu seçebilir hem de gol yememe bonusu beklediğiniz kaleci ve stoper tercihlerinizde bu ekiplerden uzak durabilirsiniz. Kasımpaşa - Göztepe maçı bu anlamda dikkat çekiyor."
         )}
 
         {/* 📝 SEO UYUMLU DETAYLI BİLGİLENDİRME METNİ */}
