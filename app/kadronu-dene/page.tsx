@@ -147,7 +147,7 @@ export default function KadronuDenePage() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          <strong>Kadro Simülatör Notu:</strong> Oyunlarda kadronuzu kaydetmeden önce, 'FanteFut' bilgileri ve istatistikleri taze iken deneme yapabilmeniz için sizlere yeni hizmetimiz simülatörü sunuyoruz. Takım seçiminde yatay, oyuncu seçiminde dikey kaydırma yapabilirsiniz. Ayrıca yeşil saha içindeki pozisyonlara tıklayarak oyuncu çağırabilirsiniz, kadro kurarken eksik listesine yada önerilere bakmak için diğer sekmeye tıklarsanız kadronuz silinmez, kaldığınız yerden devam edebilirsiniz. Bol şanslar.
+          <strong>Kadro Simülatör Notu:</strong> Oyunlarda kadronuzu kaydetmeden önce, 'FanteFut' bilgileri ve istatistikleri taze iken deneme yapabilmeniz için sizlere yeni hizmetimiz simülatörü sunuyoruz. Takım seçiminde yatay, oyuncu seçiminde dikey kaydırma yapabilirsiniz. Ayrıca yeşil saha içindeki pozisyonlara tıklayarak oyuncu çağırabilirsiniz, kadro kurarken eksik listesine yada önerilere bakmak için diğer sekmeye tıklarsanız kadronuz silinmez, kaldığınız yerden devam edebilirsiniz. <strong>Bu haftanın, erken oranlara göre favori 5 takımı sırasıyla: Beşiktaş, Galatasaray, Trabzonspor, Gençlerbirliği, Amed SF.</strong> Bol şanslar.
         </div>
 
         {/* FİLTRELEME ALANI */}
