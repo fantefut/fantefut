@@ -33,11 +33,11 @@ const REHBER_DATA = {
     { isim: "Orkun", takim: "Beşiktaş", fiyat: "9M" }
   ],
   "Forvet": [
-    { isim: "Osimhen Ⓚ", takim: "Galatasaray", fiyat: "12M" },
-    { isim: "Orban", takim: "Amed SF", fiyat: "6M" },
-    { isim: "Dju ?", takim: "Trabzonspor", fiyat: "9.5M" },
-    { isim: "Juan", takim: "Göztepe", fiyat: "6.5M" },
-    { isim: "Vedat", takim: "Fenerbahçe", fiyat: "9M" }
+    { isim: "Orban Ⓚ", takim: "Amed SF", fiyat: "6M" },
+    { isim: "Vlahovic", takim: "Beşiktaş", fiyat: "10M" },
+    { isim: "Onuachu", takim: "Trabzonspor", fiyat: "10.5M" },
+    { isim: "Muleka", takim: "Konyaspor", fiyat: "5.5M" },
+    { isim: "Juan", takim: "Göztepe", fiyat: "6.5M" }
   ]
 };
 
@@ -49,7 +49,7 @@ const REHBER_ANALIZLERI = {
   
   "Orta Saha": <>Orta saha tercihleri fantezi ligin çok puan getiren omurgasıdır. Asist beklentisi yüksek, kilit pas atan ve duran topları kullanan yaratıcı oyuncular arasından seçim yapmak, haftayı lider kapatmanızda doğrudan rol oynayacaktır. <strong>Salah ve Muçi bu hafta kesinlikle yazılmalı, hatta kaptan seçimini bunlardan yapabilirsiniz.</strong> Yanlarına beğendiğimiz ve etkili olabileceğine inandığımız orta alan oyuncularını ekledik.</>,
   
-  "Forvet": <>Gol yollarında bitiriciliği yüksek ve takımının penaltıcısı olan forvetleri kadroya dahil etmek her zaman güvenli bir limandır. <strong>Favorileri öne koyduk, farklı tercih yapmak isteyenlere Benedyczak ve Muleka deriz.</strong> Dju'nun durumu takip edilmeli. Formda gördüğümüz hücumcularla listemize devam ettik. Avrupa maçlarından dolayı rotasyonların dikkatle takip edilmesi gerekir. Kadro kaydetme saatine kadar güncel futbol haberlerini kontrol etmeye devam ediyoruz.</>
+  "Forvet": <>Gol yollarında bitiriciliği yüksek ve takımının penaltıcısı olan forvetleri kadroya dahil etmek her zaman güvenli bir limandır. <strong>Favori gördüklerimizi öne koyduk, farklı tercih yapmak isteyenlere Benedyczak ve Pedro Mendes deriz.</strong> Osimhen ve Dju ilk 11 başlamayacaklar gibi son gelişmelere göre. Formda gördüğümüz hücumcularla listemize devam ettik. Avrupa maçlarından dolayı rotasyonların dikkatle takip edilmesi gerekir. Kadro kaydetme saatine kadar güncel futbol haberlerini kontrol etmeye devam ediyoruz.</>
 };
 
 export default function HaftaninAnaliziSayfasi() {
@@ -191,7 +191,7 @@ export default function HaftaninAnaliziSayfasi() {
           color: '#475569',
           fontFamily: ICERIK_FONTU
         }}>
-          <strong>Haftanın Fantezi Futbol Tüyoları:</strong> Fantezi lig uygulamasında kadro stratejilerinizi geliştirmeniz ve değerlendirmelerimizi takip etmeniz için hazırlanan içerikler burada mevcuttur. Her alanda kadro yapınızı güçlendirecek önemli veriler yer almaktadır. Ligde bu hafta kadrolarınıza dahil edebileceğiniz en formda ve bütçe dostu oyuncu önerileri listelenmektedir. Kaleci, defans, orta saha ve forvet mevkileri için özel olarak hazırlanan bu rehberde; oyuncuların takımları ve oyun içi fiyatları yer almaktadır. Haftalık kadro güncellemelerinizi yapmadan önce tüyolarımıza mutlaka göz atın. <strong>Rakiplerine karşı oyun güçleriyle 14. haftanın öne çıkan gol yemez takımı Kocaelispor, atar takımı Trabzonspor olarak görünüyor. İç saha avantajlarıyla Galatasaray, Amed SF ve Beşiktaş değerlendirilmeli. Yetişmemesi durumunda Dju değiştirilebilir. Gençlerbirliği'ne güvenip oyuncu almak isteyenler Mendes, Traore, Gouveia arasından seçim yapabilir.</strong> Temsilcilerimizin Avrupa sahnesinde yapacağı maçlar, sakatlık ve rotasyon senaryoları açısından kritik bir öneme sahiptir. Teknik ekiplerden gelen haberleri yakından incelemeye devam ediyoruz.
+          <strong>Haftanın Fantezi Futbol Tüyoları:</strong> Fantezi lig uygulamasında kadro stratejilerinizi geliştirmeniz ve değerlendirmelerimizi takip etmeniz için hazırlanan içerikler burada mevcuttur. Her alanda kadro yapınızı güçlendirecek önemli veriler yer almaktadır. Ligde bu hafta kadrolarınıza dahil edebileceğiniz en formda ve bütçe dostu oyuncu önerileri listelenmektedir. Kaleci, defans, orta saha ve forvet mevkileri için özel olarak hazırlanan bu rehberde; oyuncuların takımları ve oyun içi fiyatları yer almaktadır. Haftalık kadro güncellemelerinizi yapmadan önce tüyolarımıza mutlaka göz atın. <strong>Rakiplerine karşı oyun güçleriyle 14. haftanın öne çıkan gol yemez takımı Kocaelispor, atar takımı Trabzonspor olarak görünüyor. İç saha avantajlarıyla Galatasaray, Amed SF ve Beşiktaş değerlendirilmeli. Osimhen ve Dju takip edilmeli. Gençlerbirliği'ne güvenip oyuncu almak isteyenler Mendes, Traore, Gouveia, İrfan Can arasından seçim yapabilir.</strong> Temsilcilerimizin Avrupa sahnesinde yapacağı maçlar, sakatlık ve rotasyon senaryoları açısından kritik bir öneme sahiptir. Teknik ekiplerden gelen haberleri yakından incelemeye devam ediyoruz.
         </div>
 
         {/* 4. 📝 GENEL ANALİZ KUTUSU (UZUN SEO REHBERİ) */}
