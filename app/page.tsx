@@ -146,9 +146,9 @@ export default function Home() {
           <li><strong style={{ color: '#1e293b' }}>Alanyaspor:</strong> Aliti, Lima, Elia</li>
           <li><strong style={{ color: '#1e293b' }}>Amed Sportif Faaliyetler:</strong> Orban, Ermal Krasniqi, Dia Saba, Rayan Raveloson, Lafont, Furkan, Umut</li>
           <li><strong style={{ color: '#1e293b' }}>Başakşehir:</strong> Ousseynou Ba, Oliver Kemen, Umut Güneş</li>
-          <li><strong style={{ color: '#1e293b' }}>Beşiktaş:</strong> Emirhan Topçu, Murillo, Leandro Trossard</li>
+          <li><strong style={{ color: '#1e293b' }}>Beşiktaş:</strong> Emirhan Topçu, Murillo, Leandro Trossard, Salih</li>
           <li><strong style={{ color: '#1e293b' }}>Çorum FK:</strong> Çağlar</li>
-          <li><strong style={{ color: '#1e293b' }}>Erzurumspor FK:</strong> Kart sınırında oyuncu bulunmamaktadır.</li>
+          <li><strong style={{ color: '#1e293b' }}>Erzurumspor FK:</strong> Cardoso</li>
           <li><strong style={{ color: '#1e293b' }}>Eyüpspor:</strong> Anıl Yaşar</li>
           <li><strong style={{ color: '#1e293b' }}>Fenerbahçe:</strong> Milan Skriniar, Nélson Semedo</li>
           <li><strong style={{ color: '#1e293b' }}>Galatasaray:</strong> Barış Alper, Davinson Sánchez, Roland Sallai, Rafael Leão</li>
