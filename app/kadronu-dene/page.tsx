@@ -115,9 +115,7 @@ export default function KadronuDenePage() {
     return myTeam.filter((p) => p.position === pos);
   };
 
-  if (!isMounted) {
-    return null;
-  }
+  
 // app/kadronu-dene/page.tsx - PARÇA 3
 
   return (
