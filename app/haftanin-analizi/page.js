@@ -13,8 +13,8 @@ const REHBER_DATA = {
     { isim: "Nübel", takim: "Beşiktaş", fiyat: "5M" }
   ],
   "Defans": [
-    { isim: "Dijksteel Ⓚ", takim: "Kocaelispor", fiyat: "4.5M" },
-    { isim: "Maglica", takim: "Kocaelispor", fiyat: "4.5M" },
+    { isim: "Maglica Ⓚ", takim: "Kocaelispor", fiyat: "4.5M" },
+    { isim: "Dijksteel", takim: "Kocaelispor", fiyat: "4.5M" },
     { isim: "Abdülkerim", takim: "Galatasaray", fiyat: "5.5M" },
     { isim: "Davinson", takim: "Galatasaray", fiyat: "5.5M" },
     { isim: "Murillo", takim: "Beşiktaş", fiyat: "5M" },
