@@ -4,6 +4,7 @@
 import { useState, useEffect } from 'react';
 import { Navbar, Header, Footer, BAŞLIK_FONTU, ICERIK_FONTU } from '../utils';
 import ScrollToTop from '../ScrollToTop';
+import Link from 'next/link';
 import { players } from "@/data/players";
 
 export default function KadronuDenePage() {
@@ -404,6 +405,56 @@ export default function KadronuDenePage() {
           </div>
 
         </div> {/* ANA PANEL KAPANIŞI */}
+
+        {/* 🤖 YAPAY ZEKA HAFTALIK ÖZET VE BLOG YÖNLENDİRME */}
+        <div style={{
+          padding: '16px',
+          backgroundColor: '#f8fafc',
+          borderRadius: '12px',
+          border: '1px solid #e2e8f0',
+          marginBottom: '20px',
+          fontFamily: ICERIK_FONTU
+        }}>
+          <h3 style={{ fontSize: '0.95rem', color: '#132444', fontWeight: 'bold', margin: '0 0 8px 0' }}>
+            🤖 Yapay Zeka: Haftanın En Yüksek Gol & Asist Beklentileri
+          </h3>
+          <p style={{ fontSize: '0.85rem', color: '#475569', margin: '0 0 14px 0', lineHeight: '1.6' }}>
+            Yapay zeka veri modellerine göre bu hafta en yüksek gol beklentisine (xG) sahip ilk 5 oyuncu <strong>Dusan Vlahovic (1.01), Gift Orban (0.74), Paul Onuachu (0.74), Mohamed Salah (0.65) ve Vedat Muriqi (0.63)</strong> olarak öne çıkıyor. Asist beklentisinde (xA) ise ilk 5 sırayı <strong>Orkun Kökçü (0.46), Mohamed Salah (0.45), Ernest Poku (0.40), Ernest Muci (0.40) ve Leandro Trossard (0.38)</strong> paylaşıyor. Kadronuzu kurarken yüksek skor potansiyeli taşıyan bu isimleri değerlendirebilirsiniz.
+          </p>
+
+          {/* BLOG YÖNLENDİRME ÇUBUĞU (Sitenin Mevcut Stiliyle Birebir Uyumlu) */}
+          <div style={{
+            padding: '10px 14px',
+            backgroundColor: '#ffffff',
+            borderRadius: '8px',
+            border: '1px solid #e2e8f0',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            gap: '10px'
+          }}>
+            <span style={{ fontSize: '13px', color: '#334155', fontWeight: 500 }}>
+              30 oyuncunun tamamını görmek için →
+            </span>
+            <Link
+              href="/blog"
+              style={{
+                padding: '6px 14px',
+                backgroundColor: '#fffbeb',
+                color: '#b45309',
+                border: '1px solid #f59e0b',
+                borderRadius: '6px',
+                textDecoration: 'none',
+                fontSize: '13px',
+                fontWeight: 600,
+                whiteSpace: 'nowrap'
+              }}
+            >
+              YZ Tam Liste
+            </Link>
+          </div>
+        </div>
+
 
         {/* REHBER VE SEO METNİ BLOKU */}
         <div style={{
