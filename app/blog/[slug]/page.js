@@ -116,6 +116,13 @@ export default async function BlogDetailPage({ params }) {
               {aktifYazi.content[1]}
             </p>
           )}
+
+{/* Makale İçerik 3. Parça */}
+          {aktifYazi.content && aktifYazi.content[2] && (
+            <p style={{ color: '#334155', fontSize: '1.02rem', lineHeight: '1.65', margin: '0 0 16px 0' }}>
+              {aktifYazi.content[2]}
+            </p>
+          )}
         </article>
 
 
