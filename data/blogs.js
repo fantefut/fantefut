@@ -2,6 +2,22 @@
 
 export const blogsData = [
 {
+    grupAdi: "Süper Lig 14. Hafta ve Fantezi Lig Analizi",
+    yazilar: [
+{
+  "tip": "gundem",
+  "dugmeAdi": "Süper Lig Gündem / Eksikler, Kupa Mesaisi ve Analiz",
+  "slug": "super-lig-cezalilar-kupa-mesaisi-favori-takimlar",
+  "title": "Süper Lig'de Cezalılar Kadroları Zorluyor, Kupa Mesaisi ve Fantezi Lig Favorileri Burada",
+  "description": "Süper Lig'de cezalı isimler ve oranlara göre öne çıkan favoriler netleşirken, Ziraat Türkiye Kupası'nda alınan farklı galibiyetler ve sakatlıktan dönen yıldızlar fantezi futbol oyuncularına yeni fırsatlar sunuyor.",
+  "content": [
+    "Süper Lig'de yeni hafta öncesi cezalılar ve oran analizleri, fantezi lig menajerlerinin kadro planlamasını doğrudan etkiliyor. Haftanın sarı kart cezalıları olan Diomande, Stefan Savic, Mahamadou Susoho, Alex Matos ve Ali Yavuz Kol'un yoklukları aranacak mı? Osimhen'in oynaması ağrılarına bağlı görünüyor, denemeler devam ediyor. Torreira'da sorun görünmezken maça hazır. Fenerbahçe'de Oppong hastalığını atlatırken, Başakşehir maçında ilk 11 olması bekleniyor. Ake ise geniş kadroda olma ihtimali yüksek isimlerden. Güncel eksikler listesinin tamamını FanteFut ana sayfasından inceleyerek kadronuzu garantiye alabilirsiniz. İddaa oranlarına bakıldığında haftanın kazanma şansı en yüksek favorileri sırasıyla Beşiktaş, Galatasaray, Trabzonspor, Gençlerbirliği ve Amed Sportif Faaliyetler olarak öne çıkıyor. Ancak FanteFut ekibi olarak bu haftaki oyun stratejimizde hem fikstür avantajı hem de form grafiğiyle öne çıkan iki net favorimiz bulunuyor: Trabzonspor ve Amed Sportif Faaliyetler. Ayrıca savunma anlamında yine Kocaelispor'a güvenmek istedik. Maddi sıkıntılar yaşandığı söylense de şu ana kadar gayet iyi mücadele etti takım ve Erzurumspor karşısında şansı hak etti.",
+    "Hafta içi oynanan Ziraat Türkiye Kupası 4. Eleme Turu maçları ise Süper Lig ekiplerinin son form durumuna dair önemli ipuçları verdi. Kupada gövde gösterisi yapan Süper Lig temsilcilerinden Kocaelispor sahasında Serik Belediyespor'u 5-0 mağlup ederken, Fatih Karagümrük deplasmanda Orduspor'u 5-2, Samsunspor ise Eskişehir Anadolu SF'yi 3-0 ile geçti. Amed Sportif Faaliyetler Karşıyaka karşısında 3-0'lık net bir skorla tur atlarken, Antalyaspor da Bursa Yıldırımspor'u 3-2 yenmeyi başardı. Fantezi lig açısından haftanın en heyecan verici gelişmesi ise Kocaelispor cephesinde yaşandı; takımdan ayrılan Jovanovic sonrası gözlerin çevrildiği yeşil-siyahlılarda, 116 günlük sakatlık hasretine son veren Hırvat golcü Bruno Petkovic sahalara dönüşünü golle süsleyerek ilerleyen haftalar için menajerlere güçlü bir sinyal verdi. Eyüpspor ise bugün U19 takımıyla kupa maçına çıkacağını açıkladı."
+  ]
+}
+]
+},
+{
     grupAdi: "Süper Lig 13. Hafta ve Fantezi Lig Analizi",
     yazilar: [
 {
