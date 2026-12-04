@@ -13,9 +13,9 @@ const SUPER_LIG_TAKIMLARI = [
 
 const FORM_VERILERI = {
   "Alanyaspor": "BGMGBGBMMMMMM", "Amed Sportif Faaliyetler": "GMGBGGBGGGMMG", "Başakşehir": "GMBMMGBGMGGGG", "Beşiktaş": "GMGGGMGMGBGGB", "Çorum FK": "BMMGGMGGMGMMM", 
-  "Erzurumspor FK": "MMBGMGBGGMMMM", "Eyüpspor": "MMGMMMMMMMMMM", "Fenerbahçe": "MGGMBGGGMMGBG", "Galatasaray": "BGGGGMGGGGGGB", "Gaziantep FK": "BGMGBMMMMMMMM", 
+  "Erzurumspor FK": "MMBGMGBGGMMMM", "Eyüpspor": "MMGMMMMMMMMMM", "Fenerbahçe": "MGGMBGGGMMGBG", "Galatasaray": "BGGGGMGGGGGGBG", "Gaziantep FK": "BGMGBMMMMMMMM", 
   "Gençlerbirliği": "GGBMMMBMMGMGM", "Göztepe": "BMMMBBGGGGMGM", "Kasımpaşa": "BGBBGBMGGBGGM", "Kocaelispor": "MGGGMGMMGBGBG", "Konyaspor": "MMMMGBBMGMMMG", 
-  "Rizespor": "GMGMGBMMMBGGG", "Samsunspor": "BGMMMMMMMMGMG", "Trabzonspor": "BGMGMGGGGGGGG"
+  "Rizespor": "GMGMGBMMMBGGGM", "Samsunspor": "BGMMMMMMMMGMG", "Trabzonspor": "BGMGMGGGGGGGG"
 };
 
 export default function FormDurumuSayfasi() {

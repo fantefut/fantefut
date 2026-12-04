@@ -5,17 +5,17 @@ import { Navbar, Header, Footer, BAŞLIK_FONTU, ICERIK_FONTU } from '../utils';
 import ScrollToTop from '../ScrollToTop';
 
 
-// 📊 GÜNCELLENMİŞ EN SON VERİ HAVUZU (Beşiktaş 1-1 Galatasaray Skoru Eklendi)
+// 📊 GÜNCELLENMİŞ EN SON VERİ HAVUZU (Galatasaray 2-0 Rizespor Skoru Eklendi)
 const PUAN_DATA = [
-  { sira: 1, takim: "Galatasaray", o: 13, g: 10, b: 2, m: 1, ag: 30, yg: 17, av: 13, p: 32 }, // 🟢 1 puan eklendi, maç eksiğini tamamlayıp liderliğe yükseldi.
-  { sira: 2, takim: "Trabzonspor", o: 13, g: 10, b: 1, m: 2, ag: 28, yg: 8, av: 20, p: 31 }, // 🔻 2. sıraya geriledi.
-  { sira: 3, takim: "Beşiktaş", o: 13, g: 8, b: 2, m: 3, ag: 28, yg: 15, av: 13, p: 26 }, // 🟢 1 puan eklendi, +13 averajla (+12 averajlı Amed SF'yi geçip) 3. sıraya çıktı.
-  { sira: 4, takim: "Amed SF", o: 13, g: 8, b: 2, m: 3, ag: 30, yg: 18, av: 12, p: 26 }, // 🔻 Averajla 4. sıraya geriledi.
+  { sira: 1, takim: "Galatasaray", o: 14, g: 11, b: 2, m: 1, ag: 32, yg: 17, av: 15, p: 35 }, // 🟢 3 puan ve +2 averaj eklendi, maç fazlasıyla liderliğini pekiştirdi.
+  { sira: 2, takim: "Trabzonspor", o: 13, g: 10, b: 1, m: 2, ag: 28, yg: 8, av: 20, p: 31 },
+  { sira: 3, takim: "Beşiktaş", o: 13, g: 8, b: 2, m: 3, ag: 28, yg: 15, av: 13, p: 26 },
+  { sira: 4, takim: "Amed SF", o: 13, g: 8, b: 2, m: 3, ag: 30, yg: 18, av: 12, p: 26 },
   { sira: 5, takim: "Fenerbahçe", o: 13, g: 7, b: 2, m: 4, ag: 34, yg: 12, av: 22, p: 23 },
   { sira: 6, takim: "Başakşehir", o: 13, g: 7, b: 2, m: 4, ag: 28, yg: 20, av: 8, p: 23 },
   { sira: 7, takim: "Kasımpaşa", o: 13, g: 6, b: 5, m: 2, ag: 21, yg: 15, av: 6, p: 23 },
   { sira: 8, takim: "Kocaelispor", o: 13, g: 7, b: 2, m: 4, ag: 16, yg: 11, av: 5, p: 23 },
-  { sira: 9, takim: "Rizespor", o: 13, g: 6, b: 2, m: 5, ag: 18, yg: 18, av: 0, p: 20 },
+  { sira: 9, takim: "Rizespor", o: 14, g: 6, b: 2, m: 6, ag: 18, yg: 20, av: -2, p: 20 }, // 🔴 Mağlubiyetle 20 puanda kaldı, averajı -2'ye düştü ancak sırası değişmedi.
   { sira: 10, takim: "Göztepe", o: 13, g: 5, b: 3, m: 5, ag: 23, yg: 20, av: 3, p: 18 },
   { sira: 11, takim: "Çorum FK", o: 13, g: 5, b: 1, m: 7, ag: 23, yg: 26, av: -3, p: 16 },
   { sira: 12, takim: "Gençlerbirliği", o: 13, g: 4, b: 2, m: 7, ag: 14, yg: 24, av: -10, p: 14 },
@@ -26,6 +26,7 @@ const PUAN_DATA = [
   { sira: 17, takim: "Gaziantep FK", o: 13, g: 2, b: 2, m: 9, ag: 10, yg: 22, av: -12, p: 8 },
   { sira: 18, takim: "Eyüpspor", o: 13, g: 1, b: 0, m: 12, ag: 4, yg: 36, av: -32, p: 3 }
 ];
+
 
 
 
@@ -145,7 +146,7 @@ export default function PuanDurumuSayfasi() {
           color: '#475569',
           fontFamily: ICERIK_FONTU
         }}>
-          <strong>Güncel Puan Durumu ve Fantezi Lig Analizi:</strong> Takımların oynadıkları maç sayısı, galibiyet, beraberlik ve mağlubiyet sayıları ile birlikte attıkları, yedikleri goller, averaj verileri ve güncel lig sıralamaları bu sayfada anlık olarak listelenmektedir. Avrupa kotası ve küme düşme potasını gösteren renkli göstergelerimiz sayesinde ligdeki son durumu kolayca takip edebilirsiniz. Fantezi futbol kadrolarınızı kurarken puan durumundaki sıralamaları, takımların gol yollarındaki performanslarını ve savunma güçlerini analiz etmek kritik önem taşır. Lig sıralaması, sezonun ilerleyen haftalarında takımların saha içi motivasyonunu doğrudan belirleyen en önemli faktördür. Şampiyonluk yarışındaki veya Avrupa kupaları kotasını kovalayan kulüpler her maça mutlak galibiyet parolasıyla çıktıkları için hücum hatları çok daha yüksek skor üretme potansiyeli taşır. Benzer şekilde küme düşme hattından kurtulmaya çalışan ekiplerin iç saha maçlarındaki yüksek mücadele direnci, özellikle sürpriz golcü ve orta saha tercihleri arayan menajerler için değerli fırsatlar yaratır. Buna karşılık ligde herhangi bir hedefi kalmayan orta sıra takımlarında genç oyunculara şans verilmesi gibi durumlar yaşanabileceğinden, puan cetvelindeki konumları düzenli takip etmek beklenmedik puan kayıplarını önler. Haftalık kadro kurulumlarınızı genel form ile iç saha ve deplasman grafiklerini yansıtan tablolarla birlikte buradaki güncel puan durumu verileri ışığında güvenle yapabilir, fantezi futbol liginizde fark yaratacak stratejiler geliştirebilirsiniz. Konyaspor açılış maçında kazanarak düşme potasından kurtuldu. Gaziantep FK'nin son dakikada bulduğu gol puan için yeterli olmadı. Başakşehir, zayıf rakibi Eyüpspor'a karşı kazanırken, tüyolarda analizimizde belirttiğimiz gibi kalesinde gole engel olamadı. Fenerbahçe, rakiplerinin kritik maçları öncesi Erzurumspor'u yenerek 5. sıraya yükseldi. Trabzonspor Göztepe'yi deplasmanda 1-0 mağlup etti. Derbinin berabere bitmesiyle hafta sona ererken, Avrupa potasında Galatasaray, Trabzonspor, Beşiktaş ve Amed SF bulunuyor. Düşme potasında ise Samsunspor, Gaziantep FK ve son sırada bitirmesine kesin gözüyle bakılan Eyüpspor var.
+          <strong>Güncel Puan Durumu ve Fantezi Lig Analizi:</strong> Takımların oynadıkları maç sayısı, galibiyet, beraberlik ve mağlubiyet sayıları ile birlikte attıkları, yedikleri goller, averaj verileri ve güncel lig sıralamaları bu sayfada anlık olarak listelenmektedir. Avrupa kotası ve küme düşme potasını gösteren renkli göstergelerimiz sayesinde ligdeki son durumu kolayca takip edebilirsiniz. Fantezi futbol kadrolarınızı kurarken puan durumundaki sıralamaları, takımların gol yollarındaki performanslarını ve savunma güçlerini analiz etmek kritik önem taşır. Lig sıralaması, sezonun ilerleyen haftalarında takımların saha içi motivasyonunu doğrudan belirleyen en önemli faktördür. Şampiyonluk yarışındaki veya Avrupa kupaları kotasını kovalayan kulüpler her maça mutlak galibiyet parolasıyla çıktıkları için hücum hatları çok daha yüksek skor üretme potansiyeli taşır. Benzer şekilde küme düşme hattından kurtulmaya çalışan ekiplerin iç saha maçlarındaki yüksek mücadele direnci, özellikle sürpriz golcü ve orta saha tercihleri arayan menajerler için değerli fırsatlar yaratır. Buna karşılık ligde herhangi bir hedefi kalmayan orta sıra takımlarında genç oyunculara şans verilmesi gibi durumlar yaşanabileceğinden, puan cetvelindeki konumları düzenli takip etmek beklenmedik puan kayıplarını önler. Haftalık kadro kurulumlarınızı genel form ile iç saha ve deplasman grafiklerini yansıtan tablolarla birlikte buradaki güncel puan durumu verileri ışığında güvenle yapabilir, fantezi futbol liginizde fark yaratacak stratejiler geliştirebilirsiniz. Galatasaray açılış maçında hata yapmadı, Rizespor'u mağlup ederek liderliğini sürdürdü. Avrupa potasında Galatasaray, Trabzonspor, Beşiktaş ve Amed SF bulunuyor. Düşme potasında ise Samsunspor, Gaziantep FK ve son sırada bitirmesine kesin gözüyle bakılan Eyüpspor var.
         </div>
 
         <Footer />
