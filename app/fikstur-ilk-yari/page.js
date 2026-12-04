@@ -158,7 +158,7 @@ const DATA = {
     "Beşiktaş 1-1 Galatasaray | Pazartesi 21:00"
   ],
   "14. Hafta": [
-    "Galatasaray 2-0 Rizespor | Cuma 20:00",
+    "Galatasaray 3-2 Rizespor | Cuma 20:00",
     "Konyaspor-Gaziantep FK | Cumartesi 13:30",
     "Amed SF-Alanyaspor | Cumartesi 16:00",
     "Başakşehir-Fenerbahçe | Cumartesi 19:00",

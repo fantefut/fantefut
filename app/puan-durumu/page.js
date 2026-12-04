@@ -7,7 +7,7 @@ import ScrollToTop from '../ScrollToTop';
 
 // 📊 GÜNCELLENMİŞ EN SON VERİ HAVUZU (Galatasaray 2-0 Rizespor Skoru Eklendi)
 const PUAN_DATA = [
-  { sira: 1, takim: "Galatasaray", o: 14, g: 11, b: 2, m: 1, ag: 32, yg: 17, av: 15, p: 35 }, // 🟢 3 puan ve +2 averaj eklendi, maç fazlasıyla liderliğini pekiştirdi.
+  { sira: 1, takim: "Galatasaray", o: 14, g: 11, b: 2, m: 1, ag: 33, yg: 19, av: 14, p: 35 }, // 🟢 3 puan ve +2 averaj eklendi, maç fazlasıyla liderliğini pekiştirdi.
   { sira: 2, takim: "Trabzonspor", o: 13, g: 10, b: 1, m: 2, ag: 28, yg: 8, av: 20, p: 31 },
   { sira: 3, takim: "Beşiktaş", o: 13, g: 8, b: 2, m: 3, ag: 28, yg: 15, av: 13, p: 26 },
   { sira: 4, takim: "Amed SF", o: 13, g: 8, b: 2, m: 3, ag: 30, yg: 18, av: 12, p: 26 },
@@ -15,7 +15,7 @@ const PUAN_DATA = [
   { sira: 6, takim: "Başakşehir", o: 13, g: 7, b: 2, m: 4, ag: 28, yg: 20, av: 8, p: 23 },
   { sira: 7, takim: "Kasımpaşa", o: 13, g: 6, b: 5, m: 2, ag: 21, yg: 15, av: 6, p: 23 },
   { sira: 8, takim: "Kocaelispor", o: 13, g: 7, b: 2, m: 4, ag: 16, yg: 11, av: 5, p: 23 },
-  { sira: 9, takim: "Rizespor", o: 14, g: 6, b: 2, m: 6, ag: 18, yg: 20, av: -2, p: 20 }, // 🔴 Mağlubiyetle 20 puanda kaldı, averajı -2'ye düştü ancak sırası değişmedi.
+  { sira: 9, takim: "Rizespor", o: 14, g: 6, b: 2, m: 6, ag: 20, yg: 21, av: -1, p: 20 }, // 🔴 Mağlubiyetle 20 puanda kaldı, averajı -2'ye düştü ancak sırası değişmedi.
   { sira: 10, takim: "Göztepe", o: 13, g: 5, b: 3, m: 5, ag: 23, yg: 20, av: 3, p: 18 },
   { sira: 11, takim: "Çorum FK", o: 13, g: 5, b: 1, m: 7, ag: 23, yg: 26, av: -3, p: 16 },
   { sira: 12, takim: "Gençlerbirliği", o: 13, g: 4, b: 2, m: 7, ag: 14, yg: 24, av: -10, p: 14 },
