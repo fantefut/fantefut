@@ -13,7 +13,7 @@ const SUPER_LIG_TAKIMLARI = [
 ];
 
 const ILK_OYUNCULAR = {
-  "Alanyaspor": "Lima - Cezalı - Sarı kart - 16. hafta\nYusuf - Şüpheli - Belli değil - Belli değil", "Amed Sportif Faaliyetler": "Dia Saba - Cezalı - Sarı kart - 16. hafta\nKrasniqi - Şüpheli - Darbe - Belli değil\nDiagne - Ayrıldı - Bilinmiyor - Fesih", "Başakşehir": "Emin - Sakat - Ameliyat - Sezon sonu\nOperi - Sakat - Ameliyat - Mart ayı\nYusuf - Sakat - Menisküs - Aralık sonu\nFayzullayev - Şüpheli - Belli değil - Belli değil\nBa - Şüpheli - Belli değil - Belli değil", "Beşiktaş": "", "Çorum FK": "Diomande - Cezalı - Sarı kart - 15. hafta\nCengiz - Şüpheli - Belli değil - Belli değil\nBerat - Sakat - Adale - Ocak ayı\nSmolcic - Sakat - Adale - Belli değil\nGökhan - Sakat - Adale - Belli değil", 
+  "Alanyaspor": "Lima - Cezalı - Sarı kart - 16. hafta\nYusuf - Şüpheli - Belli değil - Belli değil", "Amed Sportif Faaliyetler": "Furkan - Cezalı - Sarı kart - 16. hafta\nDia Saba - Cezalı - Sarı kart - 16. hafta\nKrasniqi - Şüpheli - Darbe - Belli değil\nDiagne - Ayrıldı - Bilinmiyor - Fesih", "Başakşehir": "Emin - Sakat - Ameliyat - Sezon sonu\nOperi - Sakat - Ameliyat - Mart ayı\nYusuf - Sakat - Menisküs - Aralık sonu\nFayzullayev - Şüpheli - Belli değil - Belli değil\nBa - Şüpheli - Belli değil - Belli değil", "Beşiktaş": "", "Çorum FK": "Diomande - Cezalı - Sarı kart - 15. hafta\nCengiz - Şüpheli - Belli değil - Belli değil\nBerat - Sakat - Adale - Ocak ayı\nSmolcic - Sakat - Adale - Belli değil\nGökhan - Sakat - Adale - Belli değil", 
   "Erzurumspor FK": "Mujakic - Şüpheli - Belli değil - Beli değil\nEbosele - Sakat - Hamstring - Ocak ayı", "Eyüpspor": "Moldovan - Kadro dışı - Yönetim - Transfer\nEl Yamiq - Kadro dışı - Yönetim - Transfer\nSabiri - Kadro dışı - Yönetim - Transfer\nPintor - Şüpheli - Belli değil - Belli değil\nBoutobba - Kadro dışı - Yönetim - Transfer", 
   "Fenerbahçe": "Oosterwolde - Liste dışı - Ameliyat oldu - Aralık ayı\nAsensio - Sakat - Diz - Ocak sonu\nAmara Diouf - Liste dışı - Özel program - Belli değil",
   "Galatasaray": "Davinson - Cezalı - Sarı kart - 16. hafta\nOsimhen - Şüpheli - Belli değil - Belli değil\nLeao - Sakat - Adale - Aralık sonu", "Gaziantep FK": "Camara - Sakat - Omuz - Belli değil\nTobiasz - Şüpheli - Belli değil - Belli değil\nFuat Bavuk - Sakat - Ayak b. - Belli değil\nStewart - Şüpheli - Belli değil - Belli değil\nSylla - Şüpheli - Belli değil - Belli değil", 
@@ -104,7 +104,7 @@ export default function Home() {
   fontFamily: ICERIK_FONTU,
   width: '100%'
 }}>
-  <strong>Eksik Listesi Analizi:</strong> Süper Lig'de her hafta yeni heyecan başlarken, fantezi futbol kadrolarında değişikliğe gidecek katılımcılar için sakat ve cezalı oyuncular büyük önem taşıyor. Beklenmedik puan kayıpları yaşamamak adına, takımların güncel eksiklerini aşağıdan inceleyebilirsiniz. Sarı kart sınırındaki oyuncular, eksik listesinin altına eklendi. Havuzumuzdaki veriler resmi açıklamalar doğrultusunda anlık güncellenmektedir. Son güncelleme: 05.12.2026 16:34
+  <strong>Eksik Listesi Analizi:</strong> Süper Lig'de her hafta yeni heyecan başlarken, fantezi futbol kadrolarında değişikliğe gidecek katılımcılar için sakat ve cezalı oyuncular büyük önem taşıyor. Beklenmedik puan kayıpları yaşamamak adına, takımların güncel eksiklerini aşağıdan inceleyebilirsiniz. Sarı kart sınırındaki oyuncular, eksik listesinin altına eklendi. Havuzumuzdaki veriler resmi açıklamalar doğrultusunda anlık güncellenmektedir. Son güncelleme: 05.12.2026 16:46
 </div>
 
         {/* Tüm takımların listelendiği ana döngü */}
@@ -143,8 +143,8 @@ export default function Home() {
           flexDirection: 'column',
           gap: '8px' // Takımlar arasındaki dikey boşluk (6px-10px arası değiştirebilirsin)
         }}>
-          <li><strong style={{ color: '#1e293b' }}>Alanyaspor:</strong> Aliti, Elia</li>
-          <li><strong style={{ color: '#1e293b' }}>Amed Sportif Faaliyetler:</strong> Orban, Ermal Krasniqi, Rayan Raveloson, Lafont, Furkan, Umut</li>
+          <li><strong style={{ color: '#1e293b' }}>Alanyaspor:</strong> Aliti, Elia, Maestro</li>
+          <li><strong style={{ color: '#1e293b' }}>Amed Sportif Faaliyetler:</strong> Orban, Ermal Krasniqi, Rayan Raveloson, Lafont, Umut</li>
           <li><strong style={{ color: '#1e293b' }}>Başakşehir:</strong> Ousseynou Ba, Oliver Kemen, Umut Güneş</li>
           <li><strong style={{ color: '#1e293b' }}>Beşiktaş:</strong> Emirhan Topçu, Murillo, Leandro Trossard, Salih</li>
           <li><strong style={{ color: '#1e293b' }}>Çorum FK:</strong> Çağlar</li>
