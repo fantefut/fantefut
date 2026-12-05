@@ -5,9 +5,9 @@ import { Navbar, Header, Footer, BAŞLIK_FONTU, ICERIK_FONTU } from '../utils';
 import ScrollToTop from '../ScrollToTop';
 
 
-// 📊 GÜNCELLENMİŞ EN SON VERİ HAVUZU (Galatasaray 2-0 Rizespor Skoru Eklendi)
+// 📊 GÜNCELLENMİŞ EN SON VERİ HAVUZU (Konyaspor 2-0 Gaziantep FK Skoru Eklendi)
 const PUAN_DATA = [
-  { sira: 1, takim: "Galatasaray", o: 14, g: 11, b: 2, m: 1, ag: 33, yg: 19, av: 14, p: 35 }, // 🟢 3 puan ve +2 averaj eklendi, maç fazlasıyla liderliğini pekiştirdi.
+  { sira: 1, takim: "Galatasaray", o: 14, g: 11, b: 2, m: 1, ag: 33, yg: 19, av: 14, p: 35 },
   { sira: 2, takim: "Trabzonspor", o: 13, g: 10, b: 1, m: 2, ag: 28, yg: 8, av: 20, p: 31 },
   { sira: 3, takim: "Beşiktaş", o: 13, g: 8, b: 2, m: 3, ag: 28, yg: 15, av: 13, p: 26 },
   { sira: 4, takim: "Amed SF", o: 13, g: 8, b: 2, m: 3, ag: 30, yg: 18, av: 12, p: 26 },
@@ -15,17 +15,18 @@ const PUAN_DATA = [
   { sira: 6, takim: "Başakşehir", o: 13, g: 7, b: 2, m: 4, ag: 28, yg: 20, av: 8, p: 23 },
   { sira: 7, takim: "Kasımpaşa", o: 13, g: 6, b: 5, m: 2, ag: 21, yg: 15, av: 6, p: 23 },
   { sira: 8, takim: "Kocaelispor", o: 13, g: 7, b: 2, m: 4, ag: 16, yg: 11, av: 5, p: 23 },
-  { sira: 9, takim: "Rizespor", o: 14, g: 6, b: 2, m: 6, ag: 20, yg: 21, av: -1, p: 20 }, // 🔴 Mağlubiyetle 20 puanda kaldı, averajı -2'ye düştü ancak sırası değişmedi.
+  { sira: 9, takim: "Rizespor", o: 14, g: 6, b: 2, m: 6, ag: 20, yg: 21, av: -1, p: 20 },
   { sira: 10, takim: "Göztepe", o: 13, g: 5, b: 3, m: 5, ag: 23, yg: 20, av: 3, p: 18 },
   { sira: 11, takim: "Çorum FK", o: 13, g: 5, b: 1, m: 7, ag: 23, yg: 26, av: -3, p: 16 },
-  { sira: 12, takim: "Gençlerbirliği", o: 13, g: 4, b: 2, m: 7, ag: 14, yg: 24, av: -10, p: 14 },
-  { sira: 13, takim: "Erzurumspor FK", o: 13, g: 4, b: 2, m: 7, ag: 10, yg: 21, av: -11, p: 14 },
-  { sira: 14, takim: "Alanyaspor", o: 13, g: 3, b: 3, m: 7, ag: 11, yg: 22, av: -11, p: 12 },
-  { sira: 15, takim: "Konyaspor", o: 13, g: 3, b: 2, m: 8, ag: 10, yg: 19, av: -9, p: 11 },
+  { sira: 12, takim: "Konyaspor", o: 14, g: 4, b: 2, m: 8, ag: 12, yg: 19, av: -7, p: 14 }, // 🟢 3 puan ve +2 averaj eklendi, 15. sıradan 12. sıraya yükseldi.
+  { sira: 13, takim: "Gençlerbirliği", o: 13, g: 4, b: 2, m: 7, ag: 14, yg: 24, av: -10, p: 14 },
+  { sira: 14, takim: "Erzurumspor FK", o: 13, g: 4, b: 2, m: 7, ag: 10, yg: 21, av: -11, p: 14 },
+  { sira: 15, takim: "Alanyaspor", o: 13, g: 3, b: 3, m: 7, ag: 11, yg: 22, av: -11, p: 12 },
   { sira: 16, takim: "Samsunspor", o: 13, g: 3, b: 1, m: 9, ag: 15, yg: 29, av: -14, p: 10 },
-  { sira: 17, takim: "Gaziantep FK", o: 13, g: 2, b: 2, m: 9, ag: 10, yg: 22, av: -12, p: 8 },
+  { sira: 17, takim: "Gaziantep FK", o: 14, g: 2, b: 2, m: 10, ag: 10, yg: 24, av: -14, p: 8 }, // 🔴 Mağlubiyetle 8 puanda kaldı, averajı -14 oldu ancak sırası değişmedi.
   { sira: 18, takim: "Eyüpspor", o: 13, g: 1, b: 0, m: 12, ag: 4, yg: 36, av: -32, p: 3 }
 ];
+
 
 
 
