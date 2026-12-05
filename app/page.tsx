@@ -104,7 +104,7 @@ export default function Home() {
   fontFamily: ICERIK_FONTU,
   width: '100%'
 }}>
-  <strong>Eksik Listesi Analizi:</strong> Süper Lig'de her hafta yeni heyecan başlarken, fantezi futbol kadrolarında değişikliğe gidecek katılımcılar için sakat ve cezalı oyuncular büyük önem taşıyor. Beklenmedik puan kayıpları yaşamamak adına, takımların güncel eksiklerini aşağıdan inceleyebilirsiniz. Sarı kart sınırındaki oyuncular, eksik listesinin altına eklendi. Havuzumuzdaki veriler resmi açıklamalar doğrultusunda anlık güncellenmektedir. Son güncelleme: 04.12.2026 21:53
+  <strong>Eksik Listesi Analizi:</strong> Süper Lig'de her hafta yeni heyecan başlarken, fantezi futbol kadrolarında değişikliğe gidecek katılımcılar için sakat ve cezalı oyuncular büyük önem taşıyor. Beklenmedik puan kayıpları yaşamamak adına, takımların güncel eksiklerini aşağıdan inceleyebilirsiniz. Sarı kart sınırındaki oyuncular, eksik listesinin altına eklendi. Havuzumuzdaki veriler resmi açıklamalar doğrultusunda anlık güncellenmektedir. Son güncelleme: 05.12.2026 11:09
 </div>
 
         {/* Tüm takımların listelendiği ana döngü */}
@@ -222,10 +222,10 @@ export default function Home() {
           </p>
 
           <h4 style={{ margin: '14px 0 6px 0', fontSize: '1.05em' }}>
-            14. Hafta Öncesi Öne Çıkan Sakat ve Cezalı Oyuncular
+            15. Hafta Öncesi Öne Çıkan Sakat ve Cezalı Oyuncular
           </h4>
           <p style={{ margin: '0 0 12px 0' }}>
-            İçinde bulunduğumuz haftadaki güncel gelişmelere baktığımızda; Kasımpaşa'da Ali Yavuz Kol cezalı duruma düştü. Gençlerbirliği'nde Perdo sakatlanıp çıktı. Çorum FK - Kocaelispor maçında ise ilk yarıda sakatlık yaşayan Agyei ve Cengiz Ünder maça devam edemezken 45+2'de sarı gören Diomande haftaya sahada olmayacak aynı şekilde son anlarda kart gören Susoho da. Leao'nun sakatlığı sürüyor. Birçok oyuncu da kart sınırına ulaştı. Oppong, hastalığı nedeniyle Fenerbahçe forması giyemedi bu hafta. Mujakic ise ilk yarıda iki kez yere bıraktı kendini ve oyuna devam edemedi. Göztepe - Trabzonspor maçında, Miroshi sakatlanıp çıktı, Savic ve Matos cezalı duruma düştü. Galatasaray'da Torreira sakatlanırken, Barış Alper de 3 sarı karta ulaşanlardan oldu. Kocaelispor'da Jovanovic ile yollar ayrıldı, Agyei için sol arka uyluk sakatlığı açıklaması yapıldı.
+            İçinde bulunduğumuz haftadaki güncel gelişmelere baktığımızda; Galatasaray - Rizespor maçında konuk ekip stoperi Mocsi oyuna devam edemedi yerini Sagnan'a bıraktı. Kaleci Zafer 3. golde darbe aldı, kendini denedi 72'de çıktı. Ev sahibinde Davinson sarı kart görerek Eyüpspor maçında cezalı duruma düştü. Osimhen ve Leao'nun sakatlıkları sürüyor.
           </p>
 
           <h4 style={{ margin: '14px 0 6px 0', fontSize: '1.05em' }}>
