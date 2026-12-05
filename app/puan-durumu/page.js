@@ -5,14 +5,14 @@ import { Navbar, Header, Footer, BAŞLIK_FONTU, ICERIK_FONTU } from '../utils';
 import ScrollToTop from '../ScrollToTop';
 
 
-// 📊 GÜNCELLENMİŞ EN SON VERİ HAVUZU (Amed SF 1-1 Alanyaspor Skoru Eklendi)
+// 📊 GÜNCELLENMİŞ EN SON VERİ HAVUZU (Başakşehir 2-2 Fenerbahçe Skoru Eklendi)
 const PUAN_DATA = [
   { sira: 1, takim: "Galatasaray", o: 14, g: 11, b: 2, m: 1, ag: 33, yg: 19, av: 14, p: 35 },
   { sira: 2, takim: "Trabzonspor", o: 13, g: 10, b: 1, m: 2, ag: 28, yg: 8, av: 20, p: 31 },
-  { sira: 3, takim: "Amed SF", o: 14, g: 8, b: 3, m: 3, ag: 31, yg: 19, av: 12, p: 27 }, // 🟡 1 puan aldı, averajı +12 olarak kaldı ve Beşiktaş'ı geçerek 3. sıraya yükseldi.
+  { sira: 3, takim: "Amed SF", o: 14, g: 8, b: 3, m: 3, ag: 31, yg: 19, av: 12, p: 27 },
   { sira: 4, takim: "Beşiktaş", o: 13, g: 8, b: 2, m: 3, ag: 28, yg: 15, av: 13, p: 26 },
-  { sira: 5, takim: "Fenerbahçe", o: 13, g: 7, b: 2, m: 4, ag: 34, yg: 12, av: 22, p: 23 },
-  { sira: 6, takim: "Başakşehir", o: 13, g: 7, b: 2, m: 4, ag: 28, yg: 20, av: 8, p: 23 },
+  { sira: 5, takim: "Fenerbahçe", o: 14, g: 7, b: 3, m: 4, ag: 36, yg: 14, av: 22, p: 24 }, // 🟡 1 puan aldı, averajı +22 olarak kaldı ve 5. sıradaki yerini korudu.
+  { sira: 6, takim: "Başakşehir", o: 14, g: 7, b: 3, m: 4, ag: 30, yg: 22, av: 8, p: 24 }, // 🟡 1 puan aldı, averajı +8 olarak kaldı ve 6. sıradaki yerini korudu.
   { sira: 7, takim: "Kasımpaşa", o: 13, g: 6, b: 5, m: 2, ag: 21, yg: 15, av: 6, p: 23 },
   { sira: 8, takim: "Kocaelispor", o: 13, g: 7, b: 2, m: 4, ag: 16, yg: 11, av: 5, p: 23 },
   { sira: 9, takim: "Rizespor", o: 14, g: 6, b: 2, m: 6, ag: 20, yg: 21, av: -1, p: 20 },
@@ -21,11 +21,12 @@ const PUAN_DATA = [
   { sira: 12, takim: "Konyaspor", o: 14, g: 4, b: 2, m: 8, ag: 12, yg: 19, av: -7, p: 14 },
   { sira: 13, takim: "Gençlerbirliği", o: 13, g: 4, b: 2, m: 7, ag: 14, yg: 24, av: -10, p: 14 },
   { sira: 14, takim: "Erzurumspor FK", o: 13, g: 4, b: 2, m: 7, ag: 10, yg: 21, av: -11, p: 14 },
-  { sira: 15, takim: "Alanyaspor", o: 14, g: 3, b: 4, m: 7, ag: 12, yg: 23, av: -11, p: 13 }, // 🟡 1 puan aldı, averajı -11 olarak kaldı ve 15. sıradaki yerini korudu.
+  { sira: 15, takim: "Alanyaspor", o: 14, g: 3, b: 4, m: 7, ag: 12, yg: 23, av: -11, p: 13 },
   { sira: 16, takim: "Samsunspor", o: 13, g: 3, b: 1, m: 9, ag: 15, yg: 29, av: -14, p: 10 },
   { sira: 17, takim: "Gaziantep FK", o: 14, g: 2, b: 2, m: 10, ag: 10, yg: 24, av: -14, p: 8 },
   { sira: 18, takim: "Eyüpspor", o: 13, g: 1, b: 0, m: 12, ag: 4, yg: 36, av: -32, p: 3 }
 ];
+
 
 
 
