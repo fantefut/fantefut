@@ -394,7 +394,7 @@ export default function FiksturIkinciYariSayfasi() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          <strong>Süper Lig Fikstür Notu:</strong> İlk devrenin bitmesine yaklaşmışken bu maçlar daha da önem kazanıyor farkların kapanması açısından. Süper Lig sezonunun ikinci devresinde oynanacak karşılaşmalar, haftalık maç programları ve planlama tarihleri aşağıda listelenmektedir. Kadro mühendisliği süreçlerinizde takımların dönemsel fikstür dengesini buradan analiz edebilirsiniz. Tarihler belli oldukça 'Tarih Açıklanmadı' yazıları yerine maç günü ve saati yazılacaktır.
+          Süper Lig'in ikinci yarısında oynanacak karşılaşmaların haftalık fikstürünü inceleyin. Takımların maç tarihlerini, başlama saatlerini ve karşılaşma sonuçlarını takip ederek sezonun kalan bölümündeki maç programına göz atın. <strong>Son güncelleme: 06.12.2026 14:36</strong>
         </div>
 
         {/* 🔄 ORTALI MOBİL GEÇİŞ KÖPRÜSÜ */}

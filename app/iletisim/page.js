@@ -29,14 +29,14 @@ export default function IletisimSayfasi() {
           <div className="bg-slate-50 p-6 rounded-xl border border-slate-200 shadow-2xs">
             <h2 className="text-xl text-[#132444] font-bold mb-3">✉️ Bize Ulaşın</h2>
             <p className="text-slate-600 text-[14.5px] leading-relaxed mb-4">
-              FanteFut bilgi platformu hakkındaki tüm geri bildirimleriniz, içerik düzeltme talepleriniz, veri ortaklığı önerileriniz veya kurumsal reklam iş birlikleriniz için bizimle doğrudan resmi e-posta adresimiz üzerinden irtibata geçebilirsiniz. Ekibimiz tüm mesajları titizlikle incelemektedir.
+              FanteFut hakkındaki görüş, öneri ve geri bildirimlerinizi bizimle paylaşabilirsiniz. Sitede yer alan bilgilerle ilgili düzeltme talepleri, veri ortaklığı önerileri ve reklam iş birlikleri için aşağıdaki e-posta adresinden bize ulaşabilirsiniz.
             </p>
             <div className="bg-white p-4 rounded-lg border border-slate-100 flex flex-col gap-2">
               <p className="m-0 text-slate-700 text-[14.5px]">
-                <strong className="text-slate-900 font-bold">Kurumsal E-posta:</strong> info.fantefut@gmail.com
+                <strong className="text-slate-900 font-bold">E-posta:</strong> info.fantefut@gmail.com
               </p>
               <p className="m-0 text-slate-500 text-[13px] italic">
-                * Güvenliğiniz için lütfen mesajlarınızda hesap şifresi gibi kişisel verilerinizi paylaşmayınız.
+                * Güvenliğiniz için lütfen mesajlarınızda şifre veya benzeri hassas kişisel bilgilerinizi paylaşmayınız.
               </p>
             </div>
           </div>

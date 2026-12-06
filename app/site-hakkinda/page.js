@@ -26,7 +26,14 @@ export default function SiteHakkindaSayfasi() {
           <div className="bg-slate-50 p-4 rounded-xl border border-slate-200 shadow-2xs">
             <h2 className="text-lg text-[#132444] font-bold mb-2">ℹ️ Hakkımızda</h2>
             <p className="text-slate-600 text-[14.5px] leading-relaxed">
-              <strong className="text-slate-800 font-bold">FanteFut</strong>, fantezi futbol oyunlarına dahil olan menajerler ve Süper Lig özelinde futbol analizlerini takip eden futbolseverler için kurulmuş tamamen bağımsız bir bilgi ve istatistik platformudur. Platformumuzun temel amacı; takımların en güncel sakat, cezalı, kadro dışı ve teknik direktör kararıyla rotasyonda olan oyuncu verilerini en şeffaf, sade ve hızlı şekilde fantezi futbol teknik direktörlerine ulaştırmaktır. Kullanıcılarımızın kadro kurgularında ve transfer tercihlerinde en doğru stratejik kararları alabilmeleri için veri havuzumuzu düzenli periyotlarla güncelliyoruz.
+              <strong className="text-slate-800 font-bold">FanteFut</strong>, Süper Lig fantezi futbol oyuncularına yönelik bilgi, analiz ve istatistik platformudur. Amacımız; futbolseverlerin kadro oluşturma, oyuncu seçimi ve transfer tercihlerinde yararlanabilecekleri güncel ve anlaşılır verileri tek bir platformda sunmaktır.
+
+Sakat, cezalı, kadro dışı ve şüpheli oyuncu bilgileri başta olmak üzere; haftalık oyuncu önerileri, futbolcu istatistikleri, takım form durumları, iç saha ve deplasman performansları, fikstür ve puan durumu gibi farklı içerikler hazırlıyoruz.
+
+Ayrıca Kadronu Dene aracıyla kullanıcıların kendi bütçelerine göre kadrolar oluşturup farklı oyuncu kombinasyonlarını deneyebilmelerini sağlıyoruz.
+
+FanteFut bağımsız bir platformdur. Sunulan veriler ve analizler kendi veri altyapımızda işlenerek kullanıcılarımıza aktarılır.
+
             </p>
           </div>
 
@@ -34,7 +41,7 @@ export default function SiteHakkindaSayfasi() {
           <div className="bg-slate-50 p-4 rounded-xl border border-slate-200 shadow-2xs">
             <h2 className="text-lg text-[#132444] font-bold mb-2">🎯 Vizyonumuz</h2>
             <p className="text-slate-600 text-[14.5px] leading-relaxed">
-              FanteFut olarak, karmaşık futbol istatistiklerini ve anlık gelişen sakatlık/ceza raporlarını fantezi futbol menajerlerinin en hızlı anlayabileceği yalın formatlara indirgemeyi hedefliyoruz. Tamamen lokal veri kaynaklarından beslenen ve kullanıcı deneyimini ön planda tutan yapımızla, Süper Lig fantezi futbol dünyasının en güvenilir başvuru rehberi olmak adına bağımsız yayıncılık ilkeleriyle çalışmalarımızı sürdürüyoruz.
+              Fantezi lig oyununu oynayanların ihtiyaç duyduğu bilgi ve istatistiklere kolayca ulaşabildiği, sade, güvenilir ve kullanışlı bir platform olmak. Süper Lig'e yönelik veri ve analiz içeriklerimizi geliştirerek fantezi futbol deneyimine katkı sağlamayı hedefliyoruz.
             </p>
           </div>
 
