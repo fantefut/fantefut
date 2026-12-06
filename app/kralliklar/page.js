@@ -6,8 +6,8 @@ import ScrollToTop from '../ScrollToTop';
 
 // TFF ve Oyuncu Performans Verileri Sezonu Güncel Verileri
 const GOL_KRALLIGI = [
-  { sira: 1, oyuncu: "Gift Orban", takim: "Amed SF", istatistik: 12 },
-  { sira: 2, oyuncu: "Dusan Vlahovic", takim: "Beşiktaş", istatistik: 12 },
+  { sira: 1, oyuncu: "Dusan Vlahovic", takim: "Beşiktaş", istatistik: 13 },
+  { sira: 2, oyuncu: "Gift Orban", takim: "Amed SF", istatistik: 12 },
   { sira: 3, oyuncu: "Mohamed Salah", takim: "Trabzonspor", istatistik: 9 },
   { sira: 4, oyuncu: "Victor Osimhen", takim: "Galatasaray", istatistik: 9 },
   { sira: 5, oyuncu: "Adrian Benedyczak", takim: "Kasımpaşa", istatistik: 9 },
@@ -24,8 +24,8 @@ const ASIST_KRALLIGI = [
   { sira: 3, oyuncu: "Oğuz Aydın", takim: "Fenerbahçe", istatistik: 6 },
   { sira: 4, oyuncu: "Brnic", takim: "Başakşehir", istatistik: 6 },
   { sira: 5, oyuncu: "Kerem", takim: "Fenerbahçe", istatistik: 5 },
-  { sira: 6, oyuncu: "İrfan", takim: "Fenerbahçe", istatistik: 4 },
-  { sira: 7, oyuncu: "Trossard", takim: "Beşiktaş", istatistik: 4 },
+  { sira: 6, oyuncu: "Trossard", takim: "Beşiktaş", istatistik: 5 },
+  { sira: 7, oyuncu: "İrfan", takim: "Fenerbahçe", istatistik: 4 },
   { sira: 8, oyuncu: "Orban", takim: "Amed SF", istatistik: 4 },
   { sira: 9, oyuncu: "Hajradinovic", takim: "Kasımpaşa", istatistik: 4 },
   { sira: 10, oyuncu: "Greenwood", takim: "Fenerbahçe", istatistik: 4 }
@@ -71,7 +71,7 @@ export default function KralliklarSayfasi() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Süper Lig gol ve asist krallığı sıralamalarını inceleyerek sezonun en skorer oyuncularını takip edin. Gol ve asist sayılarını karşılaştırın, fantezi lig kadronuz için skor katkısı yüksek oyuncuları değerlendirin. <strong>Son güncelleme: 05.12.2026 21:00</strong>
+          Süper Lig gol ve asist krallığı sıralamalarını inceleyerek sezonun en skorer oyuncularını takip edin. Gol ve asist sayılarını karşılaştırın, fantezi lig kadronuz için skor katkısı yüksek oyuncuları değerlendirin. <strong>Son güncelleme: 06.12.2026 18:16</strong>
         </div>
 
         {/* ⚽ 10 Satırlık Genişletilmiş Gol Krallığı Tablosu */}
@@ -180,7 +180,7 @@ export default function KralliklarSayfasi() {
             Haftalık Gelişmeler
           </h2>
           <p style={{ fontSize: '11px', color: '#475569', lineHeight: '1.6', margin: 0 }}>
-            <strong>14. haftanın</strong> öne çıkan gelişmelerine baktığımızda; Brnic ve Oğuz Aydın 6'şar asistle liderliğe ortak oldular. Greenwood ise gol sayısını 9'a çıkardı.
+            <strong>14. haftanın</strong> öne çıkan gelişmelerine baktığımızda; Brnic ve Oğuz Aydın 6'şar asistle liderliğe ortak oldular. Greenwood ise gol sayısını 9'a çıkardı. Trossard asistlerini 5'ledi.
           </p>
         </div>
 
