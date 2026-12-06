@@ -104,7 +104,7 @@ export default function Home() {
   fontFamily: ICERIK_FONTU,
   width: '100%'
 }}>
-  <strong>Eksik Listesi Analizi:</strong> Süper Lig'de her hafta yeni heyecan başlarken, fantezi futbol kadrolarında değişikliğe gidecek katılımcılar için sakat ve cezalı oyuncular büyük önem taşıyor. Beklenmedik puan kayıpları yaşamamak adına, takımların güncel eksiklerini aşağıdan inceleyebilirsiniz. Sarı kart sınırındaki oyuncular, eksik listesinin altına eklendi. Havuzumuzdaki veriler resmi açıklamalar doğrultusunda anlık güncellenmektedir. Son güncelleme: 05.12.2026 20:31
+  Süper Lig sakat ve cezalı oyuncular listesiyle takımların eksiklerini takip edin. Sakat, cezalı, şüpheli ve kadro dışı futbolcuları, sarı kart sınırındaki oyuncuları ve olası dönüş tarihlerini inceleyerek fantezi lig kadronuzu daha bilinçli oluşturun. <strong>Son güncelleme: 05.12.2026 20:31</strong>
 </div>
 
         {/* Tüm takımların listelendiği ana döngü */}
@@ -129,7 +129,7 @@ export default function Home() {
           margin: '0 0 14px 0',
           fontWeight: 'bold'
         }}>
-          Süper Lig 15. Hafta Sarı Kart Sınırındaki Oyuncular
+          Süper Lig Sarı Kart Sınırındaki Oyuncular
         </h2>
 
         <ul style={{
@@ -215,21 +215,21 @@ export default function Home() {
           fontFamily: ICERIK_FONTU
         }}>
           <h3 style={{ fontSize: '0.95rem', color: '#1e293b', fontWeight: 'bold', margin: '0 0 8px 0' }}>
-            Süper Lig Eksik Listesi ve Fantezi Futbol Kadro Planlama Rehberi
+            Süper Lig Eksik Listesi ve Fantezi Futbol Kadro Planlamasına Etkisi
           </h3>
           <p style={{ margin: '0 0 12px 0' }}>
-            Süper Lig eksik listeleri, fantezi lig maratonunda rakiplerinin önüne geçmek ve transfer bütçesini doğru yönetmek isteyen menajerler için en kritik strateji kaynağıdır. Özellikle hücum ve savunma kurgularında haftalık transfer haklarını kullanırken, oyuncuların sakatlık nedenlerini, kart sınırlarını ve tahmini dönüş sürelerini analiz etmek uzun vadeli başarı getirir.
+            Süper Lig eksik listeleri, fantezi lig sıralamasında rakiplerinin önüne geçmek ve transfer bütçesini doğru yönetmek isteyen oyuncular için kritik veri kaynağıdır. Özellikle hücum ve savunma kurgularında haftalık transfer haklarını kullanırken, oyuncuların sakatlık nedenlerini, kart sınırlarını ve tahmini dönüş sürelerini analiz etmek uzun vadeli başarı getirir.
           </p>
 
           <h4 style={{ margin: '14px 0 6px 0', fontSize: '1.05em' }}>
-            15. Hafta Öncesi Öne Çıkan Sakat ve Cezalı Oyuncular
+            <strong>Yeni Hafta Öncesi Öne Çıkan Sakat ve Cezalı Oyuncular</strong>
           </h4>
           <p style={{ margin: '0 0 12px 0' }}>
-            İçinde bulunduğumuz haftadaki güncel gelişmelere baktığımızda; Galatasaray - Rizespor maçında konuk ekip stoperi Mocsi oyuna devam edemedi yerini Sagnan'a bıraktı. Kaleci Zafer 3. golde darbe aldı, kendini denedi 72'de çıktı. Ev sahibinde Davinson sarı kart görerek Eyüpspor maçında cezalı duruma düştü. Osimhen ve Leao'nun sakatlıkları sürüyor. Konyaspor'un açıklamasında Colley'in diz bağlarında yaralanma var denildi, Baniya ikinci yarıda sakatlanıp çıktı, Melih cezalı duruma düştüğü için 15. haftada oynayamayacak. Gaziantep FK'de Tobiasz tedavisinden dolayı maça çıkamadı. Camara omzundan sakatlandı sekizinci dakikada değişti, Sorescu üç sarı karta ulaştı. Amed SF - Alanyaspor maçında; Yusuf sakatlandı, Lima, Furkan, Dia Saba, Elia cezalı duruma düştü ve Ballet, Mehmet, Bates ile Maestro sarı kart sayısını 3'e çıkardı. Fenerbahçe teknik direktörü Emre Belözoğlu, Trabzonspor maçında cezası nedeniyle kulübede olamayacak. Başakşehir'de Saba ve Kaluzinski üç sarı karta ulaştı.
+            <strong>14. haftadaki</strong> güncel gelişmelere baktığımızda; Galatasaray - Rizespor maçında konuk ekip stoperi Mocsi oyuna devam edemedi yerini Sagnan'a bıraktı. Kaleci Zafer 3. golde darbe aldı, kendini denedi 72'de çıktı. Ev sahibinde Davinson sarı kart görerek Eyüpspor maçında cezalı duruma düştü. Osimhen ve Leao'nun sakatlıkları sürüyor. Konyaspor'un açıklamasında Colley'in diz bağlarında yaralanma var denildi, Baniya ikinci yarıda sakatlanıp çıktı, Melih cezalı duruma düştüğü için 15. haftada oynayamayacak. Gaziantep FK'de Tobiasz tedavisinden dolayı maça çıkamadı. Camara omzundan sakatlandı sekizinci dakikada değişti, Sorescu üç sarı karta ulaştı. Amed SF - Alanyaspor maçında; Yusuf sakatlandı, Lima, Furkan, Dia Saba, Elia cezalı duruma düştü ve Ballet, Mehmet, Bates ile Maestro sarı kart sayısını 3'e çıkardı. Fenerbahçe teknik direktörü Emre Belözoğlu, Trabzonspor maçında cezası nedeniyle kulübede olamayacak. Başakşehir'de Saba ve Kaluzinski üç sarı karta ulaştı.
           </p>
 
           <h4 style={{ margin: '14px 0 6px 0', fontSize: '1.05em' }}>
-            Eksik Listesi Fantezi Kadronuzda Nasıl Avantaja Çevrilir?
+            <strong>Eksik Listesi Fantezi Kadronuzda Nasıl Avantaja Çevrilir?</strong>
           </h4>
           <p style={{ margin: '0 0 12px 0' }}>
             Kadro kurulum süreçlerinde sadece popüler isimlere yönelmek yerine, yıldız oyuncuların yokluğunda formayı devralacak düşük bütçeli alternatifleri tespit etmek size büyük bir puan avantajı sağlar. Örneğin, as forveti veya oyun kurucusu sakatlanan bir takımın yedek oyuncusu, uygun maliyetiyle kadronuzun diğer bölgelerine yıldız isimler almanıza olanak tanır. Aynı şekilde, savunma hattında önemli eksikleri bulunan takımların rakiplerinden hücum oyuncusu seçmek haftalık puan potansiyelinizi artıracaktır.
@@ -239,7 +239,7 @@ export default function Home() {
             Rotasyon Riski ve Maç Takvimi Takibi
           </h4>
           <p style={{ margin: 0 }}>
-            Takımların Avrupa kupalarındaki yoğun maç takvimlerini ve teknik direktörlerin olası rotasyon tercihlerini hesaba katmanız fantezi takımınızın istikrarı açısından oldukça önemlidir. Sayfamızda yer alan sakatlık ve ceza verileri düzenli periyotlarla taranarak, kadro kilidi kapanmadan önce en doğru hamleleri yapmanıza katkı sağlamayı amaçlamaktadır.
+            Takımların Avrupa kupalarındaki yoğun maç takvimlerini ve teknik direktörlerin olası rotasyon tercihlerini hesaba katmanız fantezi takımınızın istikrarı açısından oldukça önemlidir. Sayfamızda yer alan sakatlık ve ceza verileri düzenli periyotlarla resmi açıklamalardan ve kulüp muhabirlerinden alınarak, kadro kilidi kapanmadan önce en doğru hamleleri yapmanıza katkı sağlamayı amaçlamaktadır.
           </p>
 
         </div>
