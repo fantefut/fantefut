@@ -2,7 +2,7 @@ export const rehberData = [
   {
     tip: "rehber",
     dugmeAdi: "Transfer Sistemi ve Oyuncu Değişiklikleri",
-    slug: "tff-fantezi-lig-menajer-kartlari",
+    slug: "tff-fantezi-lig-transfer-oyuncu-degisiklikleri",
     title: "TFF Fantezi Lig Transfer Sistemi ve Oyuncu Değişiklikleri",
     description: "TFF Fantezi Lig transfer kuralları, sınırsız oyuncu değişikliği, kadro güncelleme süresi ve otomatik yedek sisteminin nasıl çalıştığını öğrenin.",
     content: [
