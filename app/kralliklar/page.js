@@ -71,7 +71,7 @@ export default function KralliklarSayfasi() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          <strong>Gol ve Asist Krallığı İstatistik Notu:</strong> Hücum kurgularınızı şekillendirirken fark yaratacak güncel gol ve asist liderleri listesi aşağıda sunulmuştur. Kadro mühendisliğinizi iyileştirmek adına buradaki skorer oyuncuların durumlarını inceleyebilirsiniz.
+          Süper Lig gol ve asist krallığı sıralamalarını inceleyerek sezonun en skorer oyuncularını takip edin. Gol ve asist sayılarını karşılaştırın, fantezi lig kadronuz için skor katkısı yüksek oyuncuları değerlendirin. <strong>Son güncelleme: 05.12.2026 21:00</strong>
         </div>
 
         {/* ⚽ 10 Satırlık Genişletilmiş Gol Krallığı Tablosu */}
@@ -159,10 +159,28 @@ export default function KralliklarSayfasi() {
           fontFamily: ICERIK_FONTU
         }}>
           <h2 style={{ fontSize: '13px', fontWeight: 'bold', color: '#0f172a', margin: '0 0 8px 0' }}>
-            Süper Lig Güncel Gol ve Asist Krallığı İstatistik Analizleri
+            Gol ve Asist Krallığı Nasıl Değerlendirilir?
           </h2>
           <p style={{ fontSize: '11px', color: '#475569', lineHeight: '1.6', margin: 0 }}>
-            FanteFut krallıklar sayfasında, sezona damga vuran en skorer oyuncuların ve asist liderlerinin güncel verilerini takip edebilirsiniz. Katılımcıların haftalık kadro planlaması yaparken en çok gol atan veya gol pası veren oyuncuları listelemesi stratejik transfer adımları atmak demektir. Fantezi futbol oyun kurallarında gol ve asist katkıları mevkilere göre farklı ağırlıklarla puanlandığı için, bu tabloyu okurken oyuncuların saha içi pozisyonlarını da dikkate almak büyük avantaj sağlar. Örneğin hücuma sık çıkan bir orta saha oyuncusunun attığı gol, standart bir santrfora kıyasla hanenize daha yüksek puan kazandırırken; korner ve serbest vuruşları kullanan beklerin ürettiği asistler haftalık sıralamada ciddi sıçramalar yaratır. Gol ve asist krallığı verilerini değerlendirirken, oyuncuların skor üretme sürekliliği ile takım içindeki duran top sorumluluklarına da dikkat etmelisiniz. Penaltı vuruşlarını kullanan forvetler ile duran topların başına geçen yaratıcı orta saha oyuncuları, takımlarının kilitlendiği zorlu maçlarda dahi skor katkısı vererek fantezi kadronuzu sıfır puan riskinden korur. Ayrıca tek maçta birden fazla skor üreten oyuncuların yükselen özgüvenini sonraki haftaların fikstür eşleşmeleriyle birleştirmek, kaptanlık tercihinizi en verimli şekilde kullanmanıza yardımcı olur. Bu sayfayı diğer niş istatistiklerimizle harmanlayarak haftalık puanlarınızı maksimum seviyeye çıkarabilir, fantezi futbol liginizde fark yaratacak stratejiler geliştirebilirsiniz. Haftanın öne çıkan gelişmelerine baktığımızda; Brnic ve Oğuz Aydın 6'şar asistle liderliğe ortak oldular. Greenwood ise gol sayısını 9'a çıkardı.
+            Gol ve asist sıralamaları, oyuncuların sezon boyunca skor üretme performansını karşılaştırmanıza yardımcı olur. Ancak kadro tercihlerinde yalnızca toplam gol ve asist sayılarına değil; oyuncuların son haftalardaki formuna, fikstürüne ve takım içindeki görevlerine de dikkat etmek gerekir. Duran top ve penaltı sorumlulukları da oyuncuların skor katkısı potansiyelini değerlendirmede önemli göstergelerdir. 
+          </p>
+        </div>
+
+{/* 🚀 GOOGLE BOT DOSTU ZENGİN SEO AÇIKLAMA METNİ */}
+        <div style={{ 
+          marginTop: '30px', 
+          marginBottom: '10px', 
+          padding: '15px', 
+          backgroundColor: '#f8fafc', 
+          borderRadius: '8px', 
+          border: '1px solid #e2e8f0',
+          fontFamily: ICERIK_FONTU
+        }}>
+          <h2 style={{ fontSize: '13px', fontWeight: 'bold', color: '#0f172a', margin: '0 0 8px 0' }}>
+            Haftalık Gelişmeler
+          </h2>
+          <p style={{ fontSize: '11px', color: '#475569', lineHeight: '1.6', margin: 0 }}>
+            <strong>14. haftanın</strong> öne çıkan gelişmelerine baktığımızda; Brnic ve Oğuz Aydın 6'şar asistle liderliğe ortak oldular. Greenwood ise gol sayısını 9'a çıkardı.
           </p>
         </div>
 

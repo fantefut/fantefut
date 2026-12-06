@@ -141,7 +141,7 @@ export default function BlogListPage() {
           color: '#475569',
           fontFamily: ICERIK_FONTU
         }}>
-          <strong>Süper Lig ve Fantezi Futbol Günlüğü:</strong> Süper Lig takımlarının son durumları, haftalık kulüp analizleri, sakatlık raporlarının taktiksel etkileri ve fantezi lig stratejileri blog sayfamızda yer almaktadır. Sitemizin hazırladığı haftalık değerlendirmeler ve arşiv yazıları sayesinde kadro tercihlerinizi derinlemesine analiz edebilir, futbol dünyasındaki güncel gelişmeleri yakından takip edebilirsiniz.
+          <strong>FanteFut blog arşivinde</strong> geçmiş haftaların maç değerlendirmelerine, oyuncu performanslarına ve fantezi lig önerilerinin sonuçlarına ulaşabilirsiniz.Yazılar, ilgili haftanın gelişmelerini ve değerlendirmelerini içerir.
         </div>
 
         <Footer />

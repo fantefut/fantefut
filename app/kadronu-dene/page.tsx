@@ -146,7 +146,7 @@ export default function KadronuDenePage() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          <strong>Kadro Simülatör Notu:</strong> Oyunlarda kadronuzu kaydetmeden önce, 'FanteFut' bilgileri ve istatistikleri taze iken deneme yapabilmeniz için sizlere yeni hizmetimiz simülatörü sunuyoruz. Takım seçiminde yatay, oyuncu seçiminde dikey kaydırma yapabilirsiniz. Ayrıca yeşil saha içindeki pozisyonlara tıklayarak oyuncu çağırabilirsiniz, kadro kurarken eksik listesine yada önerilere bakmak için diğer sekmeye tıklarsanız kadronuz silinmez, kaldığınız yerden devam edebilirsiniz. <strong>Bu haftanın, erken oranlara göre favori 5 takımı sırasıyla: Beşiktaş, Galatasaray, Trabzonspor, Gençlerbirliği, Amed SF.</strong> Bol şanslar.
+          <strong>Fantezi Lig Kadro Simülatörü</strong> ile 100 milyon bütçenizi kullanarak kendi 15 kişilik kadronuzu oluşturun. Takım ve pozisyon filtreleriyle futbolcuları inceleyin, oyuncuları kadronuza ekleyip çıkarın ve farklı kadro kombinasyonlarını deneyin. Sakat, cezalı ve kadro dışı oyuncuları kontrol etmeyi unutmayın. Bunun için ana sayfadaki eksik listesini inceleyebilirsiniz, sayfa değiştirince kadronuz silinmez. Takım seçiminde yatay, oyuncu seçiminde dikey kaydırma yapabilirsiniz. Ayrıca yeşil saha içindeki pozisyonlara tıklayarak oyuncu çağırabilirsiniz. <strong>14. haftanın, erken iddia oranlarına göre favori 5 takımı sırasıyla: Beşiktaş, Galatasaray, Trabzonspor, Gençlerbirliği, Amed SF.</strong> Bol şanslar.
         </div>
 
         {/* FİLTRELEME ALANI */}
@@ -419,7 +419,7 @@ export default function KadronuDenePage() {
             🤖 Yapay Zeka: Haftanın En Yüksek Gol & Asist Beklentileri
           </h3>
           <p style={{ fontSize: '0.85rem', color: '#475569', margin: '0 0 14px 0', lineHeight: '1.6' }}>
-            Yapay zeka veri modellerine göre bu hafta en yüksek gol beklentisine (xG) sahip ilk 5 oyuncu <strong>Dusan Vlahovic (1.01), Gift Orban (0.74), Paul Onuachu (0.74), Mohamed Salah (0.65) ve Vedat Muriqi (0.63)</strong> olarak öne çıkıyor. Asist beklentisinde (xA) ise ilk 5 sırayı <strong>Orkun Kökçü (0.46), Mohamed Salah (0.45), Ernest Poku (0.40), Ernest Muci (0.40) ve Leandro Trossard (0.38)</strong> paylaşıyor. Kadronuzu kurarken yüksek skor potansiyeli taşıyan bu isimleri değerlendirebilirsiniz.
+            Yapay zeka veri modellerine göre 14. hafta için en yüksek gol beklentisine (xG) sahip ilk 5 oyuncu <strong>Dusan Vlahovic (1.01), Gift Orban (0.74), Paul Onuachu (0.74), Mohamed Salah (0.65) ve Vedat Muriqi (0.63)</strong> olarak öne çıkıyor. Asist beklentisinde (xA) ise ilk 5 sırayı <strong>Orkun Kökçü (0.46), Mohamed Salah (0.45), Ernest Poku (0.40), Ernest Muci (0.40) ve Leandro Trossard (0.38)</strong> paylaşıyor. Kadronuzu kurarken yüksek skor potansiyeli taşıyan bu isimleri değerlendirebilirsiniz. Bu değerler kesin sonuç değil, olasılık göstergesidir. Oyuncuların gol ve asist beklentileri, haftalık performans verileri ve istatistiksel değerlendirmeleri doğrultusunda sunulmaktadır.
           </p>
 
           {/* BLOG YÖNLENDİRME ÇUBUĞU (Sitenin Mevcut Stiliyle Birebir Uyumlu) */}
@@ -469,10 +469,10 @@ export default function KadronuDenePage() {
           fontFamily: ICERIK_FONTU
         }}>
           <h3 style={{ fontSize: '0.95rem', color: '#132444', fontWeight: 'bold', margin: '0 0 8px 0' }}>
-            Kadro Deneme Stratejileri ve Bütçe Planlaması
+            Kadro Kurma ve Bütçe Planlaması
           </h3>
           <p style={{ margin: 0 }}>
-            Fantezi futbol liglerinde başarı yakalamak için sitemizdeki verileri inceledikten sonra bütçe denemesi yapmanıza yarayan 2 kaleci, 5 defans, 5 orta saha ve 3 forvet (2-5-5-3) şeklinde kurgulanan 15 kişilik kadro simülatörü hizmetinizde. 100M bütçeyi as ve yedek oyuncular arasında dengeli paylaştırmak ve aynı Süper Lig takımından en fazla 3 oyuncu seçme kuralına dikkat ederek simüle etmek, gerçek oyunda kadronuzu kilitlemeden önce size büyük kolaylık sağlayacaktır. Kurulum sırasında fikstür, puan durumu ya da diğer sekmelere gönül rahatlığıyla geçebilirsiniz; oluşturduğunuz taslak kadro hafızada korunur ve silinmez. Simülatörü en verimli şekilde kullanmak için öncelikle sahaya süreceğiniz ilk 11'in omurgasını oluşturmanızı öneririz. Orta saha ve forvet hattındaki yüksek maliyetli yıldız isimlere bütçenizin önemli bir bölümünü ayırırken, yedek kulübesindeki dört oyuncu için minimum fiyatlı ama kendi takımında düzenli forma giyen isimleri tercih etmek bütçe dengesini korumanın en etkili yoludur. Bu yöntem sayesinde hem ilk 11'inizin puan tavanını yükseltir hem de olası son dakika sakatlıklarında yedekten gelecek oyuncularla sıfır puan alma riskini ortadan kaldırırsınız. Diziliş ve takım sınırı planlamasında ise fikstür avantajı yakalayan kulüplerden üçer oyuncu seçerek "paket kadro" kurguları deneyebilirsiniz. Örneğin savunma hattı güçlü ve kalesini gole kapatma ihtimali yüksek bir takımdan iki savunma oyuncusu alıp, hücum gücü yüksek bir diğer ekipten üç hücum oyuncusu eklemek haftalık puan potansiyelinizi katlayabilir. Farklı kombinasyonları sitemizdeki oyuncu fiyatları ve istatistiklerle test ederek kendi oyun tarzınıza en uygun 15 kişilik kadroyu kolayca şekillendirebilirsiniz, başarılar.
+            Simülatörde 100 milyon bütçeyle 2 kaleci, 5 defans, 5 orta saha ve 3 forvetten oluşan 15 kişilik kadronuzu oluşturabilirsiniz. Aynı takımdan en fazla 3 oyuncu seçme kuralını dikkate alarak farklı kombinasyonlar deneyebilirsiniz. Bütçenizi ilk 11 ve yedek oyuncular arasında dengeli dağıtmak, oyuncu fiyatlarını ve haftalık fikstür avantajlarını birlikte değerlendirmek kadro planlamanıza yardımcı olur. Oluşturduğunuz kadro, diğer sayfalara geçtiğinizde de korunur.
           </p>
         </div>
 
