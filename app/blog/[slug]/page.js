@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { Navbar, Header, Footer, ICERIK_FONTU, BAŞLIK_FONTU } from '../../utils';
 import { blogsData } from '../../../data/blogs'; 
+import { rehberData } from '../../../data/rehber';
 
 export async function generateStaticParams() {
   const paramsArray = [];
@@ -15,6 +16,15 @@ export async function generateStaticParams() {
             });
           }
         }
+      }
+    }
+  }
+  if (Array.isArray(rehberData)) {
+    for (const rehber of rehberData) {
+      if (rehber && rehber.slug) {
+        paramsArray.push({
+          slug: rehber.slug,
+        });
       }
     }
   }
@@ -37,6 +47,10 @@ export async function generateMetadata({ params }) {
     }
   }
 
+  if (!bulunanYazi && Array.isArray(rehberData)) {
+    bulunanYazi = rehberData.find(r => r.slug === slug) || null;
+  }
+
   if (!bulunanYazi) {
     return { title: 'İçerik Bulunamadı - FanteFut' };
   }
@@ -49,7 +63,6 @@ export async function generateMetadata({ params }) {
     }
   };
 }
-
 export default async function BlogDetailPage({ params }) {
   const { slug } = await params;
 
@@ -66,6 +79,10 @@ export default async function BlogDetailPage({ params }) {
     }
   }
 
+  if (!aktifYazi && Array.isArray(rehberData)) {
+    aktifYazi = rehberData.find(r => r.slug === slug) || null;
+  }
+
   if (!aktifYazi) {
     notFound();
   }
@@ -79,7 +96,6 @@ export default async function BlogDetailPage({ params }) {
         <Navbar aktifSayfa="blog" />
 
         <article style={{ marginTop: '20px' }}>
-          {/* Makale Başlığı (H1) */}
           <h1 style={{ 
             fontSize: '1.4rem', 
             color: '#0f172a', 
@@ -103,28 +119,36 @@ export default async function BlogDetailPage({ params }) {
             {aktifYazi.description}
           </p>
 
-          {/* Makale İçerik 1. Parça */}
           {aktifYazi.content && aktifYazi.content[0] && (
             <p style={{ color: '#334155', fontSize: '1.02rem', lineHeight: '1.65', margin: '0 0 16px 0' }}>
               {aktifYazi.content[0]}
             </p>
           )}
 
-          {/* Makale İçerik 2. Parça (Eski reklam fonksiyon çağrısı aradan tamamen temizlendi) */}
           {aktifYazi.content && aktifYazi.content[1] && (
             <p style={{ color: '#334155', fontSize: '1.02rem', lineHeight: '1.65', margin: '0 0 16px 0' }}>
               {aktifYazi.content[1]}
             </p>
           )}
 
-{/* Makale İçerik 3. Parça */}
           {aktifYazi.content && aktifYazi.content[2] && (
             <p style={{ color: '#334155', fontSize: '1.02rem', lineHeight: '1.65', margin: '0 0 16px 0' }}>
               {aktifYazi.content[2]}
             </p>
           )}
-        </article>
 
+          {aktifYazi.content && aktifYazi.content[3] && (
+            <p style={{ color: '#334155', fontSize: '1.02rem', lineHeight: '1.65', margin: '0 0 16px 0' }}>
+              {aktifYazi.content[3]}
+            </p>
+          )}
+
+          {aktifYazi.content && aktifYazi.content[4] && (
+            <p style={{ color: '#334155', fontSize: '1.02rem', lineHeight: '1.65', margin: '0 0 16px 0' }}>
+              {aktifYazi.content[4]}
+            </p>
+          )}
+        </article>
 
         <div style={{ display: 'flex', justifyContent: 'flex-start', alignItems: 'center', marginTop: '20px', paddingTop: '15px', borderTop: '1px solid #f1f5f9', marginBottom: '20px' }}>
           <Link href="/blog" style={{ textDecoration: 'none', color: '#16a34a', fontSize: '13px', fontWeight: 'bold' }}>
