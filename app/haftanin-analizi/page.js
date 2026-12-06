@@ -7,49 +7,49 @@ import ScrollToTop from '../ScrollToTop';
 // 📊 YENİ ÖZGÜN VE ESNEK OYUNCU ÖNERİLERİ HAVUZU (Takım ve Fiyat Bilgisiyle)
 const REHBER_DATA = {
   "Kaleci": [
-    { isim: "Serhat Ⓚ", takim: "Kocaelispor", fiyat: "4M" },
-    { isim: "Lafont", takim: "Amed SF", fiyat: "4M" },
-    { isim: "Uğurcan", takim: "Galatasaray", fiyat: "5.5M" },
-    { isim: "Nübel", takim: "Beşiktaş", fiyat: "5M" }
+    { isim: "Uğurcan Ⓚ", takim: "Galatasaray", fiyat: "5.5M" },
+    { isim: "Serhat ", takim: "Kocaelispor", fiyat: "4M" },
+    { isim: "Gionnaitis", takim: "Kasımpaşa", fiyat: "4.5M" },
+    { isim: "Bilal", takim: "Samsunspor", fiyat: "4M" }
   ],
   "Defans": [
-    { isim: "Maglica Ⓚ", takim: "Kocaelispor", fiyat: "4.5M" },
+    { isim: "Sallai Ⓚ", takim: "Galatasaray", fiyat: "5M" },
     { isim: "Dijksteel", takim: "Kocaelispor", fiyat: "4.5M" },
     { isim: "Abdülkerim", takim: "Galatasaray", fiyat: "5.5M" },
-    { isim: "Davinson", takim: "Galatasaray", fiyat: "5.5M" },
-    { isim: "Murillo", takim: "Beşiktaş", fiyat: "5M" },
-    { isim: "Archie", takim: "Fenerbahçe", fiyat: "5M" },
+    { isim: "Uğur", takim: "Kocaelispor", fiyat: "4M" },
     { isim: "Winck", takim: "Kasımpaşa", fiyat: "4.5M" },
-    { isim: "Pina", takim: "Trabzonspor", fiyat: "5M" }
+    { isim: "Arda Okan", takim: "Göztepe", fiyat: "5M" },
+    { isim: "Maglica", takim: "Kocaelispor", fiyat: "4.5M" },
+    { isim: "Murillo", takim: "Beşiktaş", fiyat: "5M" }
   ],
   "Orta Saha": [
-    { isim: "Salah Ⓚ", takim: "Trabzonspor", fiyat: "12M" },
-    { isim: "Muçi", takim: "Trabzonspor", fiyat: "8M" },
-    { isim: "Dia Saba", takim: "Amed SF", fiyat: "5.5M" },
-    { isim: "Berkan", takim: "Kocaelispor", fiyat: "4.5M" },
-    { isim: "Dompe", takim: "Konyaspor", fiyat: "5M" },
+    { isim: "Sara Ⓚ", takim: "Galatasaray", fiyat: "7M" },
+    { isim: "Cerny", takim: "Beşiktaş", fiyat: "7M" },
+    { isim: "Ballet", takim: "Amed SF", fiyat: "5M" },
+    { isim: "Yunus", takim: "Galatasaray", fiyat: "7.5M" },
     { isim: "Greenwood", takim: "Fenerbahçe", fiyat: "11M" },
-    { isim: "Trossard", takim: "Beşiktaş", fiyat: "9.5M" },
-    { isim: "Orkun", takim: "Beşiktaş", fiyat: "9M" }
+    { isim: "Orkun", takim: "Beşiktaş", fiyat: "9M" },
+    { isim: "Coulibaly", takim: "Samsunspor", fiyat: "4.5M" },
+    { isim: "Berkan", takim: "Kocaelispor", fiyat: "4M" }
   ],
   "Forvet": [
     { isim: "Orban Ⓚ", takim: "Amed SF", fiyat: "6M" },
+    { isim: "Benedyczak", takim: "Kasımpaşa", fiyat: "6M" },
+    { isim: "Juan", takim: "Göztepe", fiyat: "6.5M" },
     { isim: "Vlahovic", takim: "Beşiktaş", fiyat: "10M" },
-    { isim: "Onuachu", takim: "Trabzonspor", fiyat: "10.5M" },
-    { isim: "Muleka", takim: "Konyaspor", fiyat: "5.5M" },
-    { isim: "Juan", takim: "Göztepe", fiyat: "6.5M" }
+    { isim: "Ramirez", takim: "Çorum FK", fiyat: "5.5M" }
   ]
 };
 
 // 📝 ADSENSE DOSTU TABLO ALTI ANALİZ METİNLERİ
 const REHBER_ANALIZLERI = {
-  "Kaleci": <>Haftalık kaleci performans analizlerinde; o haftaki rakipleri, kurtarış yüzdeleri ve takımların savunma direnci çok önemlidir. <strong>Güçlü savunma takımı Kocaelispor ile favori ev sahiplerinden almak mantıklı bu hafta kaleciyi. Kocaelispor'da maddi sorunlar olduğu söylense de takıma bu hafta da güvendik, tercihlerimiz dışında seçmek isteyenler İrfan Can'a yönelebilir.</strong> Rakiplerine karşı kuvvetli gördüğümüz ekipler ile seçimleri tamamladık.</>,
+  "Kaleci": <>Haftalık kaleci performans analizlerinde; o haftaki rakipleri, kurtarış yüzdeleri ve takımların savunma direnci çok önemlidir. <strong>Ligin dibiyle zirvesinin karşılaştığı maçta liderden ve güçlü savunma takımı Kocaelispor'dan, Eyüpspor'a gol atamayan Gençlerbirliği'ne karşı almak mantıklı bu hafta kaleciyi.</strong> Rakiplerine karşı kuvvetli gördüğümüz ekipler ile seçimleri tamamladık.</>,
   
-  "Defans": <>Defans oyuncusu seçimlerinde hem gol yememe (clean sheet) potansiyeli yüksek takımlara hem hücuma katkı sağlayan beklere hem de duran toptan goller atan stoperlere yönelmek puanınızı katlayacaktır. On dördüncü hafta eşleşmelerine göre yaptığımız analizlerde öne çıkan isimleri sizin için derledik. <strong>Gol yemez Dijksteel ve Maglica, duran toplarda kafa golleri için Galatasaray'ın stoperleri öne çıkıyor. Anlık sakatlıkları ana sayfadan ve sosyal medya hesaplarımızdan takip edip kadronuzu güncelleyebilirsiniz.</strong> Archie yerine Levent oynar mı takip etmek lazım.</>,
+  "Defans": <>Defans oyuncusu seçimlerinde hem gol yememe (clean sheet) potansiyeli yüksek takımlara hem hücuma katkı sağlayan beklere hem de duran toptan goller atan stoperlere yönelmek puanınızı katlayacaktır. On beşinci hafta eşleşmelerine göre yaptığımız analizlerde öne çıkan isimleri sizin için derledik. <strong>Gol yemez Dijksteel ve Maglica, duran toplarda kafa golleri için Galatasaray'ın stoperleri öne çıkıyor. Anlık sakatlıkları ana sayfadan ve sosyal medya hesaplarımızdan takip edip kadronuzu güncelleyebilirsiniz.</strong> Yanlarına da hücumu seven sağ bekleri ekledik.</>,
   
-  "Orta Saha": <><strong>Salah ve Muçi bu hafta karşılaşacakları takımın savunma yönü düşünüldüğünde kesinlikle yazılmalı, hatta kaptan seçimini bunlardan yapabilirsiniz.</strong> Yanlarına beğendiğimiz ve etkili olabileceğine inandığımız orta alan oyuncularını ekledik.</>,
+  "Orta Saha": <><strong>Sara ve Yunus önerilerimiz muhtelemel 11'lere ve sakatlık durumlarına göre değişebilir. Trossard ve Dia Saba'nın yokluğunda Cerny ve Ballet skora katkı verebilir.</strong> Yanlarına oynadığı futbolu beğendiğimiz ve etkili olabileceğine inandığımız orta alan oyuncularını ekledik.</>,
   
-  "Forvet": <><strong>Favori gördüklerimizi öne koyduk, farklı tercih yapmak isteyenlere Benedyczak ve Pedro Mendes deriz.</strong> Osimhen ve Dju ilk 11 başlamayacaklar gibi son gelişmelere göre. Formda gördüğümüz hücumcularla listemize devam ettik. Avrupa maçlarından dolayı rotasyonların dikkatle takip edilmesi gerekir. Kadro kaydetme saatine kadar güncel futbol haberlerini kontrol etmeye devam ediyoruz.</>
+  "Forvet": <><strong>Çorum FK - Amed SF maçı KG olma ihtimali yüksek olduğundan iki forveti de önerdik. Vlahovic'in sakatlık durumu takip edlilmeli. Oh ile değiştirilebilir ilerleyen günlerde.</strong> Galatasaray'dan 3 oyuncu tamamlamayanlar Deniz'i yedek yada as olarak düşünebilir. Formda gördüğümüz hücumcularla listemize devam ettik. Avrupa maçlarından dolayı rotasyonların dikkatle takip edilmesi gerekir. Kadro kaydetme saatine kadar güncel futbol haberlerini kontrol etmeye devam ediyoruz.</>
 };
 
 export default function HaftaninAnaliziSayfasi() {
@@ -119,7 +119,7 @@ export default function HaftaninAnaliziSayfasi() {
   fontFamily: ICERIK_FONTU,
   width: '100%'
 }}>
-  <strong>Kadro Strateji Notu:</strong> Haftalık fantezi lig mücadelelerinde fark yaratacak oyuncu önerileri, kaptan seçimleri, bütçe dostu alternatifler oyun içi futbolcu fiyatlarıyla birlikte pozisyonlarına göre güncellenmektedir.
+  <strong>Kadro Strateji Notu:</strong> Haftalık fantezi lig mücadelelerinde fark yaratabilecek oyuncu önerileri, kaptan seçimleri, bütçe dostu alternatifler oyun içi futbolcu fiyatlarıyla birlikte pozisyonlarına göre güncellenmektedir. Oyuncuların yanındaki Ⓚ işareti, eğer o mevkiden kaptan seçme düşünceniz varsa tavsiye niteliğindedir. Son güncelleme: 06.12.2026 23:04
 </div>
 
 
@@ -128,7 +128,7 @@ export default function HaftaninAnaliziSayfasi() {
           fontFamily: ICERIK_FONTU, fontWeight: 'bold', 
           letterSpacing: '0.5px', textAlign: 'left', width: '100%' 
         }}>
-          Fantezi Lig On Dördüncü Hafta Kadronuz İçin Oyuncu Önerileri ve Kaptan Seçimi
+          Fantezi Lig On Beşinci Hafta Kadronuz İçin Oyuncu Önerileri ve Kaptan Seçimi
         </h2>
 
         {/* 🧤 KALECİLER BÖLÜMÜ */}
@@ -191,7 +191,7 @@ export default function HaftaninAnaliziSayfasi() {
           color: '#475569',
           fontFamily: ICERIK_FONTU
         }}>
-          <strong>Fantezi Futbol Tüyoları:</strong> <strong>14. haftanın düşünceleri:</strong> Rakiplerine karşı oyun güçleriyle öne çıkan; bu haftanın gol yemez takımı Kocaelispor, atar takımı Trabzonspor olarak görünüyor. İç saha avantajlarıyla Galatasaray, Amed SF ve Beşiktaş değerlendirilmeli. Osimhen ve Dju takip edilmeli. Gençlerbirliği'ne güvenip oyuncu almak isteyenler Mendes, Traore, Gouveia, İrfan Can arasından seçim yapabilir.
+          <strong>Fantezi Futbol Tüyoları:</strong> <strong>15. haftanın düşünceleri:</strong> Galatasaray haftanın en favori takımı, doğal olarak 3 oyuncu seçimi yapılabilir ama Avrupa maçları sonrası rotasyonlara dikkat. Kocaelispor'a savunmada güvenmeye devam ediyoruz. Çıkış arayan Gaziantep FK karşısında Beşiktaş gol bulacaktır ama kalesini kapatabilir mi soru işareti. Göztepe'nin kendi sahasında Konyaspor'a gol ve goller atabileceğini düşünüyoruz. Sıklıkla olduğu gibi derbiden uzak durmakta fayda var, sadece Greenwood'u önerilerimize yazdık. Başka oyuncu almak isteyenler, kontralarda etkili olabilecek süperstar Salah'ı deneyebilir. <strong>14. haftanın düşünceleri:</strong> Rakiplerine karşı oyun güçleriyle öne çıkan; bu haftanın gol yemez takımı Kocaelispor, atar takımı Trabzonspor olarak görünüyor. İç saha avantajlarıyla Galatasaray, Amed SF ve Beşiktaş değerlendirilmeli. Osimhen ve Dju takip edilmeli. Gençlerbirliği'ne güvenip oyuncu almak isteyenler Mendes, Traore, Gouveia, İrfan Can arasından seçim yapabilir.
         </div>
 
         {/* 4. 📝 GENEL ANALİZ KUTUSU (UZUN SEO REHBERİ) */}

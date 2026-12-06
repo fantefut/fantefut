@@ -241,7 +241,7 @@ export default function BlogListPage() {
           color: '#475569',
           fontFamily: ICERIK_FONTU
         }}>
-          <strong>FanteFut blog arşivinde</strong> geçmiş haftaların maç değerlendirmelerine, oyuncu performanslarına ve fantezi lig önerilerinin sonuçlarına ulaşabilirsiniz. Yazılar, ilgili haftanın gelişmelerini ve değerlendirmelerini içerir.
+          <strong>FanteFut blog arşivinde</strong> geçmiş haftaların maç değerlendirmelerine, oyuncu performanslarına ve fantezi lig önerilerinin sonuçlarına ulaşabilirsiniz. Yazılar, ilgili haftanın gelişmelerini ve değerlendirmelerini içerir. Ayrıca rehberler sekmesinde TFF Fantezi Lig oyuncularının hakim olması gereken bilgilendirmeler mevcuttur.
         </div>
 
         <Footer />
