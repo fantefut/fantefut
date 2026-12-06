@@ -1,6 +1,34 @@
 export const rehberData = [
   {
     tip: "rehber",
+    dugmeAdi: "Transfer Sistemi ve Oyuncu Değişiklikleri",
+    slug: "tff-fantezi-lig-menajer-kartlari",
+    title: "TFF Fantezi Lig Transfer Sistemi ve Oyuncu Değişiklikleri",
+    description: "TFF Fantezi Lig transfer kuralları, sınırsız oyuncu değişikliği, kadro güncelleme süresi ve otomatik yedek sisteminin nasıl çalıştığını öğrenin.",
+    content: [
+      "TFF Fantezi Lig'de takımınızı sezon boyunca güncel tutabilmek için kadronuzda transfer ve oyuncu değişiklikleri yapabilirsiniz. Oyunda transfer sayısı için haftalık veya sezonluk bir sınır bulunmaz. İstediğiniz oyuncuyu kadronuzdan çıkararak yerine başka bir futbolcu ekleyebilirsiniz. Ancak yapılan değişikliklerin geçerli olabilmesi için toplam bütçe, mevki dağılımı ve aynı takımdan en fazla üç oyuncu bulundurma gibi kadro kurallarına uyulması gerekir.",
+      "Transfer yaparken futbolcuların son performanslarını, sakatlık durumlarını, cezalarını ve yaklaşan maç programlarını değerlendirmek önemlidir. Formu düşen, düzenli forma şansı bulamayan veya sakatlık nedeniyle kadroda yer alamayan oyuncular yerine farklı alternatifler tercih edilebilir. Transfer işlemi sırasında kadrodan çıkarılacak ve eklenecek oyuncuları belirleyerek değişiklikleri onaylamak ve Takımı Kaydet işlemini tamamlamak gerekir. Kaydedilmeyen değişiklikler geçerli olmaz.",
+      "Her maç haftası için belirlenen Süre Sonu, kadro ve transfer değişikliklerinin o hafta geçerli olabileceği son zamandır. Bu süre TFF Fantezi Lig platformunda gösterilir. Süre Sonu geçtikten sonra yapılan değişiklikler mevcut maç haftasına uygulanmaz, sonraki geçerli maç haftası için değerlendirilir. Bu nedenle haftanın ilk karşılaşması başlamadan önce kadronun, kaptanın ve yedek sıralamasının kontrol edilmesi önemlidir.",
+      "Otomatik yedek değişikliği sistemi, ilk 11'deki bir futbolcunun ilgili maç haftasında hiç süre almaması durumunda devreye girer. Süre alan yedek oyuncular, önceden belirlenen sıralamaya göre değerlendirilir. Ancak yapılacak değişiklik sonucunda geçerli formasyon kuralları bozulacaksa sistem bu değişikliği gerçekleştirmez. Otomatik değişiklikler maç haftasındaki karşılaşmalar tamamlandıktan ve puan hesaplamaları yapıldıktan sonra sistem tarafından uygulanır. Bu nedenle yedek oyuncuların sıralamasını belirlerken forma giyme ihtimallerini de göz önünde bulundurmak gerekir.",
+      "Sıkça Sorulan Sorular: TFF Fantezi Lig'de haftalık kaç transfer hakkı vardır? Transfer sayısı için bir sınır bulunmaz. Transfer yaptıktan sonra bütçem değişir mi? Yeni aldığınız ve kadronuzdan çıkardığınız futbolcuların fiyatlarına göre bütçe durumunuz güncellenir. Süre Sonu geçtikten sonra transfer yapabilir miyim? Evet, ancak değişiklikler mevcut maç haftasına uygulanmaz. Yedek oyuncular otomatik olarak ilk 11'e girer mi? İlk 11'deki bir oyuncu hiç süre almazsa ve formasyon kuralları uygunsa yedek sırasına göre otomatik değişiklik yapılır. Yedek sıralaması önemli midir? Evet, sistem otomatik değişikliklerde belirlediğiniz sırayı dikkate alır."
+    ]
+  },
+{
+    tip: "rehber",
+    dugmeAdi: "Menajer Kartları Nelerdir? - Nasıl Kullanılır?",
+    slug: "tff-fantezi-lig-menajer-kartlari",
+    title: "TFF Fantezi Lig Menajer Kartları Nelerdir? Nasıl Kullanılır?",
+    description: "TFF Fantezi Lig menajer kartları ne işe yarar? Kartların özelliklerini, ücretsiz ve ücretli kullanım haklarını ve sezonluk kullanım sınırlarını öğrenin.",
+    content: [
+      "TFF Fantezi Lig'de menajer kartları, belirli maç haftalarında takımınıza farklı avantajlar sağlayan özel oyun özellikleridir. Bu kartlar sayesinde kaptanınızın puanını artırabilir, yedek oyuncularınızın performansından yararlanabilir veya kadro kurarken standart bütçe ve formasyon sınırlarının dışına çıkabilirsiniz. Doğru zamanda kullanılan bir menajer kartı, haftalık puan mücadelesinde önemli bir avantaj sağlayabilir.",
+      "Oyunda beş farklı menajer kartı bulunur. Tripleks Kaptan kartı, kaptan olarak seçtiğiniz futbolcunun puanını üçle çarpar. Dört Dörtlük Kaptan kartında kaptanın puanı dörtle çarpılır. Tüm Takım Sahaya kartı, normal şartlarda puan hesabına dahil edilmeyen yedek futbolcularınızın puanlarını da takım toplamına ekler. Bu kartların etkisi, ilgili maç haftasındaki oyuncu performanslarına bağlıdır.",
+      "Hücum menajer kartı, standart formasyon kurallarının dışına çıkarak daha hücum ağırlıklı dizilişler oluşturmanıza imkân tanır. Ayrıca kullanıldığı maç haftası için 5 milyon TL ek bütçe sağlar. Limitsiz Bütçe kartı ise bütçe sınırına bağlı kalmadan istediğiniz oyuncu transferlerini yapabilmenize olanak verir. Böylece farklı kadro kombinasyonları oluşturmak ve belirli haftalarda takımınızı yeniden şekillendirmek mümkün olur.",
+      "Her menajer kartı, her devrede bir kez ücretsiz ve bir kez ücretli olmak üzere iki kez kullanılabilir. İki devreden oluşan sezon boyunca her kart için toplam dört kullanım hakkı bulunur. Beş farklı kartın tamamı dikkate alındığında bir sezonda toplam 20 kart kullanımı yapılabilir. Bu hakları değerlendirirken haftanın fikstürünü, kaptan tercihini, oyuncuların form durumunu ve olası puan katkılarını birlikte düşünmek önemlidir. Kartların kullanım koşulları ve güncel haklar oyun ekranından takip edilebilir.",
+      "Sıkça Sorulan Sorular: TFF Fantezi Lig'de kaç çeşit menajer kartı vardır? Beş çeşit menajer kartı bulunur. Her kart kaç kez kullanılabilir? Her devrede bir kez ücretsiz ve bir kez ücretli olmak üzere iki kez kullanılabilir. Bir sezonda toplam kaç kart kullanımı yapılabilir? Beş kartın her biri dört kez kullanılabildiğinden sezon boyunca toplam 20 kullanım hakkı vardır. Aynı anda birden fazla kart kullanılabilir mi? Hayır, aynı anda birden fazla menajer kartı etkinleştirilemez. Menajer kartları kesin olarak daha fazla puan kazandırır mı? Hayır, kartlar avantaj sağlayabilir ancak sonuçlar futbolcuların gerçek maç performanslarına bağlıdır."
+    ]
+  },
+{
+    tip: "rehber",
     dugmeAdi: "Puanlama Sistemi / Oyuncular Nasıl Puan Kazanır?",
     slug: "tff-fantezi-lig-puanlama-sistemi",
     title: "TFF Fantezi Lig Puanlama Sistemi: Oyuncular Nasıl Puan Kazanır?",

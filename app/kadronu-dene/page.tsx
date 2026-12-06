@@ -146,7 +146,7 @@ export default function KadronuDenePage() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          <strong>Fantezi Lig Kadro Simülatörü</strong> ile 100 milyon bütçenizi kullanarak kendi 15 kişilik kadronuzu oluşturun. Takım ve pozisyon filtreleriyle futbolcuları inceleyin, oyuncuları kadronuza ekleyip çıkarın ve farklı kadro kombinasyonlarını deneyin. Sakat, cezalı ve kadro dışı oyuncuları kontrol etmeyi unutmayın. Bunun için ana sayfadaki eksik listesini inceleyebilirsiniz, sayfa değiştirince kadronuz silinmez. Takım seçiminde yatay, oyuncu seçiminde dikey kaydırma yapabilirsiniz. Ayrıca yeşil saha içindeki pozisyonlara tıklayarak oyuncu çağırabilirsiniz. <strong>14. haftanın, erken iddia oranlarına göre favori 5 takımı sırasıyla: Beşiktaş, Galatasaray, Trabzonspor, Gençlerbirliği, Amed SF.</strong> Bol şanslar.
+          <strong>Fantezi Lig Kadro Simülatörü</strong> ile 100 milyon bütçenizi kullanarak kendi 15 kişilik kadronuzu oluşturun. Takım ve pozisyon filtreleriyle futbolcuları inceleyin, oyuncuları kadronuza ekleyip çıkarın ve farklı kadro kombinasyonlarını deneyin. Sakat, cezalı ve kadro dışı oyuncuları kontrol etmeyi unutmayın. Bunun için ana sayfadaki eksik listesini inceleyebilirsiniz, sayfa değiştirince kadronuz silinmez. Takım seçiminde yatay, oyuncu seçiminde dikey kaydırma yapabilirsiniz. Ayrıca yeşil saha içindeki pozisyonlara tıklayarak oyuncu çağırabilirsiniz. <strong>15. haftanın, erken iddia oranlarına göre favori 5 takımı sırasıyla: Galatasaray, Beşiktaş, Kocaelispor, Fenerbahçe, Göztepe.</strong> Bol şanslar.
         </div>
 
         {/* FİLTRELEME ALANI */}
@@ -472,7 +472,7 @@ export default function KadronuDenePage() {
             Kadro Kurma ve Bütçe Planlaması
           </h3>
           <p style={{ margin: 0 }}>
-            Simülatörde 100 milyon bütçeyle 2 kaleci, 5 defans, 5 orta saha ve 3 forvetten oluşan 15 kişilik kadronuzu oluşturabilirsiniz. Aynı takımdan en fazla 3 oyuncu seçme kuralını dikkate alarak farklı kombinasyonlar deneyebilirsiniz. Bütçenizi ilk 11 ve yedek oyuncular arasında dengeli dağıtmak, oyuncu fiyatlarını ve haftalık fikstür avantajlarını birlikte değerlendirmek kadro planlamanıza yardımcı olur. Oluşturduğunuz kadro, diğer sayfalara geçtiğinizde de korunur.
+            Simülatörde 100 milyon bütçeyle 2 kaleci, 5 defans, 5 orta saha ve 3 forvetten oluşan 15 kişilik kadronuzu oluşturabilirsiniz. Aynı takımdan en fazla 3 oyuncu seçme kuralını dikkate alarak farklı kombinasyonlar deneyebilirsiniz. Bütçenizi ilk 11 ve yedek oyuncular arasında dengeli dağıtmak, oyuncu fiyatlarını ve haftalık fikstür avantajlarını birlikte değerlendirmek kadro planlamanıza yardımcı olur.
           </p>
         </div>
 
