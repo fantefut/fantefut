@@ -56,7 +56,7 @@ export default function BlogListPage() {
               fontFamily: ICERIK_FONTU
             }}
           >
-            📅 Haftalık Analizler
+            📅 Haftalık Yazılar
           </button>
 
           <button
@@ -74,7 +74,7 @@ export default function BlogListPage() {
               fontFamily: ICERIK_FONTU
             }}
           >
-            📘 Strateji Rehberleri
+            📘 Rehberler
           </button>
         </div>
 
@@ -94,7 +94,7 @@ export default function BlogListPage() {
               marginBottom: '16px'
             }}>
               <span style={{ fontWeight: 'bold', color: '#166534', fontSize: '1.05rem', fontFamily: ICERIK_FONTU }}>
-                📘 Fantezi Futbol Strateji ve Kurallar Rehberi
+                📘 TFF Fantezi Lig Strateji ve Kurallar Rehberi
               </span>
             </div>
 
