@@ -46,10 +46,10 @@ export const blogsData = [
     yazilar: [
 {
 "tip": "gundem",
-  "dugmeAdi": "FanteFut Şov Devam Ediyor - 13. Hafta Fantezi Lig Puanlarımız / Pazar ve Pazartesi Maçları Özetleri / Sakat ve Cezalılar",
+  "dugmeAdi": "FanteFut Haftalık Önerilerinin Puan Performansı / Pazar ve Pazartesi Maçları Özetleri / Sakat ve Cezalılar",
   "slug": "fantezi-lig-puanlari-13-mac-ozetleri-fantefut",
   "title": "Fantezi Ligde 13. Hafta Puanlarımız / Süper Lig Pazar ve Pazartesi Maçları Özetleri / Sakat ve Cezalılar",
-  "description": "FanteFut'un fantezi ligdeki şovu devam ediyor. Süper ligin 13. haftası sonrası aldığımız puanlar sizlerle. Maç özetleri ile son sakatlıklar, cezalar ve kart durumları.",
+  "description": "FanteFut'un fantezi ligdeki başarısı devam ediyor. Süper ligin 13. haftası sonrası aldığımız puanlar sizlerle. Maç özetleri ile son sakatlıklar, cezalar ve kart durumları.",
   "content": [
     "Başarılı geçen önceki haftaların ardından, on üçüncü haftada da nokta atışı önerilerle takipçilerimize kazandırdık. Haftanın en çok puan toplayan beş oyuncusundan dördünü yine 'Tüyolar' sekmesindeki tercihlerimizde belirttik. Yaptığı iki asist ve bir gol ile Greenwood 17, attıkları goller ile Coulibaly 15, Skriniar 14, Orban 12 puan alarak haftayı ilk beşte kapattılar. Diğer önerilerimizin aldığı puanları mevki ayrımına göre burada listeleyelim. Kaleci önerilerimizden ikisi gol yemezken Serhat 9, Ederson 6 puan aldı, Muhammed ise Eyüpspor'dan gol yedi maalesef. Defans önerilerinde yer verdiğimiz, gol yemez dediğimiz Kocaelispor ve Fenerbahçe oyuncularından Dijksteel 9, Archie Brown 6 puanı ceplere koyarken asist beklediğimiz Sorescu gerekeni yapıp değerlendirenlere +4 verdi. Gelelim kritik diğer orta saha seçimlerimize; yazının başında belirttiğimiz oyuncuların yanında seçimlerimizden Fenerbahçe'nin yıldızı Oğuz müthiş gol atarak 9, Olsen gol atmasına rağmen Nuri Şahin tarafından erken çıkarıldığı için 6, Sekongo ve Dia Saba 5 ve İrfan Can 4 paun yazdılar hanelere. En çok kazanan forvetimizin yanında verdiğimiz Bayo gerekeni yapıp 8 alırken, Shomurodov herkesi hayal kırıklığına uğrattı ve 2'de kaldı.",
     "29 Kasım Pazar ve 30 Kasım Pazartesi günü Trendyol Süper Lig'in 13. haftasında futbolseverler toplam 5 heyecan dolu karşılaşmaya tanıklık etti. Pazar gününün en farklı galibiyeti Başakşehir'den geldi. Eyüpspor deplasmanına çıkan turuncu-lacivertliler; 16. dakikada Bertuğ Yıldırım, 25'te Andreas Skov Olsen, 32'de Onur Bulut, 69'da Umut Bozok ve 84'te Edin Višća'nın golleriyle sahadan 5-1'lik ezici bir zaferle ayrılırken, ev sahibinin tek sayısı 38'de Yusuf Barası'dan geldi. Fenerbahçe ise Chobani Stadyumu'nda ağırladığı Erzurumspor FK'yı ikinci yarıda bulduğu gollerle geçti. 53. dakikada Oğuz Aydın ile perdeyi açan sarı-lacivertliler, 57'de Milan Škriniar ve 88'de Mason Greenwood'un golleriyle 3-0 kazanırken, konuk ekipte Giorbelidze 85'te sarı kart gördü, Mujakic sakatlandı. Günün diğer maçında Kocaelispor, Çorum FK deplasmanında 16. dakikada penaltıdan Daniel Agyei'nin golüyle 1-0 galip geldi. Sakatlık ve kartların damga vurduğu mücadelede Agyei (35') ve Cengiz Ünder (37') sakatlanarak oyundan çıkarken, gördükleri sarı kartlarla Çorum FK'dan Diomande (45+2') ve Kocaelispor'dan Sissoho (89') cezalı duruma düştü. Pazartesi akşamı ise Trabzonspor, zorlu Göztepe deplasmanından 47. dakikada Ernest Muçi'nin golüyle 1-0 galip ayrıldı. Karşılaşmada Göztepe'den Miroshi 19. dakikada sakatlanıp yerini Alex Matos'a bırakırken, Matos (38') ve Trabzonsporlu Stefan Savić (34') gördükleri sarı kartlarla gelecek hafta oynanacak maçlar öncesi cezalı duruma düştüler. Haftanın kapanışındaki dev derbide Beşiktaş ile Galatasaray, Tüpraş Stadyumu'nda 1-1 berabere kaldı. 17. dakikada Barış Alper Yılmaz ile öne geçen sarı-kırmızılılara siyah-beyazlılar 31'de Dušan Vlahović ile yanıt verdi; mücadelede Singo, Jakobs, Barış Alper Yılmaz, Salih Özcan ve Orkun Kökçü sarı kart gördü."
@@ -221,7 +221,7 @@ export const blogsData = [
 },
 {
   "tip": "gundem",
-  "dugmeAdi": "Süper Lig'de Sakatlık Kabusu / Kulübelerde Değişim - Orhan Ak Gitti, Emre Belözoğlu Başlıyor",
+  "dugmeAdi": "Süper Lig'de Güncel Sakatlıklar / Kulübelerde Değişim - Orhan Ak Gitti, Emre Belözoğlu Başlıyor",
   "slug": "super-lig-11-hafta-sakatliklar-orhan-ak-ayrilik-emre-belozoglu-fenerbahce",
   "title": "Süper Lig: Sakatlık Şoku ve Mendes'in Cezası / Gaziantep FK'de Orhan Ak Dönemi Bitti / Emre Belözoğlu Yıllar Sonra Yeniden Fenerbahçe'de",
   "description": "Süper Lig'in 11. haftasında cuma ve cumartesi maçları nefes kesen anlara ve sakatlıklara sahne oldu. Kasımpaşa'da Mendes cezalı duruma düşerken, Gaziantep FK'de Orhan Ak ile yollar ayrıldı. Fenerbahçe ise uzun bir aranın ardından teknik direktör Emre Belözoğlu yönetiminde ilk maçına çıkıyor.",
@@ -270,7 +270,7 @@ export const blogsData = [
 },
 {
 "tip": "gundem",
-"dugmeAdi": "Yönetim Yumruk Yumruğa / Fofana Gemileri Yaktı / Conceição Sesleri",
+"dugmeAdi": "Galatasaray Yönetiminde Tartışmalar / Fofana Son Durumu / Conceição Sesleri",
 "slug": "galatasaray-yonetim-istifa-rizespor-fofana-krizi-super-lig-pazar",
 "title": "Galatasaray'da Büyük Kavga / Rizespor'da Fofana Şoku / Fenerbahçe'de Conceição Sesleri / Haftanın Pazar Raporu",
 "description": "Süper Lig'de sular durulmuyor! Galatasaray'da Metin Öztürk ve Abdullah Kavukcu'nun yönetim kurulu toplantısındaki kavga sonrası istifaları deprem etkisi yaratırken, Rizespor'da kadro dışı kalan Fofana sosyal medyada gemileri yaktı. Fantezi ligciler için kritik Pazar analizi burada.",
@@ -316,7 +316,7 @@ export const blogsData = [
 "tip": "gundem",
 "dugmeAdi": "Süper Lig Gündem / 10. Hafta Eksikler ve Analiz",
 "slug": "super-lig-10-hafta-sakatlar-cezalilar-ismail-kartal-ayriligi",
-"title": "Süper Lig'de Deprem: İsmail Kartal Gitti, Sakat ve Cezalı Listesi Kabardı!",
+"title": "Süper Lig'de Son Gelişmeler: İsmail Kartal Gitti, Sakat ve Cezalı Listesi Kabardı!",
 "description": "Derbi sonrası Süper Lig'de taşlar yerinden oynadı! Fenerbahçe'de İsmail Kartal ile yollar ayrılırken, PFDK sevkleri, sezonu kapatanlar ve 10. haftanın kesin cezalıları fantezi futbol menajerlerinin tüm planlarını altüst etti.",
 "content": [
 "Olaylı derbinin artçı şokları fantezi lig arenasının haritasını tamamen değiştiriyor. RAMS Park'taki kaosun ardından PFDK, uzatma dakikalarında güreşen Abdülkerim Bardakcı ve Archie Brown'ı 'saldırı' gerekçesiyle tedbirli olarak disipline sevk etti. Bu hamleyle iki savunmacı da 10. haftada kesin olarak yok. Bu kriz yetmezmiş gibi sakatlardan gelen son 48 saatlik raporlar tam bir felaket senaryosu. Gençlerbirliği'nin tecrübeli savunmacısı Dimitrios Goutas'ın çapraz bağlarının kopmasıyla sezonu kapatması, Mustafa Yumlu'nun ise Gaziantep FK maçında hamstring kasından sakatlanıp en az 2-3 hafta sahalardan uzak kalacak olması, defans hattına gurme seçim arayan menajerlerin elini kolunu bağladı. Eksikler listesine (listenin tamamı ana sayfada) kart cezalısı durumuna düşen Afonso Sousa, Dellova, Diabate ve Myenty Abena da eklenince, kadro kurmak bu hafta adeta satranç oynamaya dönecek.",

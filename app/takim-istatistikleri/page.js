@@ -6,28 +6,28 @@ import ScrollToTop from '../ScrollToTop';
 
 // 🏆 SEÇKİN TAKIM İSTATİSTİK VERİ HAVUZU (Savunma Odaklı xGA ve Yenilenen Sıralama)
 const TAKIM_ISTATISTIK_DATA = {
-  "xG (Gol Beklentisi)": [
+  "xG (Gol Beklentisi-Lig Toplamı)": [
 { takim: "Galatasaray", deger: "28,0", ekBilgi: "1" },
 { takim: "Fenerbahçe", deger: "25,7", ekBilgi: "5" },
 { takim: "Amed SF", deger: "25,6", ekBilgi: "4" },
 { takim: "Trabzonspor", deger: "25,2", ekBilgi: "2" },
 { takim: "Beşiktaş", deger: "24,3", ekBilgi: "3" }
   ],
-  "xGA (Verilen Gol Beklentisi)": [
+  "xGA (Verilen Gol Beklentisi-Lig Toplamı)": [
   { takim: "Beşiktaş", deger: "11,8", ekBilgi: "3" },
   { takim: "Amed SF", deger: "13,4", ekBilgi: "4" },
   { takim: "Galatasaray", deger: "14,1", ekBilgi: "1" },
   { takim: "Kocaelispor", deger: "15,1", ekBilgi: "8" },
   { takim: "Rizespor", deger: "15,5", ekBilgi: "9" }
   ],
-  "Topla Oynama": [
+  "Topla Oynama (Maç Başı Ortalama)": [
 { takim: "Beşiktaş", deger: "%60,8", ekBilgi: "3" },
 { takim: "Galatasaray", deger: "%58,3", ekBilgi: "1" },
 { takim: "Fenerbahçe", deger: "%57,1", ekBilgi: "5" },
 { takim: "Trabzonspor", deger: "%54,9", ekBilgi: "2" },
 { takim: "Ç. Rizespor", deger: "%53,3", ekBilgi: "9" }
   ],
-  "Karşılıklı Gol": [
+  "Karşılıklı Gol (Lig Maçları)": [
   { takim: "Kasımpaşa", deger: "%69", ekBilgi: "ev Göztepe" },
   { takim: "Göztepe", deger: "%62", ekBilgi: "dep Kasımpaşa" },
   { takim: "Amed SF", deger: "%62", ekBilgi: "ev Alanyaspor" },
@@ -107,7 +107,7 @@ export default function TakimlarIstatistikSayfasi() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          <strong>Takım Analiz Notu:</strong> Fantezi liglerde sadece oyuncu seçimi değil, oyuncuların formasını giydiği takımların oyun üstünlükleri ve zafiyetleri de önemlidir. Başarılı kadrolar kurmak adına takım istatistiklerini göz önünde bulundurmanızın faydalı olacağını düşünüyoruz. Tablolardaki 'dep' ve 'ev' karşılaşacakları takımlarla maçların nerede oynanacağıdır. Oyuncu istatistikleri için alttan ilgili düğmeye basıp diğer sayfaya geçebilirsiniz.
+          Fantezi liglerde sadece oyuncu seçimi değil, oyuncuların formasını giydiği takımların oyun üstünlükleri ve zafiyetleri de önemlidir. Başarılı kadrolar kurmak adına takım istatistiklerini göz önünde bulundurmanızın faydalı olacağını düşünüyoruz. Tablolardaki 'dep' ve 'ev' karşılaşacakları takımlarla maçların nerede oynanacağıdır. Oyuncu istatistikleri için alttan ilgili düğmeye basıp diğer sayfaya geçebilirsiniz. <strong>Son güncelleme: 03.12.2026 21:21</strong>
         </div>
 
         {/* 🔄 İSTATİSTİKLER ALT SAYFA GEÇİŞ DÜĞMELERİ */}
@@ -151,7 +151,7 @@ export default function TakimlarIstatistikSayfasi() {
           "⚽", 
           "ist-takimxg",
           "Lig Sıralaması",
-          "Takımların girdikleri gol pozisyonlarının kalitesini belirleyen gelişmiş gol beklentisi (xG) verisi, maç başına hücum üretkenliği en yüksek kulüpleri ortaya koyar. Rakip ceza sahasında sürekli tehlike yaratan ve hücum gücü yüksek olan ekiplerin as forvetlerine yönelmek fantezi lig puanlarınızı doğrudan artıracaktır. Ligde 5. sırada olmasına rağmen Fenerbahçe bu alanda bu hafta da ikinci sırada."
+          "Gol beklentisi (xG) verisi, maç başına hücum üretkenliği en yüksek kulüpleri ortaya koyar. Rakip ceza sahasında sürekli tehlike yaratan ve hücum gücü yüksek olan ekiplerin as forvetlerine yönelmek fantezi lig puanlarınızı artırabilir. Ligde 5. sırada olmasına rağmen Fenerbahçe bu alanda bu hafta da ikinci sırada."
         )}
 
         {/* 2. 🧱 xGA (VERİLEN GOL BEKLENTİSİ) TABLOSU - EN DÜŞÜK DEĞER ODDAKLI */}
@@ -161,7 +161,7 @@ export default function TakimlarIstatistikSayfasi() {
           "🧱", 
           "ist-takimxga",
           "Lig Sıralaması",
-          "Kalesinde rakiplerine en az net gol şansı tanıyan, savunma disiplini en yüksek takımların listesidir. Fantezi lig kadrolarınıza kaleci ve savunma oyuncusu transfer ederken bu tablonun üst sıralarındakilerden tercih etmek, kalesini gole kapatma (Clean Sheet) puanı alma ihtimalinizi en üste çıkarır. Beşiktaş'ın oyun anlayışı bu listede neden zirvede olduğunun en net göstergesi. Ligde 8. ve 9. olan Kocaelispor ve Rizespor bu listenin dikkat çekenleri."
+          "Kalesinde rakiplerine en az net gol şansı tanıyan, savunma disiplini en yüksek takımların listesidir. Düşük xGA değerine sahip takımlar rakiplerine daha az gol pozisyonu verdiği için kaleci ve savunma oyuncusu seçimlerinde değerlendirilebilir. Beşiktaş'ın oyun anlayışı bu listede neden zirvede olduğunun en net göstergesi. Ligde 8. ve 9. olan Kocaelispor ve Rizespor bu listenin dikkat çekenleri."
         )}
 
         {/* 3. 👟 TOPLA OYNAMA TABLOSU */}
@@ -171,7 +171,7 @@ export default function TakimlarIstatistikSayfasi() {
           "👟", 
           "ist-toplaoynama",
           "Lig Sıralaması",
-          "Maç içerisinde topa daha fazla hükmeden ve pas trafiğini yönlendiren takımlar, fantezi futbolda orta saha oyuncularınız için ekstra puan potansiyeli taşır. Büyük bütçeli ekipler topa yön verme konusunda ligin liderliğini üstlenirken, Recep Uçar ile Rizespor yakın takibini sürdürüyor ve orta saha tercihlerinde dikkat çekiyor."
+          "Maç içerisinde topa daha fazla hükmeden ve pas trafiğini yönlendiren takımlar, doğrudan fantezi puan getirmeyeceği gibi hücum potansiyeli hakkında fikir verir. Büyük bütçeli ekipler topa yön verme konusunda ligin liderliğini üstlenirken, Recep Uçar ile Rizespor yakın takibini sürdürüyor ve orta saha tercihlerinde dikkat çekiyor."
         )}
         
         {/* 4. 🤝 KARŞILIKLI GOL (KG) TABLOSU */}
@@ -197,7 +197,7 @@ export default function TakimlarIstatistikSayfasi() {
           color: '#475569',
           fontFamily: ICERIK_FONTU
         }}>
-          <strong>Fantezi Lig Takım İstatistikleri:</strong> Başarılı bir fantezi lig oyunu katılımcısı olmak, oyuncuların bireysel yeteneklerinin yanı sıra takım stratejilerini ve saha içi diziliş disiplinlerini de analiz etmeyi gerektirir. Sayfamızda yer alan gelişmiş gol beklentileri (xG), rakiplere şans tanımayan en iyi savunmaların verilen gol beklentileri (xGA), ortalama topla oynama yüzdeleri ve takımların maçlarındaki karşılıklı gol (KG) istatistikleri fantezi futbol kadro kurulumlarınızda size rehberlik edebilir. Takım verilerini okurken hücum ve savunma metriklerini çaprazlamak en doğru sonucu verir. Örneğin yüksek xG üreten bir takım, yüksek KG yüzdesine sahip bir rakiple karşılaştığında o maçtan birden fazla hücum oyuncusu seçmek mantıklı hale gelir. Veriler tarafsız analiz süreçleri adına global sağlayıcılardan alınıp Süper Lig değişkenleri ile harmanlanarak en yararlı transfer seçimlerini yapabilmeniz için özelleştirilmiştir.
+          Takım İstatistikleri Nasıl Değerlendirilir? Takımların hücum ve savunma istatistiklerini birlikte değerlendirmek, haftalık oyuncu seçimlerinde daha kapsamlı bir bakış açısı sağlar. Yüksek xG üreten ekipler hücum oyuncuları, düşük xGA değerine sahip ekipler ise kaleci ve savunma tercihleri açısından incelenebilir. Bu verileri rakip analizi ve oyuncuların bireysel performanslarıyla birlikte değerlendirebilirsiniz. Veriler tarafsız analiz süreçleri adına global sağlayıcı FotMob'dan alınıp Süper Lig değişkenleri ile harmanlanarak en yararlı transfer seçimlerini yapabilmeniz için özelleştirilmiştir.
         </div>
 
         <Footer />

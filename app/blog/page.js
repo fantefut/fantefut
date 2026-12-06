@@ -35,7 +35,7 @@ export default function BlogListPage() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          <strong>Fantezi Futbol Blog Raporu:</strong> Süper Lig haftaları öncesinde kadro mühendisliği stratejileri, teknik direktör rotasyonları ve son dakika futbol gelişmeleri açık analiz kartları halinde aşağıda listelenmiştir.
+          <strong>FanteFut blogunda</strong> Süper Lig haftalık değerlendirmeleri, sakatlık ve ceza gelişmeleri, fantezi lig oyuncu önerileri ve haftalık puan analizleri yer alır. Güncel yazıları takip edebilir, önceki haftaların değerlendirmelerine arşiv bölümünden ulaşabilirsiniz.
         </div>
 
         {/* 🔄 MODERN AÇIK KART MİMARİSİ HAFTALIK LİSTE */}

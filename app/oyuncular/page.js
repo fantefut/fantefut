@@ -107,7 +107,7 @@ export default function OyuncularIstatistikSayfasi() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          <strong>Performans Analiz Notu:</strong> Fantezi lig kadrolarınızı gerçekçi verilerle kurmanız için hazırlanan kurtarma yüzdeleri, gol beklentisi (xG) ve asist beklentisi (xA) verileri global sağlayıcı katkılarıyla harmanlanmıştır. Takım istatistikleri için alttaki ilgili düğmeye basıp diğer sayfaya geçebilirsiniz.
+          Süper Lig oyuncularının kurtarış yüzdesi, gol beklentisi (xG) ve asist beklentisi (xA) istatistiklerini inceleyin. Oyuncuların performanslarını karşılaştırarak daha bilinçli tercihler yapın. <strong>Son güncelleme: 04.12.2026 11:57</strong>
         </div>
 
         {/* 🔄 İSTATİSTİKLER ALT SAYFA GEÇİŞ DÜĞMELERİ */}
@@ -151,7 +151,7 @@ export default function OyuncularIstatistikSayfasi() {
           istatistikler["Kurtarma Yüzdesi"], 
           "🧤", 
           "ist-kurtarma",
-          "Haftalık kaleci performans analizlerinde kurtarış yüzdeleri, takımların savunma direnci durumunu doğrudan yansıtır. Fantezi kadrolarında kaleci tercihi yaparken bu başarı oranları kritik bir referanstır. Onana, Ederson ve Bahadır yüzde 80 üzerindeler. Sıralamadaki diğer dikkat çeken isimler olan Arda ve Muhammed'i de bu tabloyu inceleyen okuyucular için özel olarak vurgulayalım."
+          "13. hafta sonunda Onana, Ederson ve Bahadır yüzde 80 üzerindeler. Sıralamadaki diğer dikkat çeken isimler olan Arda ve Muhammed'i de bu tabloyu inceleyen okuyucular için özel olarak vurgulayalım."
         )}
         
         {renderTablo(
@@ -159,7 +159,7 @@ export default function OyuncularIstatistikSayfasi() {
           istatistikler["90 Dakikada Yenilen Gol"], 
           "🥅", 
           "ist-yenilentop",
-          "Maç başına kalesinde en çok gol gören veya kalesini gole kapatmakta zorlanan savunma hatlarının güncel analizi, kadro mühendisliği süreçlerinizde savunma zafiyeti yaşayan ekipleri belirlemek için titizlikle incelenmelidir. Parantez içinde isimleri ve istatistikleri yazılan kaleciler kadro dışı veya yedek oldukları için listeye dahil edilmemiştir. (Luka 3.1, Deniz D. 3.0, Deniz E. 2.6, Okan 2.4, Moldovan 2.4, Fofana 1.5). Victor ve Lafont maç başına en çok gol yiyen altıncı ve yedinci kaleci."
+          "14. hafta öncesi istatistikleri sizlerle. Kadro dışı veya yedek durumdaki kaleciler ana sıralamaya dahil edilmemiştir. Bu oyuncuların istatistikleri karşılaştırma amacıyla ayrıca gösterilmiştir:Luka 3.1, Deniz D. 3.0, Deniz E. 2.6, Okan 2.4, Moldovan 2.4, Fofana 1.5. Victor ve Lafont maç başına en çok gol yiyen altıncı ve yedinci kaleci."
         )}
 
         {/* 🎯 DİĞER İKİ İSTATİSTİK KUTUSU (Ofans Departmanı) */}
@@ -168,7 +168,7 @@ export default function OyuncularIstatistikSayfasi() {
           istatistikler["90 Dakikada xG (Beklenen Gol)"], 
           "🔥", 
           "ist-xg",
-          "Süper Lig'de oynadığı 90 dakika başına en yüksek gol beklentisi (xG) yakalayan hücumcular burada listelenmektedir. Şansları gole çevirme oranlarına da dikkat edilmesi gereken bu isimler, ceza sahası içinde en çok topla buluşan ve fantezi lig kadrolarının değişmez golcü adayları olan oyunculardır. 0.80 xG 90' istatistikli Diagne, kadro dışı kaldığı için listeden çıkarılmıştır. Shomurodov ve Juan bu hafta altıncı ve yedinci sıradalar."
+          "Süper Lig'de oynadığı 90 dakika başına en yüksek gol beklentisi (xG) yakalayan hücumcular burada listelenmektedir. Şansları gole çevirme oranlarına da dikkat edilmesi gereken bu isimler, ceza sahası içinde en çok topla buluşan ve fantezi lig kadrolarının değişmez golcü adayları olan oyunculardır. 0.80 xG 90' istatistikli Diagne, sözleşmesi feshedildiği için listeden çıkarılmıştır. Shomurodov ve Juan bu hafta altıncı ve yedinci sıradalar."
         )}
         
         {renderTablo(
@@ -176,7 +176,7 @@ export default function OyuncularIstatistikSayfasi() {
           istatistikler["90 Dakikada xA (Beklenen Asist)"], 
           "🎯", 
           "ist-xa",
-          "Üçüncü bölgede anahtar paslar ve gol pası beklentisi (xA) üreten yaratıcı oyuncular, takım arkadaşlarını net gol pozisyonuna sokma becerileriyle öne çıkar. Duran top kullanan ve asist potansiyeli yüksek orta saha veya bekleri seçerken bu veriler yönlendiricidir. Dompe 10. haftada listeye zirveden giriş yaparken, Yunus ve Trossard oynadıkları oyunla listenin devamındalar."
+          "Üçüncü bölgede anahtar paslar ve gol pası beklentisi (xA) üreten yaratıcı oyuncular, takım arkadaşlarını net gol pozisyonuna sokma becerileriyle öne çıkar. Duran top kullanan ve asist potansiyeli yüksek orta saha veya bekleri seçerken bu veriler yönlendiricidir. Dompe 10. haftada listeye zirveden giriş yaparken 4 haftadır lider, Yunus ve Trossard oynadıkları oyunla listenin devamındalar."
         )}
 
 
@@ -228,7 +228,7 @@ export default function OyuncularIstatistikSayfasi() {
           color: '#475569',
           fontFamily: ICERIK_FONTU
         }}>
-          <strong>Fantezi Lig Oyuncu İstatistikleri:</strong> Fantezi futbol kadrolarınızı kurarken fark yaratacak kritik ölçümlerden olan kurtarma yüzdesi, 90 dakikada yenilen gol oranları ile hücumda tehlike yaratan 90 dakikalık gol beklentisi (xG) ve asist beklentisi (xA) liderleri bu tabloda listelenmektedir. Veriler tarafsız analiz süreçleri adına global veri sağlayıcısı <strong>fotmob.com</strong> üzerinden derlenmiş olup, oyuncuların fantezi lig oyun içi fiyatlarıyla harmanlanarak en yararlı transfer seçimlerini yapabilmeniz için özelleştirilmiştir. Gelişmiş istatistiklerin en büyük avantajı, henüz skora yansımamış gizli potansiyeli erken fark etmenizi sağlamasıdır. Örneğin yüksek xG üretmesine rağmen direğe takılan veya şanssızlık yaşayan bir forvet, ilerleyen haftalarda patlama yapmaya en yakın adaydır. Benzer şekilde yüksek kurtarma yüzdesine sahip kaleciler, gol yememe bonusu kaçsa bile yaptıkları ekstra kurtarışlarla istikrarlı puan getirisi sağlayarak kadronuzu güvence altına alır.
+          <strong>Oyuncu İstatistikleri,</strong> FotMob veri sağlayıcısından derlenen performans ölçümleriyle hazırlanır ve fantezi lig oyun içi fiyatlarıyla birlikte değerlendirilir. xG ve xA gibi veriler, henüz gole veya asiste dönüşmemiş pozisyon üretimini görmeye yardımcı olur. Bu istatistikleri oyuncu fiyatları ve haftalık maç değerlendirmeleriyle birlikte inceleyerek kadronuz için alternatifler belirleyebilirsiniz.
         </div>
 
         <Footer />
