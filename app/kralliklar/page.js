@@ -8,7 +8,7 @@ import ScrollToTop from '../ScrollToTop';
 const GOL_KRALLIGI = [
   { sira: 1, oyuncu: "Dusan Vlahovic", takim: "Beşiktaş", istatistik: 13 },
   { sira: 2, oyuncu: "Gift Orban", takim: "Amed SF", istatistik: 12 },
-  { sira: 3, oyuncu: "Mohamed Salah", takim: "Trabzonspor", istatistik: 9 },
+  { sira: 3, oyuncu: "Mohamed Salah", takim: "Trabzonspor", istatistik: 10 },
   { sira: 4, oyuncu: "Victor Osimhen", takim: "Galatasaray", istatistik: 9 },
   { sira: 5, oyuncu: "Adrian Benedyczak", takim: "Kasımpaşa", istatistik: 9 },
   { sira: 6, oyuncu: "Eldor Shomurodov", takim: "Başakşehir", istatistik: 9 },
@@ -71,7 +71,7 @@ export default function KralliklarSayfasi() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Süper Lig gol ve asist krallığı sıralamalarını inceleyerek sezonun en skorer oyuncularını takip edin. Gol ve asist sayılarını karşılaştırın, fantezi lig kadronuz için skor katkısı yüksek oyuncuları değerlendirin. <strong>Son güncelleme: 06.12.2026 18:16</strong>
+          Süper Lig gol ve asist krallığı sıralamalarını inceleyerek sezonun en skorer oyuncularını takip edin. Gol ve asist sayılarını karşılaştırın, fantezi lig kadronuz için skor katkısı yüksek oyuncuları değerlendirin. <strong>Son güncelleme: 06.12.2026 21:16</strong>
         </div>
 
         {/* ⚽ 10 Satırlık Genişletilmiş Gol Krallığı Tablosu */}
@@ -180,7 +180,7 @@ export default function KralliklarSayfasi() {
             Haftalık Gelişmeler
           </h2>
           <p style={{ fontSize: '11px', color: '#475569', lineHeight: '1.6', margin: 0 }}>
-            <strong>14. haftanın</strong> öne çıkan gelişmelerine baktığımızda; Brnic ve Oğuz Aydın 6'şar asistle liderliğe ortak oldular. Greenwood ise gol sayısını 9'a çıkardı. Trossard asistlerini 5'ledi.
+            <strong>14. haftanın</strong> öne çıkan gelişmelerine baktığımızda; Brnic ve Oğuz Aydın 6'şar asistle liderliğe ortak oldular. Greenwood ise gol sayısını 9'a çıkardı. Trossard asistlerini 5'lerken, Salah 10 gole ulaşarak tek başına 3.lük koltuğuna oturdu gol krallığında.
           </p>
         </div>
 
