@@ -162,7 +162,7 @@ const DATA = {
     "Konyaspor 2-0 Gaziantep FK | Cumartesi 13:30",
     "Amed SF 1-1 Alanyaspor | Cumartesi 16:00",
     "Başakşehir 2-2 Fenerbahçe | Cumartesi 19:00",
-    "Erzurumspor-Kocaelispor | Pazar 13:30",
+    "Erzurumspor 2-2 Kocaelispor | Pazar 13:30",
     "Gençlerbirliği-Eyüpspor | Pazar 16:00",
     "Beşiktaş-Samsunspor | Pazar 16:00",
     "Trabzonspor-Çorum FK | Pazar 19:00",
@@ -392,7 +392,7 @@ export default function FiksturIlkYariSayfasi() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Süper Lig'in ilk yarısında oynanan maçların sonuçlarını ve kalan haftaların fikstürünü inceleyin. Takımların karşılaşma tarihlerini, maç saatlerini ve geçmiş skorlarını takip ederek sezonun ilk devresindeki fikstür akışını görüntüleyin. <strong>Son güncelleme: 05.12.2026 21:02</strong>
+          Süper Lig'in ilk yarısında oynanan maçların sonuçlarını ve kalan haftaların fikstürünü inceleyin. Takımların karşılaşma tarihlerini, maç saatlerini ve geçmiş skorlarını takip ederek sezonun ilk devresindeki fikstür akışını görüntüleyin. <strong>Son güncelleme: 06.12.2026 15:28</strong>
         </div>
 
         {/* 🔄 ORTALI MOBİL GEÇİŞ KÖPRÜSÜ */}
@@ -451,7 +451,7 @@ export default function FiksturIlkYariSayfasi() {
             Süper Lig 1. Yarı Fikstürü ve Haftalık Maç Sonuçları Analizi
           </h2>
           <p style={{ fontSize: '11px', color: '#475569', lineHeight: '1.6', margin: 0 }}>
-            Fantezi futbol oyuncuları için ligin ilk 17 haftasındaki takımların maç yoğunluklarını, geçmiş skorlarını ve fikstür avantajlarını analiz etmek gelecekteki haftaların kadro planlamasında önem taşır. Tek bir maç haftasına odaklanmak yerine önümüzdeki üç veya dört haftalık fikstür koridorunu birlikte okumak, transfer haklarınızı çok daha verimli kullanmanızı sağlar. Takvimi incelerken rakiplerin zorluk derecesinin yanı sıra maçların oynanacağı gün ve saat dağılımlarına da dikkat etmelisiniz. Haftanın açılış maçı olan Cuma karşılaşmalarında oynayan takımların resmi ilk 11 listeleri kadro kilidi kapanmadan hemen önce açıklandığı için, sürpriz yedek kalma durumlarına anında müdahale etme şansınız doğar. Geçmiş haftaların tamamlanan skorları ise hangi takımların derbi veya zorlu eşleşmelerden nasıl çıktığını görerek kadro istikrarını ölçmenize yardımcı olur. Sezonun ikinci yarı fikstür takvimi ve rövanş eşleşmeleri için menüdeki ilgili bağlantıyı kullanabilirsiniz. İlk devrenin son gelişmelerine baktığımızda, <strong>14. hafta</strong> ilk gün Rizespor çok gol kaçırdığı maçta lidere mağlup oldu. Gaziantep FK, kritik Konyaspor deplasmanında fırsatlardan yararlanamadı ve 2-0 yenildi. Amed SF gol beklentisinin çok altında kaldığı maçta beraberlikle yetindi. Haftanın en hareketli maçlarından Başakşehir - Fenerbahçe karşılaşması büyük heyecan ve aksiyonlar sonrası 2-2 berabere bitti.
+            Fantezi futbol oyuncuları için ligin ilk 17 haftasındaki takımların maç yoğunluklarını, geçmiş skorlarını ve fikstür avantajlarını analiz etmek gelecekteki haftaların kadro planlamasında önem taşır. Tek bir maç haftasına odaklanmak yerine önümüzdeki üç veya dört haftalık fikstür koridorunu birlikte okumak, transfer haklarınızı çok daha verimli kullanmanızı sağlar. Takvimi incelerken rakiplerin zorluk derecesinin yanı sıra maçların oynanacağı gün ve saat dağılımlarına da dikkat etmelisiniz. Haftanın açılış maçı olan Cuma karşılaşmalarında oynayan takımların resmi ilk 11 listeleri kadro kilidi kapanmadan hemen önce açıklandığı için, sürpriz yedek kalma durumlarına anında müdahale etme şansınız doğar. Geçmiş haftaların tamamlanan skorları ise hangi takımların derbi veya zorlu eşleşmelerden nasıl çıktığını görerek kadro istikrarını ölçmenize yardımcı olur. Sezonun ikinci yarı fikstür takvimi ve rövanş eşleşmeleri için menüdeki ilgili bağlantıyı kullanabilirsiniz. İlk devrenin son gelişmelerine baktığımızda, <strong>14. hafta</strong> ilk gün Rizespor çok gol kaçırdığı maçta lidere mağlup oldu. Gaziantep FK, kritik Konyaspor deplasmanında fırsatlardan yararlanamadı ve 2-0 yenildi. Amed SF gol beklentisinin çok altında kaldığı maçta beraberlikle yetindi. Haftanın en hareketli maçlarından Başakşehir - Fenerbahçe karşılaşması büyük heyecan ve aksiyonlar sonrası 2-2 berabere bitti. Gol yemez diye düşündüğümüz Kocaelispor maçın son bölümünde bir penaltıdan bir de korner devamından goller yedi ve Erzurumspor ile 2-2 berabere kaldı.
           </p>
         </div>
 

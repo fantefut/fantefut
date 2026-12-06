@@ -146,7 +146,7 @@ export default function TakimlarIstatistikSayfasi() {
         </div>
         {/* 1. ⚽ xG TABLOSU */}
         {renderTablo(
-          "En Çok xG (Gol Beklentisi) Üreten Takımlar", 
+          "En Çok xG (Lig Maçları Toplamı) Üreten Takımlar", 
           istatistikler["xG (Gol Beklentisi-Lig Toplamı)"], 
           "⚽", 
           "ist-takimxg",
@@ -156,7 +156,7 @@ export default function TakimlarIstatistikSayfasi() {
 
         {/* 2. 🧱 xGA (VERİLEN GOL BEKLENTİSİ) TABLOSU - EN DÜŞÜK DEĞER ODDAKLI */}
         {renderTablo(
-          "En Az Gol Beklentisi Veren Takımlar (En Az xGA)", 
+          "En Az Gol Beklentisi (Lig Maçları Toplamı xGA) Veren Takımlar", 
           istatistikler["xGA (Verilen Gol Beklentisi-Lig Toplamı)"], 
           "🧱", 
           "ist-takimxga",
@@ -166,7 +166,7 @@ export default function TakimlarIstatistikSayfasi() {
 
         {/* 3. 👟 TOPLA OYNAMA TABLOSU */}
         {renderTablo(
-          "Topla Oynama Yüzdesi (%) En Yüksek Takımlar", 
+          "Topla Oynama Yüzdesi (Maç Başı Ortalama) En Yüksek Takımlar", 
           istatistikler["Topla Oynama (Maç Başı Ortalama)"], 
           "👟", 
           "ist-toplaoynama",
@@ -176,7 +176,7 @@ export default function TakimlarIstatistikSayfasi() {
         
         {/* 4. 🤝 KARŞILIKLI GOL (KG) TABLOSU */}
         {renderTablo(
-          "Karşılıklı Gol (KG) Oranı En Yüksek Takımlar", 
+          "Karşılıklı Gol (Lig Maçları KG) Oranı En Yüksek Takımlar", 
           istatistikler["Karşılıklı Gol (Lig Maçları)"], 
           "🤝", 
           "ist-takimkg",

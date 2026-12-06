@@ -17,7 +17,7 @@ const IC_DIS_SAHA_VERILERI = {
   "Başakşehir": { icSaha: "GBMGGGGB", disSaha: "MMBMGG" }, 
   "Beşiktaş": { icSaha: "GGGGGGB", disSaha: "MGMMBG" }, 
   "Çorum FK": { icSaha: "MGMGMM", disSaha: "BMGGMGM" }, 
-  "Erzurumspor FK": { icSaha: "MGGGMM", disSaha: "MBMBGMM" }, 
+  "Erzurumspor FK": { icSaha: "MGGGMMB", disSaha: "MBMBGMM" }, 
   "Eyüpspor": { icSaha: "MGMMMMM", disSaha: "MMMMMM" }, 
   "Fenerbahçe": { icSaha: "GMGGMG", disSaha: "MGBGMGBB" }, 
   "Galatasaray": { icSaha: "BGGGGGGG", disSaha: "GGMGGB" }, 
@@ -25,7 +25,7 @@ const IC_DIS_SAHA_VERILERI = {
   "Gençlerbirliği": { icSaha: "GBMBMGG", disSaha: "GMMMMM" }, 
   "Göztepe": { icSaha: "MMBGMM", disSaha: "BMBGGGG" }, 
   "Kasımpaşa": { icSaha: "BBBGBG", disSaha: "GBGMGGM" }, 
-  "Kocaelispor": { icSaha: "GGGMBB", disSaha: "MGMMGGG" }, 
+  "Kocaelispor": { icSaha: "GGGMBB", disSaha: "MGMMGGGB" }, 
   "Konyaspor": { icSaha: "MMGBGMMG", disSaha: "MMBMMG" }, 
   "Rizespor": { icSaha: "MMMMGG", disSaha: "GGGBMBGM" }, 
   "Samsunspor": { icSaha: "BMMMMGG", disSaha: "GMMMMM" }, 
@@ -109,7 +109,7 @@ const renderFormSatiri = (takim) => {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Takımların kendi sahasında ve deplasmanda oynadığı maçların sonuçlarını karşılaştırın. İç saha ve deplasman formunu inceleyerek haftalık fantezi lig kadronuzda öne çıkan takım ve oyuncuları keşfedin. Sağ taraf en son oynadıkları maçtır, soldan sağa, eskiden yeniye doğru gösterilmiştir. Son güncelleme: 05.12.2026 21:01
+          Takımların kendi sahasında ve deplasmanda oynadığı maçların sonuçlarını karşılaştırın. İç saha ve deplasman formunu inceleyerek haftalık fantezi lig kadronuzda öne çıkan takım ve oyuncuları keşfedin. Sağ taraf en son oynadıkları maçtır, soldan sağa, eskiden yeniye doğru gösterilmiştir. Son güncelleme: 06.12.2026 15:31
         </div>
 
         {/* 🔄 MOBİL GEÇİŞ KÖPRÜSÜ - TAM ORTALANMIŞ VE SABİT STANDART */}
@@ -205,7 +205,7 @@ const renderFormSatiri = (takim) => {
             Dikkat Çeken Performanslar
           </h2>
           <p style={{ fontSize: '11px', color: '#475569', lineHeight: '1.6', margin: 0 }}>
-           Güncel tabloya baktığımızda Trabzonspor iç sahada henüz puan kaybetmedi. Galatasaray ev sahibi çıktığı son 7 maçı kazandı. Gaziantep FK ve Gençlerbirliği deplasmanda puan kaybetmeye devam ediyor. Eyüpspor'un ise deplasmanda henüz puanı bulunmuyor. Trabzonspor ve Göztepe deplasmanda 4 maçtır, Kocaelispor 3 maçtır üst üste kazanarak dikkat çekiyor. Öte yandan Gaziantep FK iç sahada henüz galibiyetle tanışamadı.
+           Güncel tabloya baktığımızda Trabzonspor iç sahada henüz puan kaybetmedi. Galatasaray ev sahibi çıktığı son 7 maçı kazandı. Gaziantep FK ve Gençlerbirliği deplasmanda puan kaybetmeye devam ediyor. Eyüpspor'un ise deplasmanda henüz puanı bulunmuyor. Trabzonspor ve Göztepe deplasmanda 4 maçtır üst üste kazanarak dikkat çekiyor. Öte yandan Gaziantep FK iç sahada henüz galibiyetle tanışamadı.
           </p>
         </div>
 

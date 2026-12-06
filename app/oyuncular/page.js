@@ -147,7 +147,7 @@ export default function OyuncularIstatistikSayfasi() {
 
         {/* 🧤 İLK İKİ İSTATİSTİK KUTUSU (Kaleci Departmanı) */}
         {renderTablo(
-          "Kurtarma Yüzdesi En Yüksek Kaleciler", 
+          "Kurtarma Yüzdesi En Yüksek Kaleciler (Lig)", 
           istatistikler["Kurtarma Yüzdesi"], 
           "🧤", 
           "ist-kurtarma",
@@ -155,7 +155,7 @@ export default function OyuncularIstatistikSayfasi() {
         )}
         
         {renderTablo(
-          "Yenilen Gol (90')", 
+          "Ligde (90' Başına) Yenilen Gol", 
           istatistikler["90 Dakikada Yenilen Gol"], 
           "🥅", 
           "ist-yenilentop",
@@ -164,7 +164,7 @@ export default function OyuncularIstatistikSayfasi() {
 
         {/* 🎯 DİĞER İKİ İSTATİSTİK KUTUSU (Ofans Departmanı) */}
         {renderTablo(
-          "xG (Gol Beklentisi 90') Liderleri", 
+          "xG (90' Başına Gol Beklentisi) Liderleri", 
           istatistikler["90 Dakikada xG (Beklenen Gol)"], 
           "🔥", 
           "ist-xg",
@@ -172,7 +172,7 @@ export default function OyuncularIstatistikSayfasi() {
         )}
         
         {renderTablo(
-          "xA (Asist Beklentisi 90') Liderleri", 
+          "xA (90' Başına Asist Beklentisi) Liderleri", 
           istatistikler["90 Dakikada xA (Beklenen Asist)"], 
           "🎯", 
           "ist-xa",
