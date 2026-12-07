@@ -1,6 +1,34 @@
 export const rehberData = [
   {
     tip: "rehber",
+    dugmeAdi: "Fantezi Ligde Kaptan Seçimi İçin Farklı Tercihler ve Stratejiler",
+    slug: "tff-fantezi-liginde-kaptan-secimi",
+    title: "TFF Fantezi Liginde Kaptan Nasıl Seçilir? Farklı Tercihler ve Stratejiler",
+    description: "TFF Fantezi Liginde kaptan seçerken hücum oyuncularının yanı sıra kaleci ve savunma oyuncularının puan potansiyelini nasıl değerlendirebileceğinizi öğrenin.",
+    content: [
+      "TFF Fantezi Liginde kaptan seçimi, haftalık puanınızı doğrudan etkileyebilecek önemli kararlardan biridir. Genellikle gol ve asist potansiyeli yüksek hücum oyuncuları ön plana çıksa da kaptan tercihini yalnızca forvet oyuncularıyla sınırlamak doğru değildir. Oyuncunun formu, rakibin gücü, maçın oynanacağı saha ve beklenen karşılaşma senaryosu birlikte değerlendirilmelidir.",
+      "Kaleci tercihi de bazı haftalarda alternatif bir kaptan stratejisi olabilir. Takımının gol yemeyeceğini düşünüyorsanız ve kalecinin kurtarış yapma ihtimalini yüksek görüyorsanız bu seçeneği değerlendirebilirsiniz. Ancak rakibin hücum gücü, kalecinin karşılaşabileceği şut sayısı ve oyunun genel dengesi de göz önünde bulundurulmalıdır.",
+      "Savunma oyuncuları da yalnızca gol yememe ihtimali üzerinden değerlendirilmemelidir. Takımının kalesini gole kapatacağını düşünüyorsanız, duran toplarda, kornerlerde ve kenar ortalarında etkili olan bir savunmacı önemli bir alternatif olabilir. Özellikle hava toplarında başarılı, hücuma sık katılan ve gol veya asist katkısı yapabilen savunma oyuncuları farklı bir kaptan tercihi sunabilir.",
+      "Orta saha oyuncuları kaptan seçiminde göz ardı edilmemelidir. Hücum organizasyonlarında aktif rol alan, kilit pas üreten, ceza sahasına koşular yapan ve gol katkısı sağlayabilen futbolcular yüksek puan potansiyeli taşıyabilir. Oyuncunun yalnızca son haftalardaki puanlarına değil, sahadaki görevine ve takım içerisindeki rolüne de bakılmalıdır.",
+      "En doğru kaptan tercihi her hafta aynı pozisyondan yapılmak zorunda değildir. Bazı haftalarda gol potansiyeli yüksek bir forvet, bazı haftalarda ise kalesini gole kapatması beklenen bir takımın kalecisi veya hücuma katkı sağlayan bir savunma oyuncusu öne çıkabilir. Önemli olan, karşılaşmaların olası senaryolarını değerlendirerek oyuncunun puan kazanabileceği farklı yolları hesaba katmaktır. Kaptan seçiminde tek bir kalıba bağlı kalmak yerine haftanın şartlarına göre hareket etmek daha doğru bir yaklaşım olacaktır."
+    ]
+  },
+{
+    tip: "rehber",
+    dugmeAdi: "Fantezi Ligde Takım Kurarken Dikkat Edilmesi Gerekenler",
+    slug: "tff-fantezi-liginde-takim-kurma-stratejileri",
+    title: "TFF Fantezi Liginde Takım Kurarken Nelere Dikkat Edilmeli?",
+    description: "TFF Fantezi Liginde başarılı bir kadro oluşturmak için oyuncu formu, fikstür avantajı, bütçe yönetimi ve puan potansiyeli gibi önemli detayları keşfedin.",
+    content: [
+      "TFF Fantezi Liginde başarılı bir takım kurmak için yalnızca yıldız oyuncuları tercih etmek yeterli değildir. Kadro oluştururken bütçeyi dengeli kullanmak, farklı mevkilerde puan potansiyeli yüksek futbolculara yer vermek ve takımın genel performansını göz önünde bulundurmak gerekir.",
+      "Oyuncu seçiminde forma şansı ve güncel performans önemli kriterlerdir. İlk 11'de düzenli olarak görev alan, takımının hücum organizasyonlarında etkili olan ve maç içerisinde sorumluluk üstlenen futbolcular daha fazla puan kazanma fırsatına sahip olabilir.",
+      "Fikstür avantajı da kadro planlamasında dikkate alınmalıdır. Güçlü rakiplerle karşılaşacak takımların oyuncuları yerine, daha uygun maçlara çıkacak takımlardan futbolcuları tercih etmek bazı haftalarda avantaj sağlayabilir. Ancak yalnızca rakibin gücüne değil, oyuncunun bireysel performansına da bakılmalıdır.",
+      "Kadroda hücum ve savunma oyuncuları arasında doğru dengeyi kurmak önemlidir. Gol ve asist katkısı beklenen futbolcuların yanında, savunma performansıyla puan kazanabilecek oyunculara da yer verilmelidir. Böylece takımın puan potansiyeli farklı maç senaryolarına karşı daha dengeli hale gelebilir.",
+      "Başarılı bir fantezi lig takımı oluşturmak sürekli takip ve doğru zamanda yapılan değişiklikler gerektirir. Sakatlıklar, cezalar, muhtemel kadrolar ve oyuncuların form durumları düzenli olarak kontrol edilmelidir. FanteFut üzerindeki güncel istatistikleri ve kadro önerilerini takip ederek takımınızı haftadan haftaya daha bilinçli şekilde planlayabilirsiniz."
+    ]
+  },
+{
+    tip: "rehber",
     dugmeAdi: "Transfer Sistemi ve Oyuncu Değişiklikleri",
     slug: "tff-fantezi-lig-transfer-oyuncu-degisiklikleri",
     title: "TFF Fantezi Lig Transfer Sistemi ve Oyuncu Değişiklikleri",
