@@ -7,32 +7,32 @@ import ScrollToTop from '../ScrollToTop';
 // 🏆 FOTMOB İSTATİSTİK VERİ HAVUZU (AdSense Dostu: Takım ve Fantezi Lig Fiyatları Eklenmiş Hali)
 const FOTMOB_OYUNCU_DATA = {
   "Kurtarma Yüzdesi": [
-    { oyuncu: "Onana", takim: "Trabzonspor", deger: "%87,3", fiyat: "5M" },
-    { oyuncu: "Ederson", takim: "Fenerbahçe", deger: "%84,3", fiyat: "5M" },
-    { oyuncu: "Bahadır", takim: "Konyaspor", deger: "%80,8", fiyat: "4.5M" },
-    { oyuncu: "Serhat", takim: "Kocaelispor", deger: "%79,5", fiyat: "4M" },
-    { oyuncu: "Gionnaitis", takim: "Kasımpaşa", deger: "%78,0", fiyat: "4.5M" }
+    { oyuncu: "Onana", takim: "Trabzonspor", deger: "%88,2", fiyat: "5M" },
+    { oyuncu: "Ederson", takim: "Fenerbahçe", deger: "%81,3", fiyat: "5M" },
+    { oyuncu: "Arda", takim: "Göztepe", deger: "%79,6", fiyat: "4M" },
+    { oyuncu: "Serhat", takim: "Kocaelispor", deger: "%76,4", fiyat: "4M" },
+    { oyuncu: "Bahadır", takim: "Konyaspor", deger: "%74,3", fiyat: "4.5M" }
   ],
   "90 Dakikada Yenilen Gol": [
-    { oyuncu: "Emre", takim: "Eyüpspor", deger: "3,09", fiyat: "4M" },
-    { oyuncu: "Bilal", takim: "Samsunspor", deger: "2,00", fiyat: "4M" },
-    { oyuncu: "İrfan", takim: "Gençlerbirliği", deger: "1,92", fiyat: "4.5M" },
-    { oyuncu: "Felipe", takim: "Çorum FK", deger: "1,83", fiyat: "4M" },
-    { oyuncu: "Tobiasz", takim: "Gaziantep FK", deger: "1,70", fiyat: "4.5M" }
+    { oyuncu: "Bilal", takim: "Samsunspor", deger: "2,67", fiyat: "4M" },
+    { oyuncu: "Emre", takim: "Eyüpspor", deger: "2,62", fiyat: "4M" },
+    { oyuncu: "Felipe", takim: "Çorum FK", deger: "1,92", fiyat: "4M" },
+    { oyuncu: "İrfan", takim: "Gençlerbirliği", deger: "1,71", fiyat: "4.5M" },
+    { oyuncu: "Victor", takim: "Alanyaspor", deger: "1,64", fiyat: "4.5M" }
   ],
   "90 Dakikada xG (Beklenen Gol)": [
     { oyuncu: "Osimhen", takim: "Galatasaray", deger: "1,19", fiyat: "12M" },
-    { oyuncu: "Vlahovic", takim: "Beşiktaş", deger: "0,94", fiyat: "10M" },
-    { oyuncu: "Vedat", takim: "Fenerbahçe", deger: "0,84", fiyat: "9M" },
-    { oyuncu: "Orban", takim: "Amed SF", deger: "0,81", fiyat: "6M" },
-    { oyuncu: "Leao", takim: "Galatasaray", deger: "0,71", fiyat: "10.5M" }
+    { oyuncu: "Vedat", takim: "Fenerbahçe", deger: "1,00", fiyat: "9M" },
+    { oyuncu: "Oh", takim: "Beşiktaş", deger: "0,89", fiyat: "6.5M" },
+    { oyuncu: "Efkan", takim: "Göztepe", deger: "0,88", fiyat: "5M" },
+    { oyuncu: "Vlahovic", takim: "Beşiktaş", deger: "0,86", fiyat: "10M" }
   ],
   "90 Dakikada xA (Beklenen Asist)": [
-    { oyuncu: "Dompe", takim: "Konyaspor", deger: "0,52", fiyat: "5M" },
-    { oyuncu: "Sara", takim: "Galatasaray", deger: "0,40", fiyat: "7M" },
-    { oyuncu: "Kerem", takim: "Fenerbahçe", deger: "0,39", fiyat: "8.5M" },
-    { oyuncu: "Salah", takim: "Trabzonspor", deger: "0,37", fiyat: "12M" },
-    { oyuncu: "Hajradinovic", takim: "Kasımpaşa", deger: "0,37", fiyat: "5.5M" }
+    { oyuncu: "Salah", takim: "Trabzonspor", deger: "0,41", fiyat: "12M" },
+    { oyuncu: "Sabahattin", takim: "Gaziantep FK", deger: "0,40", fiyat: "4M" },
+    { oyuncu: "Sara", takim: "Galatasaray", deger: "0,39", fiyat: "7M" },
+    { oyuncu: "Dompe", takim: "Konyaspor", deger: "0,37", fiyat: "5M" },
+    { oyuncu: "Brnic", takim: "Başakşehir", deger: "0,36", fiyat: "5M" }
   ]
 };
 
@@ -107,7 +107,7 @@ export default function OyuncularIstatistikSayfasi() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Süper Lig oyuncularının kurtarış yüzdesi, gol beklentisi (xG) ve asist beklentisi (xA) istatistiklerini inceleyin. Oyuncuların performanslarını karşılaştırarak daha bilinçli tercihler yapın. <strong>Son güncelleme: 04.12.2026 11:57</strong>
+          Süper Lig oyuncularının kurtarış yüzdesi, gol beklentisi (xG) ve asist beklentisi (xA) istatistiklerini inceleyin. Oyuncuların performanslarını karşılaştırarak daha detaylı tercihler yapın. <strong>Son güncelleme: 08.12.2026 01:07</strong>
         </div>
 
         {/* 🔄 İSTATİSTİKLER ALT SAYFA GEÇİŞ DÜĞMELERİ */}
@@ -151,7 +151,7 @@ export default function OyuncularIstatistikSayfasi() {
           istatistikler["Kurtarma Yüzdesi"], 
           "🧤", 
           "ist-kurtarma",
-          "13. hafta sonunda Onana, Ederson ve Bahadır yüzde 80 üzerindeler. Sıralamadaki diğer dikkat çeken isimler olan Arda ve Muhammed'i de bu tabloyu inceleyen okuyucular için özel olarak vurgulayalım."
+          "14. hafta sonunda Onana ve Ederson yüzde 80 üzerindeler. Sıralamadaki diğer dikkat çeken isimler olan Gianniotis ve Ertuğrul'u da bu tabloyu inceleyen okuyucular için özel olarak vurgulayalım."
         )}
         
         {renderTablo(
@@ -159,7 +159,7 @@ export default function OyuncularIstatistikSayfasi() {
           istatistikler["90 Dakikada Yenilen Gol"], 
           "🥅", 
           "ist-yenilentop",
-          "14. hafta öncesi istatistikleri sizlerle. Kadro dışı veya yedek durumdaki kaleciler ana sıralamaya dahil edilmemiştir. Bu oyuncuların istatistikleri karşılaştırma amacıyla ayrıca gösterilmiştir:Luka 3.1, Deniz D. 3.0, Deniz E. 2.6, Okan 2.4, Moldovan 2.4, Fofana 1.5. Victor ve Lafont maç başına en çok gol yiyen altıncı ve yedinci kaleci."
+          "15. hafta öncesi istatistikleri sizlerle. Güncel olarak kadro dışı veya yedek durumdaki kaleciler ana sıralamaya dahil edilmemiştir: Luka, Deniz D., Deniz E., Okan, Moldovan, Fofana. Tobiasz ve Lafont ise maç başına en çok gol yiyen altıncı ve yedinci kaleci."
         )}
 
         {/* 🎯 DİĞER İKİ İSTATİSTİK KUTUSU (Ofans Departmanı) */}
@@ -168,7 +168,7 @@ export default function OyuncularIstatistikSayfasi() {
           istatistikler["90 Dakikada xG (Beklenen Gol)"], 
           "🔥", 
           "ist-xg",
-          "Süper Lig'de oynadığı 90 dakika başına en yüksek gol beklentisi (xG) yakalayan hücumcular burada listelenmektedir. Şansları gole çevirme oranlarına da dikkat edilmesi gereken bu isimler, ceza sahası içinde en çok topla buluşan ve fantezi lig kadrolarının değişmez golcü adayları olan oyunculardır. 0.80 xG 90' istatistikli Diagne, sözleşmesi feshedildiği için listeden çıkarılmıştır. Shomurodov ve Juan bu hafta altıncı ve yedinci sıradalar."
+          "Süper Lig'de oynadığı 90 dakika başına en yüksek gol beklentisi (xG) yakalayan hücumcular burada listelenmektedir. Şansları gole çevirme oranlarına da dikkat edilmesi gereken bu isimler, ceza sahası içinde çok topla buluşan ve fantezi lig kadrolarının değişmez golcü adayları olan oyunculardır. 0,80 istatistikli Diagne takımından ayrıldığı için listeye dahil edilmemiştir. Orban ve Leao bu hafta altıncı ve yedinci sıradalar."
         )}
         
         {renderTablo(
@@ -176,7 +176,7 @@ export default function OyuncularIstatistikSayfasi() {
           istatistikler["90 Dakikada xA (Beklenen Asist)"], 
           "🎯", 
           "ist-xa",
-          "Üçüncü bölgede anahtar paslar ve gol pası beklentisi (xA) üreten yaratıcı oyuncular, takım arkadaşlarını net gol pozisyonuna sokma becerileriyle öne çıkar. Duran top kullanan ve asist potansiyeli yüksek orta saha veya bekleri seçerken bu veriler yönlendiricidir. Dompe 10. haftada listeye zirveden giriş yaparken 4 haftadır lider, Yunus ve Trossard oynadıkları oyunla listenin devamındalar."
+          "Üçüncü bölgede anahtar paslar ve gol pası beklentisi (xA) üreten yaratıcı oyuncular, takım arkadaşlarını net gol pozisyonuna sokma becerileriyle öne çıkar. Duran top kullanan ve asist potansiyeli yüksek orta saha veya bekleri seçerken bu veriler yönlendiricidir. Hajradinovic ve Oğuz Aydın takım arkadaşlarına yarattıkları pozisyonlarla listenin devamındalar."
         )}
 
 
@@ -228,7 +228,7 @@ export default function OyuncularIstatistikSayfasi() {
           color: '#475569',
           fontFamily: ICERIK_FONTU
         }}>
-          <strong>Oyuncu İstatistikleri,</strong> FotMob veri sağlayıcısından derlenen performans ölçümleriyle hazırlanır ve fantezi lig oyun içi fiyatlarıyla birlikte değerlendirilir. xG ve xA gibi veriler, henüz gole veya asiste dönüşmemiş pozisyon üretimini görmeye yardımcı olur. Bu istatistikleri oyuncu fiyatları ve haftalık maç değerlendirmeleriyle birlikte inceleyerek kadronuz için alternatifler belirleyebilirsiniz.
+          <strong>Oyuncu İstatistikleri,</strong> FotMob ve Fbref veri sağlayıcılarından derlenen performans ölçümleriyle hazırlanır ve fantezi lig oyun içi fiyatlarıyla birlikte değerlendirilir. xG ve xA gibi veriler, henüz gole veya asiste dönüşmemiş pozisyon üretimini görmeye yardımcı olur. Bu istatistikleri oyuncu fiyatları ve haftalık maç değerlendirmeleriyle birlikte inceleyerek kadronuz için alternatifler belirleyebilirsiniz.
         </div>
 
         <Footer />

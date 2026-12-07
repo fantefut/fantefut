@@ -146,7 +146,7 @@ export default function KadronuDenePage() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          <strong>Fantezi Lig Kadro Simülatörü</strong> ile 100 milyon bütçenizi kullanarak kendi 15 kişilik kadronuzu oluşturun. Takım ve pozisyon filtreleriyle futbolcuları inceleyin, oyuncuları kadronuza ekleyip çıkarın ve farklı kadro kombinasyonlarını deneyin. Sakat, cezalı ve kadro dışı oyuncuları kontrol etmeyi unutmayın. Bunun için ana sayfadaki eksik listesini inceleyebilirsiniz, sayfa değiştirince kadronuz silinmez. Takım seçiminde yatay, oyuncu seçiminde dikey kaydırma yapabilirsiniz. Ayrıca yeşil saha içindeki pozisyonlara tıklayarak oyuncu çağırabilirsiniz. <strong>15. haftanın, erken iddia oranlarına göre favori 5 takımı sırasıyla: Galatasaray, Beşiktaş, Kocaelispor, Fenerbahçe, Göztepe.</strong> Bol şanslar.
+          <strong>Fantezi Lig Kadro Simülatörü</strong> ile 100 milyon bütçenizi kullanarak kendi 15 kişilik kadronuzu oluşturun. Takım ve pozisyon filtreleriyle futbolcuları inceleyin, oyuncuları kadronuza ekleyip çıkarın ve farklı kadro kombinasyonlarını deneyin. Sakat, cezalı ve kadro dışı oyuncuları kontrol etmeyi unutmayın. Bunun için ana sayfadaki eksik listesini inceleyebilirsiniz, sayfa değiştirince kadronuz silinmez. Takım seçiminde yatay, oyuncu seçiminde dikey kaydırma yapabilirsiniz. Ayrıca yeşil saha içindeki pozisyonlara tıklayarak oyuncu çağırabilirsiniz. <strong>15. haftanın, erken iddia oranlarına göre favori 5 takımı sırasıyla: Galatasaray, Beşiktaş, Kocaelispor, Fenerbahçe, Göztepe.</strong> Bol şanslar. Son güncelleme: 08.12.2026 01:54
         </div>
 
         {/* FİLTRELEME ALANI */}
@@ -419,7 +419,7 @@ export default function KadronuDenePage() {
             🤖 Yapay Zeka: Haftanın En Yüksek Gol & Asist Beklentileri
           </h3>
           <p style={{ fontSize: '0.85rem', color: '#475569', margin: '0 0 14px 0', lineHeight: '1.6' }}>
-            Yapay zeka veri modellerine göre 14. hafta için en yüksek gol beklentisine (xG) sahip ilk 5 oyuncu <strong>Dusan Vlahovic (1.01), Gift Orban (0.74), Paul Onuachu (0.74), Mohamed Salah (0.65) ve Vedat Muriqi (0.63)</strong> olarak öne çıkıyor. Asist beklentisinde (xA) ise ilk 5 sırayı <strong>Orkun Kökçü (0.46), Mohamed Salah (0.45), Ernest Poku (0.40), Ernest Muci (0.40) ve Leandro Trossard (0.38)</strong> paylaşıyor. Kadronuzu kurarken yüksek skor potansiyeli taşıyan bu isimleri değerlendirebilirsiniz. Bu değerler kesin sonuç değil, olasılık göstergesidir. Oyuncuların gol ve asist beklentileri, haftalık performans verileri ve istatistiksel değerlendirmeleri doğrultusunda sunulmaktadır.
+            Yapay zekanın veri modellerine göre 15. hafta için en yüksek gol beklentisine (xG) sahip ilk 5 oyuncu (sakatlıkları bulunan Osimhen ve Leao listeye dahil edilmemiştir) <strong>Vedat Muriqi (0.67), Adrian Benedyczak (0.55), Ali Sowe (0.55), Gift Orban (0.54) ve Jesus Ramirez (0.52)</strong> olarak öne çıkıyor. Asist beklentisinde (xA) ise ilk 5 sırayı <strong>Florent Hadergjonaj (0.41), Haris Hajradinovic (0.38), Qazim Laci (0.34), Mason Greenwood (0.32) ve Aleksey Batrakov (0.30)</strong> paylaşıyor. Kadronuzu kurarken yüksek skor potansiyeli taşıyan bu isimleri değerlendirebilirsiniz. Bu değerler kesin sonuç değil, olasılık göstergesidir. Oyuncuların gol ve asist beklentileri, haftalık performans verileri ve istatistiksel değerlendirmeleri doğrultusunda sunulmaktadır.
           </p>
 
           {/* BLOG YÖNLENDİRME ÇUBUĞU (Sitenin Mevcut Stiliyle Birebir Uyumlu) */}
