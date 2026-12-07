@@ -7,48 +7,48 @@ import ScrollToTop from '../ScrollToTop';
 // 🏆 1. VERİ HAVUZU: GEÇEN HAFTANIN EN İYİLERİ
 const GEÇEN_HAFTA_DATA = {
   "Kaleciler": [
-    { oyuncu: "Onana", takim: "Trabzonspor", puan: 11 },
-    { oyuncu: "Serhat", takim: "Kocaelispor", puan: 9 },
-    { oyuncu: "Ederson", takim: "Fenerbahçe", puan: 6 }
+    { oyuncu: "Emre", takim: "Eyüpspor", puan: 10 },
+    { oyuncu: "Muhammed", takim: "Başakşehir", puan: 10 },
+    { oyuncu: "İrfan", takim: "Gençlerbirliği", puan: 8 }
   ],
   "Defanslar": [
-    { oyuncu: "Skriniar", takim: "Fenerbahçe", puan: 14 },
-    { oyuncu: "Onur", takim: "Başakşehir", puan: 10 },
-    { oyuncu: "Winck", takim: "Kasımpaşa", puan: 10 }
+    { oyuncu: "Pina", takim: "Trabzonspor", puan: 12 },
+    { oyuncu: "Masuaku", takim: "Konyaspor", puan: 12 },
+    { oyuncu: "Gerxhaliu", takim: "Erzurumspor", puan: 9 }
   ],
   "Orta Sahalar": [
-    { oyuncu: "Greenwood", takim: "Fenerbahçe", puan: 17 },
-    { oyuncu: "Coulibaly", takim: "Samsunspor", puan: 15 },
-    { oyuncu: "Visca", takim: "Başakşehir", puan: 12 }
+    { oyuncu: "Miretti", takim: "Beşiktaş", puan: 19 },
+    { oyuncu: "Barış", takim: "Galatasaray", puan: 15 },
+    { oyuncu: "Emrecan", takim: "Rizespor", puan: 11 }
   ],
   "Forvetler": [
-    { oyuncu: "Orban", takim: "Amed SF", puan: 12 },
-    { oyuncu: "Umut", takim: "Başakşehir", puan: 10 },
-    { oyuncu: "Vlahovic", takim: "Beşiktaş", puan: 9 }
+    { oyuncu: "Oh", takim: "Beşiktaş", puan: 14 },
+    { oyuncu: "Bayo", takim: "Samsunspor", puan: 11 },
+    { oyuncu: "Aye", takim: "Kocaelispor", puan: 9 }
   ]
 };
 
 // 📊 2. VERİ HAVUZU: TOPLAM OYUNCU PUANLARI
 const GENEL_TOPLAM_DATA = {
   "Kaleciler": [
-    { oyuncu: "Onana", takim: "Trabzonspor", puan: 85 },
-    { oyuncu: "Ederson", takim: "Fenerbahçe", puan: 67 },
-    { oyuncu: "Serhat", takim: "Kocaelispor", puan: 67 }
+    { oyuncu: "Onana", takim: "Trabzonspor", puan: 93 },
+    { oyuncu: "Ederson", takim: "Fenerbahçe", puan: 70 },
+    { oyuncu: "Serhat", takim: "Kocaelispor", puan: 69 }
   ],
   "Defanslar": [
-    { oyuncu: "Pina", takim: "Trabzonspor", puan: 76 },
-    { oyuncu: "Skriniar", takim: "Fenerbahçe", puan: 74 },
+    { oyuncu: "Pina", takim: "Trabzonspor", puan: 88 },
+    { oyuncu: "Skriniar", takim: "Fenerbahçe", puan: 73 },
     { oyuncu: "Winck", takim: "Kasımpaşa", puan: 72 }
   ],
   "Orta Sahalar": [
-    { oyuncu: "Salah", takim: "Trabzonspor", puan: 107 },
-    { oyuncu: "Greenwood", takim: "Fenerbahçe", puan: 88 },
-    { oyuncu: "Berkan", takim: "Kocaelispor", puan: 80 }
+    { oyuncu: "Salah", takim: "Trabzonspor", puan: 117 },
+    { oyuncu: "Greenwood", takim: "Fenerbahçe", puan: 98 },
+    { oyuncu: "Berkan", takim: "Kocaelispor", puan: 85 }
   ],
   "Forvetler": [
-    { oyuncu: "Orban", takim: "Amed SF", puan: 98 },
-    { oyuncu: "Benedyczak", takim: "Kasımpaşa", puan: 86 },
-    { oyuncu: "Vlahovic", takim: "Beşiktaş", puan: 83 }
+    { oyuncu: "Orban", takim: "Amed SF", puan: 100 },
+    { oyuncu: "Vlahovic", takim: "Beşiktaş", puan: 88 },
+    { oyuncu: "Benedyczak", takim: "Kasımpaşa", puan: 86 }
   ]
 };
 
@@ -103,7 +103,7 @@ export default function HaftaninYildizlariSayfasi() {
   fontFamily: ICERIK_FONTU,
   width: '100%'
 }}>
-  <strong>Veri Güncelleme Notu:</strong> Fantezi lig haftalık ve toplam en çok puan kazananlar tablolarımız, maçlardan sonra puanlar kesinleşince ve hafta bitiminde resmi bilgilendirmeler doğrultusunda düzenli olarak işlenmektedir. Bu veriler ışığında hem haftalık çıkış yakalayan sürpriz isimleri hem de sezon boyunca istikrarını koruyan güvenilir oyuncuları tek ekranda karşılaştırabilirsiniz. Son güncelleme: 01.12.2026 11:01
+  <strong>Veri Güncelleme Notu:</strong> Fantezi lig haftalık ve toplam en çok puan kazananlar tablolarımız, maçlardan sonra puanlar kesinleşince ve hafta bitiminde resmi bilgilendirmeler doğrultusunda düzenli olarak işlenmektedir, bu süreçte sıralamalar değişebilir. Bu veriler ışığında hem haftalık çıkış yakalayan sürpriz isimleri hem de sezon boyunca istikrarını koruyan güvenilir oyuncuları tek ekranda karşılaştırabilirsiniz. Son güncelleme: 07.12.2026 17:23
 </div>
 
 
@@ -156,7 +156,7 @@ export default function HaftaninYildizlariSayfasi() {
           color: '#334155',
           fontFamily: ICERIK_FONTU
         }}>
-          <strong>13. hafta sonunda</strong> Salah, puanlarına asist katarak en yüksek puan toplayan oyuncu konumunda ve orta sahadaki liderliğini bu hafta da koruyor. Greenwood ise Berkan'ı geride bırakıp ikinci oldu. En iyi forvetler sıralamasına Orban zirvede yer almaya devam ederken Vlahovic, Shomurodov'u geride bırakıp 3.lüğe yükseldi. Kaleci tablosunda değişiklik yok ilk üçte. Kaleciler bölümünde, yüksek kurtarış yüzdelerine sahip eldivenlerin performansları puan tablosuna da doğrudan yansırken, savunma hattında Skriniar ikinciliğe yükseldi. Genel toplam tabloları sezon başından bu yana istikrarını koruyan en güvenilir kaptan adaylarını belirlemeniz için büyük önem taşır. Sitemizin diğer sekmelerindeki haberler ve oyuncu durumları ile buradaki genel istatistikleri harmanlayarak fantezi futbol kadrolarınızı en doğru verilere dayalı olarak optimize edebilirsiniz.
+          <strong>13. hafta sonunda</strong> Salah, puanlarına asist katarak en yüksek puan toplayan oyuncu konumunda ve orta sahadaki liderliğini bu hafta da koruyor. Greenwood ise Berkan'ı geride bırakıp ikinci oldu. En iyi forvetler sıralamasına Orban zirvede yer almaya devam ederken Vlahovic, Shomurodov'u geride bırakıp 3.lüğe yükseldi. Kaleci tablosunda değişiklik yok ilk üçte. Kaleciler bölümünde, yüksek kurtarış yüzdelerine sahip eldivenlerin performansları puan tablosuna da doğrudan yansırken, savunma hattında Skriniar ikinciliğe yükseldi. Genel toplam tabloları sezon başından bu yana istikrarını koruyan en güvenilir kaptan adaylarını belirlemeniz için büyük önem taşır. Sitemizin diğer sekmelerindeki haberler ve oyuncu durumları ile buradaki genel istatistikleri harmanlayarak fantezi futbol kadrolarınızı doğru verilere dayalı olarak iyileştirebilirsiniz. Maç sonları ve hafta bitiminde, resmi fantezi lig uygulamasında açıklanan puanlar ile güncellenen tablolarımızda bu süreçte sıralama değişiklikleri olabilir.
         </div>
 
 {/* 🎯 KADRO YÖNLENDİRME */}

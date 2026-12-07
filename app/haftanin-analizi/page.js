@@ -20,7 +20,7 @@ const REHBER_DATA = {
     { isim: "Winck", takim: "Kasımpaşa", fiyat: "4.5M" },
     { isim: "Arda Okan", takim: "Göztepe", fiyat: "5M" },
     { isim: "Maglica", takim: "Kocaelispor", fiyat: "4.5M" },
-    { isim: "Murillo", takim: "Beşiktaş", fiyat: "5M" }
+    { isim: "Murillo ?", takim: "Beşiktaş", fiyat: "5M" }
   ],
   "Orta Saha": [
     { isim: "Sara Ⓚ", takim: "Galatasaray", fiyat: "7M" },
@@ -36,7 +36,7 @@ const REHBER_DATA = {
     { isim: "Orban Ⓚ", takim: "Amed SF", fiyat: "6M" },
     { isim: "Benedyczak", takim: "Kasımpaşa", fiyat: "6M" },
     { isim: "Juan", takim: "Göztepe", fiyat: "6.5M" },
-    { isim: "Vlahovic", takim: "Beşiktaş", fiyat: "10M" },
+    { isim: "Vlahovic ?", takim: "Beşiktaş", fiyat: "10M" },
     { isim: "Ramirez", takim: "Çorum FK", fiyat: "5.5M" }
   ]
 };
@@ -45,11 +45,11 @@ const REHBER_DATA = {
 const REHBER_ANALIZLERI = {
   "Kaleci": <>Haftalık kaleci performans analizlerinde; o haftaki rakipleri, kurtarış yüzdeleri ve takımların savunma direnci çok önemlidir. <strong>Ligin dibiyle zirvesinin karşılaştığı maçta liderden ve güçlü savunma takımı Kocaelispor'dan, Eyüpspor'a gol atamayan Gençlerbirliği'ne karşı almak mantıklı bu hafta kaleciyi.</strong> Rakiplerine karşı kuvvetli gördüğümüz ekipler ile seçimleri tamamladık.</>,
   
-  "Defans": <>Defans oyuncusu seçimlerinde hem gol yememe (clean sheet) potansiyeli yüksek takımlara hem hücuma katkı sağlayan beklere hem de duran toptan goller atan stoperlere yönelmek puanınızı katlayacaktır. On beşinci hafta eşleşmelerine göre yaptığımız analizlerde öne çıkan isimleri sizin için derledik. <strong>Gol yemez Dijksteel ve Maglica, duran toplarda kafa golleri için Galatasaray'ın stoperleri öne çıkıyor. Anlık sakatlıkları ana sayfadan ve sosyal medya hesaplarımızdan takip edip kadronuzu güncelleyebilirsiniz.</strong> Yanlarına da hücumu seven sağ bekleri ekledik.</>,
+  "Defans": <>Defans oyuncusu seçimlerinde hem gol yememe (clean sheet) potansiyeli yüksek takımlara hem hücuma katkı sağlayan beklere hem de duran toptan goller atan stoperlere yönelmek puanınızı katlayacaktır. On beşinci hafta eşleşmelerine göre yaptığımız analizlerde öne çıkan isimleri sizin için derledik. <strong>Gol yemez Dijksteel ve Maglica, duran toplarda kafa golleri için Galatasaray'ın stoperleri öne çıkıyor. Murillo'da ödem var izlemedeyiz, sakatlıkları ana sayfadan ve sosyal medya hesaplarımızdan takip edip kadronuzu güncelleyebilirsiniz.</strong> Yanlarına da hücumu seven sağ bekleri ekledik.</>,
   
   "Orta Saha": <><strong>Sara ve Yunus önerilerimiz muhtelemel 11'lere ve sakatlık durumlarına göre değişebilir. Trossard ve Dia Saba'nın yokluğunda Cerny ve Ballet skora katkı verebilir.</strong> Yanlarına oynadığı futbolu beğendiğimiz ve etkili olabileceğine inandığımız orta alan oyuncularını ekledik.</>,
   
-  "Forvet": <><strong>Çorum FK - Amed SF maçı KG olma ihtimali yüksek olduğundan iki forveti de önerdik. Vlahovic'in sakatlık durumu takip edlilmeli. Oh ile değiştirilebilir ilerleyen günlerde.</strong> Galatasaray'dan 3 oyuncu tamamlamayanlar Deniz'i yedek yada as olarak düşünebilir. Formda gördüğümüz hücumcularla listemize devam ettik. Avrupa maçlarından dolayı rotasyonların dikkatle takip edilmesi gerekir. Kadro kaydetme saatine kadar güncel futbol haberlerini kontrol etmeye devam ediyoruz.</>
+  "Forvet": <><strong>Çorum FK - Amed SF maçı KG olma ihtimali yüksek olduğundan iki forveti de önerdik. Vlahovic'in sakatlık durumu takip edlilmeli, Oh ile değiştirilebilir ilerleyen günlerde.</strong> Galatasaray'dan 3 oyuncu tamamlamayanlar Deniz'i yedek yada as olarak düşünebilir. Formda gördüğümüz hücumcularla listemize devam ettik. Avrupa maçlarından dolayı rotasyonların dikkatle takip edilmesi gerekir. Kadro kaydetme saatine kadar güncel futbol haberlerini kontrol etmeye devam ediyoruz.</>
 };
 
 export default function HaftaninAnaliziSayfasi() {
