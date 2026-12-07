@@ -37,8 +37,8 @@ const GENEL_TOPLAM_DATA = {
   ],
   "Defanslar": [
     { oyuncu: "Pina", takim: "Trabzonspor", puan: 88 },
-    { oyuncu: "Skriniar", takim: "Fenerbahçe", puan: 73 },
-    { oyuncu: "Winck", takim: "Kasımpaşa", puan: 72 }
+    { oyuncu: "Winck", takim: "Kasımpaşa", puan: 77 },
+    { oyuncu: "Skriniar", takim: "Fenerbahçe", puan: 73 }
   ],
   "Orta Sahalar": [
     { oyuncu: "Salah", takim: "Trabzonspor", puan: 117 },
@@ -48,7 +48,7 @@ const GENEL_TOPLAM_DATA = {
   "Forvetler": [
     { oyuncu: "Orban", takim: "Amed SF", puan: 100 },
     { oyuncu: "Vlahovic", takim: "Beşiktaş", puan: 88 },
-    { oyuncu: "Benedyczak", takim: "Kasımpaşa", puan: 86 }
+    { oyuncu: "Benedyczak", takim: "Kasımpaşa", puan: 88 }
   ]
 };
 
@@ -103,7 +103,7 @@ export default function HaftaninYildizlariSayfasi() {
   fontFamily: ICERIK_FONTU,
   width: '100%'
 }}>
-  <strong>Veri Güncelleme Notu:</strong> Fantezi lig haftalık ve toplam en çok puan kazananlar tablolarımız, maçlardan sonra puanlar kesinleşince ve hafta bitiminde resmi bilgilendirmeler doğrultusunda düzenli olarak işlenmektedir, bu süreçte sıralamalar değişebilir. Bu veriler ışığında hem haftalık çıkış yakalayan sürpriz isimleri hem de sezon boyunca istikrarını koruyan güvenilir oyuncuları tek ekranda karşılaştırabilirsiniz. Son güncelleme: 07.12.2026 17:23
+  <strong>Veri Güncelleme Notu:</strong> Fantezi lig haftalık ve toplam en çok puan kazananlar tablolarımız, maçlardan sonra puanlar kesinleşince ve hafta bitiminde resmi bilgilendirmeler doğrultusunda düzenli olarak işlenmektedir, bu süreçte sıralamalar değişebilir. Bu veriler ışığında hem haftalık çıkış yakalayan sürpriz isimleri hem de sezon boyunca istikrarını koruyan güvenilir oyuncuları tek ekranda karşılaştırabilirsiniz. Son güncelleme: 07.12.2026 23:34
 </div>
 
 
@@ -130,7 +130,7 @@ export default function HaftaninYildizlariSayfasi() {
           color: '#334155',
           fontFamily: ICERIK_FONTU
         }}>
-          🎯 13. haftanın en iyi beş oyuncusundan dördü, 'Tüyolar' sekmesindeki analizlerimizde yer buldu. <strong>Greenwood, Coulibaly, Skriniar ve Orban</strong> seçeneklerimizi değerlendiren fantezi futbol severler kritik puanlar kazandı. Kaleci tercihlerimiz <strong>Serhat ve Ederson</strong> ile savunmada güvendiğimiz <strong>Skriniar, Dijksteel, Archie</strong> haftayı gol yemeden kapatırken, forvet hattındaki diğer seçimlerimizden <strong>Bayo</strong> görevini başarıyla tamamladı. Orta sahada iş yapar dediğimiz diğer oyunculardan <strong>Oğuz, Skov Olsen, Dia Saba, Sekongo</strong> katkılarını yaparak yine zirve yarışında fark yaratmamıza yardımcı oldular. On üçüncü haftayı geride bırakırken, on dördüncü hafta için güncel kadro analizleri ve önerileri sistemimizde aktif olarak yayınlanmaya devam edecektir.
+          14. haftaya sürprizler damga vurdu. En çok puan kazananlar şu şekilde: Miretti 19, Barış Alper 15, Oh 14, Masuaku 12, Emircan, Bayo ve Diarra 11 puan. FanteFut önerileri ise kalede Kocaelispor'un duran toplardan yediği iki gol nedeniyle bekleneni veremezken alınan puanlar şöyle: <strong>Pina 12, Salah ve Greenwood 10, Muleka 8, Dia Saba 6, Onuachu, Vlahovic ve Berkan 5, Trossard ve Murillo 4, Lafont ve Muçi 3, Serhat, Orban ve Orkun 2.</strong>
         </div>
 
         {/* 📊 2. SET: TOPLAM OYUNCU PUANLARI */}
@@ -156,7 +156,7 @@ export default function HaftaninYildizlariSayfasi() {
           color: '#334155',
           fontFamily: ICERIK_FONTU
         }}>
-          <strong>13. hafta sonunda</strong> Salah, puanlarına asist katarak en yüksek puan toplayan oyuncu konumunda ve orta sahadaki liderliğini bu hafta da koruyor. Greenwood ise Berkan'ı geride bırakıp ikinci oldu. En iyi forvetler sıralamasına Orban zirvede yer almaya devam ederken Vlahovic, Shomurodov'u geride bırakıp 3.lüğe yükseldi. Kaleci tablosunda değişiklik yok ilk üçte. Kaleciler bölümünde, yüksek kurtarış yüzdelerine sahip eldivenlerin performansları puan tablosuna da doğrudan yansırken, savunma hattında Skriniar ikinciliğe yükseldi. Genel toplam tabloları sezon başından bu yana istikrarını koruyan en güvenilir kaptan adaylarını belirlemeniz için büyük önem taşır. Sitemizin diğer sekmelerindeki haberler ve oyuncu durumları ile buradaki genel istatistikleri harmanlayarak fantezi futbol kadrolarınızı doğru verilere dayalı olarak iyileştirebilirsiniz. Maç sonları ve hafta bitiminde, resmi fantezi lig uygulamasında açıklanan puanlar ile güncellenen tablolarımızda bu süreçte sıralama değişiklikleri olabilir.
+          <strong>14. hafta sonunda</strong> Salah, puanlarına gol katarak en yüksek puan toplayan oyuncu konumunda ve orta sahadaki liderliğini bu hafta da koruyor. Orta saha sıralamasında Greenwood ve Berkan ikinci ve üçüncü sıradalar. En iyi forvetler sıralamasına Orban zirvede yer almaya devam ederken Vlahovic ve Benedyczak iki ve üçteler. Kaleci tablosunda bu hafta da değişiklik yok ilk üçte. Kaleciler bölümünde, yüksek kurtarış yüzdelerine sahip eldivenlerin performansları puan tablosuna da doğrudan yansırken, savunma hattında Winck, Skriniar'ı geçerek ikinciliğe yükseldi. Genel toplam tabloları sezon başından bu yana istikrarını koruyan en güvenilir kaptan adaylarını belirlemeniz için büyük önem taşır. Sitemizin diğer sekmelerindeki haberler ve oyuncu durumları ile buradaki genel istatistikleri harmanlayarak fantezi futbol kadrolarınızı doğru verilere dayalı olarak iyileştirebilirsiniz. Maç sonları ve hafta bitiminde, resmi fantezi lig uygulamasında açıklanan puanlar ile güncellenen tablolarımızda bu süreçte sıralama değişiklikleri olabilir.
         </div>
 
 {/* 🎯 KADRO YÖNLENDİRME */}
