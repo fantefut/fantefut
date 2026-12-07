@@ -14,7 +14,7 @@ const SUPER_LIG_TAKIMLARI = [
 const FORM_VERILERI = {
   "Alanyaspor": "BGMGBGBMMMMMMB", "Amed Sportif Faaliyetler": "GMGBGGBGGGMMGB", "Başakşehir": "GMBMMGBGMGGGGB", "Beşiktaş": "GMGGGMGMGBGGBG", "Çorum FK": "BMMGGMGGMGMMMM", 
   "Erzurumspor FK": "MMBGMGBGGMMMMB", "Eyüpspor": "MMGMMMMMMMMMMB", "Fenerbahçe": "MGGMBGGGMMGBGB", "Galatasaray": "BGGGGMGGGGGGBG", "Gaziantep FK": "BGMGBMMMMMMMMM", 
-  "Gençlerbirliği": "GGBMMMBMMGMGMB", "Göztepe": "BMMMBBGGGGMGM", "Kasımpaşa": "BGBBGBMGGBGGM", "Kocaelispor": "MGGGMGMMGBGBGB", "Konyaspor": "MMMMGBBMGMMMGG", 
+  "Gençlerbirliği": "GGBMMMBMMGMGMB", "Göztepe": "BMMMBBGGGGMGMB", "Kasımpaşa": "BGBBGBMGGBGGMB", "Kocaelispor": "MGGGMGMMGBGBGB", "Konyaspor": "MMMMGBBMGMMMGG", 
   "Rizespor": "GMGMGBMMMBGGGM", "Samsunspor": "BGMMMMMMMMGMGM", "Trabzonspor": "BGMGMGGGGGGGGG"
 };
 
@@ -90,7 +90,7 @@ const renderFormSatiri = (takim) => {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Süper Lig takımlarının son maçlardaki galibiyet, beraberlik ve mağlubiyet serilerini inceleyin. Genel form ile iç saha ve deplasman performanslarını karşılaştırarak haftalık fantezi lig kadronuz için takım ve oyuncu tercihlerinizi değerlendirin. Sol taraf ilk maç, sağ taraf takımların oynadıkları son maçtır. Son güncelleme: 06.12.2026 21:21
+          Süper Lig takımlarının son maçlardaki galibiyet, beraberlik ve mağlubiyet serilerini inceleyin. Genel form ile iç saha ve deplasman performanslarını karşılaştırarak haftalık fantezi lig kadronuz için takım ve oyuncu tercihlerinizi değerlendirin. Sol taraf ilk maç, sağ taraf takımların oynadıkları son maçtır. Son güncelleme: 07.12.2026 22:01
         </div>
 
         {/* 🔄 MOBİL GEÇİŞ KÖPRÜSÜ - TAM ORTALANMIŞ VE SABİT STANDART */}

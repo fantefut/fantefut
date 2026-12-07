@@ -23,8 +23,8 @@ const IC_DIS_SAHA_VERILERI = {
   "Galatasaray": { icSaha: "BGGGGGGG", disSaha: "GGMGGB" }, 
   "Gaziantep FK": { icSaha: "BMBMMMM", disSaha: "GGMMMMM" }, 
   "Gençlerbirliği": { icSaha: "GBMBMGGB", disSaha: "GMMMMM" }, 
-  "Göztepe": { icSaha: "MMBGMM", disSaha: "BMBGGGG" }, 
-  "Kasımpaşa": { icSaha: "BBBGBG", disSaha: "GBGMGGM" }, 
+  "Göztepe": { icSaha: "MMBGMM", disSaha: "BMBGGGGB" }, 
+  "Kasımpaşa": { icSaha: "BBBGBGB", disSaha: "GBGMGGM" }, 
   "Kocaelispor": { icSaha: "GGGMBB", disSaha: "MGMMGGGB" }, 
   "Konyaspor": { icSaha: "MMGBGMMG", disSaha: "MMBMMG" }, 
   "Rizespor": { icSaha: "MMMMGG", disSaha: "GGGBMBGM" }, 
@@ -109,7 +109,7 @@ const renderFormSatiri = (takim) => {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Takımların kendi sahasında ve deplasmanda oynadığı maçların sonuçlarını karşılaştırın. İç saha ve deplasman formunu inceleyerek haftalık fantezi lig kadronuzda öne çıkan takım ve oyuncuları keşfedin. Sağ taraf en son oynadıkları maçtır, soldan sağa, eskiden yeniye doğru gösterilmiştir. Son güncelleme: 06.12.2026 21:31
+          Takımların kendi sahasında ve deplasmanda oynadığı maçların sonuçlarını karşılaştırın. İç saha ve deplasman formunu inceleyerek haftalık fantezi lig kadronuzda öne çıkan takım ve oyuncuları keşfedin. Sağ taraf en son oynadıkları maçtır, soldan sağa, eskiden yeniye doğru gösterilmiştir. Son güncelleme: 07.12.2026 22:02
         </div>
 
         {/* 🔄 MOBİL GEÇİŞ KÖPRÜSÜ - TAM ORTALANMIŞ VE SABİT STANDART */}
@@ -205,7 +205,7 @@ const renderFormSatiri = (takim) => {
             Dikkat Çeken Performanslar
           </h2>
           <p style={{ fontSize: '11px', color: '#475569', lineHeight: '1.6', margin: 0 }}>
-           Güncel tabloya baktığımızda Trabzonspor iç sahada henüz puan kaybetmedi. Galatasaray ev sahibi çıktığı son 7 maçı kazandı. Gaziantep FK ve Gençlerbirliği deplasmanda puan kaybetmeye devam ediyor. Trabzonspor ve Göztepe deplasmanda 4 maçtır üst üste kazanarak dikkat çekiyor. Öte yandan Gaziantep FK iç sahada henüz galibiyetle tanışamadı. Samsunspor deplasmanda 6 maçtır mağlup.
+           Güncel tabloya baktığımızda Trabzonspor iç sahada henüz puan kaybetmedi. Galatasaray ev sahibi çıktığı son 7 maçı kazandı. Gaziantep FK ve Gençlerbirliği deplasmanda puan kaybetmeye devam ediyor. Trabzonspor deplasmanda 4 maçtır üst üste kazanarak dikkat çekiyor. Öte yandan Gaziantep FK iç sahada henüz galibiyetle tanışamadı. Samsunspor deplasmanda 6 maçtır mağlup. Kasımpaşa iç sahada hiç yenilmedi ve Göztepe'nin deplasmanda yenilmeme serisi 6 maça çıktı.
           </p>
         </div>
 

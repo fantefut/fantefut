@@ -166,7 +166,7 @@ const DATA = {
     "Gençlerbirliği 0-0 Eyüpspor | Pazar 16:00",
     "Beşiktaş 6-2 Samsunspor | Pazar 16:00",
     "Trabzonspor 3-0 Çorum FK | Pazar 19:00",
-    "Kasımpaşa-Göztepe | Pazartesi 20:00"
+    "Kasımpaşa 1-1 Göztepe | Pazartesi 20:00"
   ],
   "15. Hafta": [
     "Çorum FK-Amed SF | Cuma 20:00",
@@ -392,7 +392,7 @@ export default function FiksturIlkYariSayfasi() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Süper Lig'in ilk yarısında oynanan maçların sonuçlarını ve kalan haftaların fikstürünü inceleyin. Takımların karşılaşma tarihlerini, maç saatlerini ve geçmiş skorlarını takip ederek sezonun ilk devresindeki fikstür akışını görüntüleyin. <strong>Son güncelleme: 06.12.2026 21:12</strong>
+          Süper Lig'in ilk yarısında oynanan maçların sonuçlarını ve kalan haftaların fikstürünü inceleyin. Takımların karşılaşma tarihlerini, maç saatlerini ve geçmiş skorlarını takip ederek sezonun ilk devresindeki fikstür akışını görüntüleyin. <strong>Son güncelleme: 07.12.2026 22:02</strong>
         </div>
 
         {/* 🔄 ORTALI MOBİL GEÇİŞ KÖPRÜSÜ */}
