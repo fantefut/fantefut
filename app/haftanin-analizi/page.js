@@ -23,10 +23,10 @@ const REHBER_DATA = {
     { isim: "Hadergjonaj", takim: "Alanyaspor", fiyat: "5M" }
   ],
   "Orta Saha": [
-    { isim: "Sara Ⓚ", takim: "Galatasaray", fiyat: "7M" },
+    { isim: "Sara", takim: "Galatasaray", fiyat: "7M" },
     { isim: "Cerny", takim: "Beşiktaş", fiyat: "7M" },
     { isim: "Ballet", takim: "Amed SF", fiyat: "5M" },
-    { isim: "Yunus", takim: "Galatasaray", fiyat: "7.5M" },
+    { isim: "Barış Ⓚ", takim: "Galatasaray", fiyat: "7.5M" },
     { isim: "Greenwood", takim: "Fenerbahçe", fiyat: "11M" },
     { isim: "Orkun", takim: "Beşiktaş", fiyat: "9M" },
     { isim: "Coulibaly", takim: "Samsunspor", fiyat: "4.5M" },
@@ -34,7 +34,7 @@ const REHBER_DATA = {
   ],
   "Forvet": [
     { isim: "Orban Ⓚ", takim: "Amed SF", fiyat: "6M" },
-    { isim: "Benedyczak", takim: "Kasımpaşa", fiyat: "6M" },
+    { isim: "Vedat", takim: "Fenerbahçe", fiyat: "9M" },
     { isim: "Juan", takim: "Göztepe", fiyat: "6.5M" },
     { isim: "Deniz", takim: "Galatasaray", fiyat: "6M" },
     { isim: "Ramirez", takim: "Çorum FK", fiyat: "5.5M" }
@@ -47,9 +47,9 @@ const REHBER_ANALIZLERI = {
   
   "Defans": <>Defans oyuncusu seçimlerinde hem gol yememe (clean sheet) potansiyeli yüksek takımlara hem hücuma katkı sağlayan beklere hem de duran toptan goller atan stoperlere yönelmek puanınızı çoğaltacaktır. On beşinci hafta eşleşmelerine göre yaptığımız analizlerde öne çıkan isimleri sizin için derledik. <strong>Gol yemez Dijksteel ve Maglica, duran toplarda kafa golleri için Galatasaray'ın stoperleri ve hücum katkısı yönünden Sallai öne çıkıyor. Murillo'da ödem var şimdilik kadrodan çıkarıp yerine Hadergjonaj yazdık. Sakatlıkları ana sayfadan ve sosyal medya hesaplarımızdan takip edip kadronuzu güncelleyebilirsiniz.</strong> Kasımpaşa'da iki cezalı olunca değişiklikler yaptık, Giorbelidze ekledik.</>,
   
-  "Orta Saha": <><strong>Sara ve Yunus önerilerimiz muhtelemel 11'lere ve sakatlık durumlarına göre değişebilir. Trossard ve Dia Saba'nın yokluğunda Cerny ve Ballet skora katkı verebilir.</strong> Yanlarına oynadığı futbolu beğendiğimiz ve etkili olabileceğine inandığımız orta alan oyuncularını ekledik.</>,
+  "Orta Saha": <><strong>Sara ve Barış önerilerimiz muhtemel 11'lere ve sakatlık durumlarına göre değişebilir. Trossard ve Dia Saba'nın yokluğunda Cerny ve Ballet skora katkı verebilir.</strong> Yanlarına oynadığı futbolu beğendiğimiz ve etkili olabileceğine inandığımız orta alan oyuncularını ekledik.</>,
   
-  "Forvet": <><strong>Çorum FK - Amed SF maçı KG olma ihtimali yüksek olduğundan iki forveti de önerdik. Vlahovic'in sakatlık durumu takip edlilmeli, şimdilik Deniz Gül ile değiştik. Oh değerlendirilebilir ilerleyen günlerde.</strong> Formda gördüğümüz hücumcularla listemize devam ettik. Avrupa maçlarından dolayı rotasyonların dikkatle takip edilmesi gerekir. Kadro kaydetme saatine kadar güncel futbol haberlerini kontrol etmeye devam ediyoruz.</>
+  "Forvet": <><strong>Çorum FK - Amed SF maçı KG olma ihtimali yüksek olduğundan iki forveti de önerdik. Yapay zekanın bu hafta özelinde açık ara, gol beklentisi lideri Vedat'ı ekledik. Vlahovic'in sakatlık durumu takip edlilmeli, şimdilik Deniz Gül ile değiştik. Gaziantep FK'nin savunma zaaflarını düşündüğümüzde, Oh altıncı forvet önerimiz diyebiliriz.</strong> Bu hafta ev sahibi olan Göztepe'nin penaltıcısı ve sık pozisyona giren forveti Juan'ı ilk 5'imize yazdık. Avrupa maçlarından dolayı rotasyonların dikkatle takip edilmesi gerekir. Kadro kaydetme saatine kadar güncel futbol haberlerini kontrol etmeye devam ediyoruz.</>
 };
 
 export default function HaftaninAnaliziSayfasi() {
@@ -119,7 +119,7 @@ export default function HaftaninAnaliziSayfasi() {
   fontFamily: ICERIK_FONTU,
   width: '100%'
 }}>
-  <strong>Kadro Strateji Notu:</strong> Haftalık fantezi lig mücadelelerinde fark yaratabilecek oyuncu önerileri, kaptan seçimleri, bütçe dostu alternatifler oyun içi futbolcu fiyatlarıyla birlikte pozisyonlarına göre güncellenmektedir. Oyuncuların yanındaki Ⓚ işareti, eğer o mevkiden kaptan seçme düşünceniz varsa tavsiye niteliğindedir. Son güncelleme: 08.12.2026 22:52
+  <strong>Kadro Strateji Notu:</strong> Haftalık fantezi lig mücadelelerinde fark yaratabilecek oyuncu önerileri, kaptan seçimleri, bütçe dostu alternatifler oyun içi futbolcu fiyatlarıyla birlikte pozisyonlarına göre güncellenmektedir. Oyuncuların yanındaki Ⓚ işareti, eğer o mevkiden kaptan seçme düşünceniz varsa tavsiye niteliğindedir. Son güncelleme: 10.12.2026 02:58
 </div>
 
 
