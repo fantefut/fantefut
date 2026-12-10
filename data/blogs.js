@@ -6,6 +6,17 @@ export const blogsData = [
     yazilar: [
 {
   "tip": "gundem",
+  "dugmeAdi": "Devler Ligi'nde Şanssız Deplasmanlar / Cezalı Oyuncular / Gençlerbirliği'nde Değişim",
+  "slug": "devler-ligi-super-lig-15-hafta-cezali-oyuncular",
+  "title": "Galatasaray ve Fenerbahçe'den Avrupa'da Şanssız Beraberlikler / Süper Lig 15. Hafta Öncesi Cezalılar ve Teknik Direktör Değişimi",
+  "description": "Şampiyonlar Ligi'nin 6. haftasında AEK Atina ve LASK deplasmanlarından puanla dönen temsilcilerimizin maç analizleri ve xG verileri ile Süper Lig'in 15. haftası öncesi Gençlerbirliği'ndeki hoca değişikliği ve haftanın 12 cezalı oyuncusu bu bültende.",
+  "content": [
+    "UEFA Şampiyonlar Ligi'nin 6. haftasında deplasmanda sahne alan temsilcilerimiz, futbolseverlere bol gollü ve heyecan dolu iki gece yaşattı. Salı akşamı Atina'da AEK'ya konuk olan Galatasaray, 25. dakikada Luka Jovic'in penaltı golüyle geriye düşmesine rağmen 41'de Lucas Torreira ve 49 ile 69. dakikalarda Barış Alper Yılmaz'ın golleriyle üstünlüğü yakaladı; ancak ev sahibinin 66 ve 90+2. dakikalarda Zini ile bulduğu goller sonrası sahadan 3-3'lük beraberlikle ayrılarak puanını 10'a yükseltti. Uzatma anlarında saha kenarında yaşanan gerginlikte AEK'dan Lazaros Rota ikinci sarıdan kırmızı kart görürken, Galatasaray'da Günay Güvenç ile oyundan çıkmış olan Barış Alper Yılmaz 90+8'de doğrudan kırmızı kartla cezalandırıldı; ESPN istatistiklerine göre bu düelloda AEK 2.52, sarı-kırmızılılar ise 1.44 gol beklentisi (xG) üretti. Çarşamba gecesi ise Avusturya'da LASK Linz'e konuk olan Fenerbahçe, 26. dakikada Matteo Guendouzi ve 76. dakikada Archie Brown'ın asistinde Mason Greenwood ile iki kez öne geçmesine karşın 58'de Samuel Adeniran ve 83'te Christoph Lang'ın gollerine engel olamayınca 2-2'lik skorla 1 puana razı oldu ve puanını 9'a çıkardı. Karşılaşmada LASK cephesinde Bogarde (32'), Alemao (37') ve Dibango (45'), sarı-lacivertlilerde ise teknik direktör Emre Belözoğlu (62'), Guendouzi (79') ve Archie Brown (90') sarı kart görürken; ESPN verilerine göre Fenerbahçe 2.54 xG üretip 1.95 xG'de kalan rakibine karşı oyunun hakimi olan taraftı.",
+    "Trendyol Süper Lig'de 15. hafta heyecanı başlarken fantezi lig menajerlerinin kadro kurulumunu doğrudan etkileyecek kritik gelişmeler ve cezalı isimler netleşti. Başkent temsilcisi Gençlerbirliği, 9 Ekim'de göreve getirdiği ve takımın başında tüm kulvarlarda 10 resmi maça çıkan Alman teknik direktör Bernd Storck ile yollarını ayırarak koltuğu 1,5 yıllık sözleşmeyle Çağdaş Atan'a emanet etti; bu değişim Kocaelispor deplasmanı öncesi kırmızı-siyahlıların oyun planında ve oyuncu tercihlerinde yeni bir sayfa açabilir. Öte yandan 15. haftada kart cezaları nedeniyle toplam 12 futbolcu forma giyemeyecek: Samsunspor'dan kırmızı kart cezalısı sağ bek Joe Mendes'in yanı sıra sarı ve kırmızı kart cezaları bulunan Amed SF'den Dia Saba ve Furkan Soyalp, Kasımpaşa'dan Cláudio Winck ve Adem Arous, Alanyaspor'dan Meschack Elia ve Nuno Lima, Galatasaray'dan Davinson Sánchez, Eyüpspor'dan Lenny Pintor, Beşiktaş'tan Leandro Trossard, Kocaelispor'dan Tayfur Bingöl ile Konyaspor'dan Melih İbrahimoğlu haftayı kapatan isimler oldu; fantezi lig kadrolarını kurarken bu eksikleri göz önünde bulundurmakta fayda var."
+  ]
+},
+{
+  "tip": "gundem",
   "dugmeAdi": "15. Haftaya Ön Bakış - Yapay Zekanın xG ve xA Beklentileri / Temsilcilerimizin Avrupa Fikstürü",
   "slug": "yapay-zeka-gol-asist-beklentileri-15-avrupa-maclari",
   "title": "Süper Lig 15. Hafta Yapay Zeka Gol ve Asist Beklentileri (İlk 15), Temsilcilerimizin Avrupa Fikstürü",
