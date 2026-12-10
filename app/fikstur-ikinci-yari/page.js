@@ -16,26 +16,26 @@ const HAFTA_TARIHLERI = {
 
 const DATA = {
   "18. Hafta": [
-    "Çorum FK - Galatasaray | Tarih Açıklanmadı",
-    "Trabzonspor - Kasımpaşa | Tarih Açıklanmadı",
-    "Rizespor - Konyaspor | Tarih Açıklanmadı",
-    "Alanyaspor - Gaziantep FK | Tarih Açıklanmadı",
-    "Fenerbahçe - Gençlerbirliği | Tarih Açıklanmadı",
-    "Kocaelispor - Başakşehir | Tarih Açıklanmadı",
-    "Erzurumspor - Amed SF | Tarih Açıklanmadı",
-    "Eyüpspor - Beşiktaş | Tarih Açıklanmadı",
-    "Göztepe - Samsunspor | Tarih Açıklanmadı"
+    "Trabzonspor-Kasımpaşa | Cuma 20:00",
+    "Kocaelispor-Başakşehir | Cumartesi 13:30",
+    "Çorum FK-Galatasaray | Cumartesi 16:00",
+    "Fenerbahçe-Gençlerbirliği | Cumartesi 19:00",
+    "Erzurumspor-Amed SF | Pazar 13:30",
+    "Alanyaspor-Gaziantep FK | Pazar 16:00",
+    "Rizespor-Konyaspor | Pazar 16:00",
+    "Eyüpspor-Beşiktaş | Pazar 19:00",
+    "Göztepe-Samsunspor | Pazartesi 20:00"
   ],
   "19. Hafta": [
-    "Galatasaray - Erzurumspor | Tarih Açıklanmadı",
-    "Samsunspor - Rizespor | Tarih Açıklanmadı",
-    "Kasımpaşa - Çorum FK | Tarih Açıklanmadı",
-    "Konyaspor - Fenerbahçe | Tarih Açıklanmadı",
-    "Başakşehir - Trabzonspor | Tarih Açıklanmadı",
-    "Gaziantep FK - Eyüpspor | Tarih Açıklanmadı",
-    "Beşiktaş - Alanyaspor | Tarih Açıklanmadı",
-    "Gençlerbirliği - Göztepe | Tarih Açıklanmadı",
-    "Amed SF - Kocaelispor | Tarih Açıklanmadı"
+    "Amed SF-Kocaelispor | Cuma 20:00",
+    "Kasımpaşa-Çorum FK | Cumartesi 13:30",
+    "Gençlerbirliği-Göztepe | Cumartesi 16:00",
+    "Başakşehir-Trabzonspor | Cumartesi 19:00",
+    "Gaziantep FK-Eyüpspor | Pazar 13:30",
+    "Konyaspor-Fenerbahçe | Pazar 16:00",
+    "Samsunspor-Rizespor | Pazar 16:00",
+    "Galatasaray-Erzurumspor | Pazar 19:00",
+    "Beşiktaş-Alanyaspor | Pazartesi 20:00"
   ],
   "20. Hafta": [
     "Erzurumspor - Gençlerbirliği | Tarih Açıklanmadı",
@@ -394,7 +394,7 @@ export default function FiksturIkinciYariSayfasi() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Süper Lig'in ikinci yarısında oynanacak karşılaşmaların haftalık fikstürünü inceleyin. Takımların maç tarihlerini, başlama saatlerini ve karşılaşma sonuçlarını takip ederek sezonun kalan bölümündeki maç programına göz atın. <strong>Son güncelleme: 06.12.2026 14:36</strong>
+          Süper Lig'in ikinci yarısında oynanacak karşılaşmaların haftalık fikstürünü inceleyin. Takımların maç tarihlerini, başlama saatlerini ve karşılaşma sonuçlarını takip ederek sezonun kalan bölümündeki maç programına göz atın. 20. haftadan önceki fikstür açıklandı. <strong>Son güncelleme: 10.12.2026 17:04</strong>
         </div>
 
         {/* 🔄 ORTALI MOBİL GEÇİŞ KÖPRÜSÜ */}

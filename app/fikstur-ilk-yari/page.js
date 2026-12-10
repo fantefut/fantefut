@@ -191,15 +191,15 @@ const DATA = {
     "Trabzonspor-Kocaelispor | Pazartesi 20:00"
   ],
   "17. Hafta": [
-    "Alanyaspor-Başakşehir | Tarih Açıklanmadı",
-    "Fenerbahçe-Amed SF | Tarih Açıklanmadı",
-    "Kocaelispor-Kasımpaşa | Tarih Açıklanmadı",
-    "Rizespor-Gençlerbirliği | Tarih Açıklanmadı",
-    "Gaziantep FK-Galatasaray | Tarih Açıklanmadı",
-    "Çorum FK-Konyaspor | Tarih Açıklanmadı",
-    "Göztepe-Beşiktaş | Tarih Açıklanmadı",
-    "Trabzonspor-Erzurumspor | Tarih Açıklanmadı",
-    "Eyüpspor-Samsunspor | Tarih Açıklanmadı"
+    "Gaziantep FK-Galatasaray | Cuma 20:00",
+    "Rizespor-Gençlerbirliği | Cumartesi 13:30",
+    "Çorum FK-Konyaspor | Cumartesi 16:00",
+    "Fenerbahçe-Amed SF | Cumartesi 19:00",
+    "Kocaelispor-Kasımpaşa | Pazar 13:30",
+    "Erzurumspor-Trabzonspor | Pazar 16:00",
+    "Alanyaspor-Başakşehir | Pazar 16:00",
+    "Göztepe-Beşiktaş | Pazar 19:00",
+    "Eyüpspor-Samsunspor | Pazartesi 20:00"
   ]
 };
 
@@ -392,7 +392,7 @@ export default function FiksturIlkYariSayfasi() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Süper Lig'in ilk yarısında oynanan maçların sonuçlarını ve kalan haftaların fikstürünü inceleyin. Takımların karşılaşma tarihlerini, maç saatlerini ve geçmiş skorlarını takip ederek sezonun ilk devresindeki fikstür akışını görüntüleyin. <strong>Son güncelleme: 07.12.2026 22:02</strong>
+          Süper Lig'in ilk yarısında oynanan maçların sonuçlarını ve kalan haftaların fikstürünü inceleyin. Takımların karşılaşma tarihlerini, maç saatlerini ve geçmiş skorlarını takip ederek sezonun ilk devresindeki fikstür akışını görüntüleyin. <strong>Son güncelleme: 10.12.2026 17:02</strong>
         </div>
 
         {/* 🔄 ORTALI MOBİL GEÇİŞ KÖPRÜSÜ */}
