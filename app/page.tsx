@@ -104,7 +104,7 @@ export default function Home() {
   fontFamily: ICERIK_FONTU,
   width: '100%'
 }}>
-  Süper Lig sakat ve cezalı oyuncular listesiyle takımların eksiklerini takip edin. Sakat, cezalı, şüpheli ve kadro dışı futbolcuları, sarı kart sınırındaki oyuncuları ve olası dönüş tarihlerini inceleyerek fantezi lig kadronuzu daha bilinçli oluşturun. Veriler, kulüplerin resmi açıklamaları ve muhabirlerin aktardığı bilgilere göre güncellenmektedir. <strong>Son güncelleme: 12.12.2026 15:21</strong>
+  Süper Lig sakat ve cezalı oyuncular listesiyle takımların eksiklerini takip edin. Sakat, cezalı, şüpheli ve kadro dışı futbolcuları, sarı kart sınırındaki oyuncuları ve olası dönüş tarihlerini inceleyerek fantezi lig kadronuzu daha bilinçli oluşturun. Veriler, kulüplerin resmi açıklamaları ve muhabirlerin aktardığı bilgilere göre güncellenmektedir. <strong>Son güncelleme: 12.12.2026 16:57</strong>
 </div>
 
         {/* Tüm takımların listelendiği ana döngü */}
@@ -159,7 +159,7 @@ export default function Home() {
           <li><strong style={{ color: '#1e293b' }}>Kocaelispor:</strong> Emir Ortakaya</li>
           <li><strong style={{ color: '#1e293b' }}>Konyaspor:</strong> Marko Jevtović, Adil Demirbağ</li>
           <li><strong style={{ color: '#1e293b' }}>Rizespor:</strong> Mithat Pala, Zakaria Ariss, Attila Mocsi</li>
-          <li><strong style={{ color: '#1e293b' }}>Samsunspor:</strong> Watt</li>
+          <li><strong style={{ color: '#1e293b' }}>Samsunspor:</strong> Sekongo, Watt</li>
           <li><strong style={{ color: '#1e293b' }}>Trabzonspor:</strong> Fabinho</li>
         </ul>
       </div>

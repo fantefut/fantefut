@@ -171,7 +171,7 @@ const DATA = {
   "15. Hafta": [
     "Çorum FK 0-4 Amed SF | Cuma 20:00",
     "Erzurumspor 0-1 Kasımpaşa | Cumartesi 13:30",
-    "Alanyaspor-Samsunspor | Cumartesi 16:00",
+    "Alanyaspor 0-2 Samsunspor | Cumartesi 16:00",
     "Eyüpspor-Galatasaray | Cumartesi 19:00",
     "Kocaelispor-Gençlerbirliği | Pazar 13:30",
     "Göztepe-Konyaspor | Pazar 16:00",
@@ -392,7 +392,7 @@ export default function FiksturIlkYariSayfasi() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Süper Lig'in ilk yarısında oynanan maçların sonuçlarını ve kalan haftaların fikstürünü inceleyin. Takımların karşılaşma tarihlerini, maç saatlerini ve geçmiş skorlarını takip ederek sezonun ilk devresindeki fikstür akışını görüntüleyin. <strong>Son güncelleme: 12.12.2026 15:26</strong>
+          Süper Lig'in ilk yarısında oynanan maçların sonuçlarını ve kalan haftaların fikstürünü inceleyin. Takımların karşılaşma tarihlerini, maç saatlerini ve geçmiş skorlarını takip ederek sezonun ilk devresindeki fikstür akışını görüntüleyin. <strong>Son güncelleme: 12.12.2026 16:51</strong>
         </div>
 
         {/* 🔄 ORTALI MOBİL GEÇİŞ KÖPRÜSÜ */}
