@@ -7,7 +7,7 @@ import ScrollToTop from '../ScrollToTop';
 
 // 📊 GÜNCELLENMİŞ EN SON VERİ HAVUZU (Galatasaray 3-0 Eyüpspor Eklendi)
 const PUAN_DATA = [
-  { sira: 1, takim: "Galatasaray", o: 15, g: 12, b: 2, m: 1, ag: 36, yg: 19, av: 17, p: 38 }, // 🟢 3 puan aldı, liderliğini sürdürdü ve averajını +17'ye çıkardı.
+  { sira: 1, takim: "Galatasaray", o: 15, g: 12, b: 2, m: 1, ag: 37, yg: 19, av: 18, p: 38 }, // 🟢 3 puan aldı, liderliğini sürdürdü ve averajını +17'ye çıkardı.
   { sira: 2, takim: "Trabzonspor", o: 14, g: 11, b: 1, m: 2, ag: 31, yg: 8, av: 23, p: 34 },
   { sira: 3, takim: "Amed SF", o: 15, g: 9, b: 3, m: 3, ag: 35, yg: 19, av: 16, p: 30 },
   { sira: 4, takim: "Beşiktaş", o: 14, g: 9, b: 2, m: 3, ag: 34, yg: 17, av: 17, p: 29 },
@@ -24,7 +24,7 @@ const PUAN_DATA = [
   { sira: 15, takim: "Alanyaspor", o: 15, g: 3, b: 4, m: 8, ag: 13, yg: 25, av: -12, p: 13 },
   { sira: 16, takim: "Samsunspor", o: 15, g: 4, b: 1, m: 10, ag: 19, yg: 36, av: -17, p: 13 },
   { sira: 17, takim: "Gaziantep FK", o: 14, g: 2, b: 2, m: 10, ag: 10, yg: 24, av: -14, p: 8 },
-  { sira: 18, takim: "Eyüpspor", o: 15, g: 1, b: 1, m: 13, ag: 4, yg: 39, av: -35, p: 4 } // 🔴 Mağlup oldu, averajı -35'e düştü ve 18. sırada kaldı.
+  { sira: 18, takim: "Eyüpspor", o: 15, g: 1, b: 1, m: 13, ag: 4, yg: 40, av: -36, p: 4 } // 🔴 Mağlup oldu, averajı -35'e düştü ve 18. sırada kaldı.
 ];
 
 

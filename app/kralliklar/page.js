@@ -19,8 +19,8 @@ const GOL_KRALLIGI = [
 ];
 
 const ASIST_KRALLIGI = [
-  { sira: 1, oyuncu: "Muçi", takim: "Trabzonspor", istatistik: 6 },
-  { sira: 2, oyuncu: "Sara", takim: "Galatasaray", istatistik: 6 },
+  { sira: 1, oyuncu: "Sara", takim: "Galatasaray", istatistik: 7 },
+  { sira: 2, oyuncu: "Muçi", takim: "Trabzonspor", istatistik: 6 },
   { sira: 3, oyuncu: "Oğuz Aydın", takim: "Fenerbahçe", istatistik: 6 },
   { sira: 4, oyuncu: "Brnic", takim: "Başakşehir", istatistik: 6 },
   { sira: 5, oyuncu: "Kerem", takim: "Fenerbahçe", istatistik: 5 },
@@ -71,7 +71,7 @@ export default function KralliklarSayfasi() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Süper Lig gol ve asist krallığı sıralamalarını inceleyerek sezonun en skorer oyuncularını takip edin. Gol ve asist sayılarını karşılaştırın, fantezi lig kadronuz için skor katkısı yüksek oyuncuları değerlendirin. <strong>Son güncelleme: 11.12.2026 21:29</strong>
+          Süper Lig gol ve asist krallığı sıralamalarını inceleyerek sezonun en skorer oyuncularını takip edin. Gol ve asist sayılarını karşılaştırın, fantezi lig kadronuz için skor katkısı yüksek oyuncuları değerlendirin. <strong>Son güncelleme: 12.12.2026 20:47</strong>
         </div>
 
         {/* ⚽ 10 Satırlık Genişletilmiş Gol Krallığı Tablosu */}
@@ -180,7 +180,7 @@ export default function KralliklarSayfasi() {
             Haftalık Gelişmeler
           </h2>
           <p style={{ fontSize: '11px', color: '#475569', lineHeight: '1.6', margin: 0 }}>
-            <strong>15. hafta</strong> kadroları için kaptan önerimiz Orban, Çorum FK karşısında attığı gollerle, gol krallığında zirveye yerleşti. <strong>14. haftanın</strong> öne çıkan gelişmelerine baktığımızda; Brnic ve Oğuz Aydın 6'şar asistle liderliğe ortak oldular. Greenwood ise gol sayısını 9'a çıkardı. Trossard asistlerini 5'lerken, Salah 10 gole ulaşarak tek başına 3.lük koltuğuna oturdu gol krallığında.
+            <strong>15. hafta</strong> kadroları için kaptan önerimiz Orban, Çorum FK karşısında attığı gollerle, gol krallığında zirveye yerleşti. Orta saha için ilk sıradaki önerimiz Sara, Eyüpspor maçını 1 gol 1 asistle tamamladı ve 7 asist ile krallıkta zirveye oturdu. <strong>14. haftanın</strong> öne çıkan gelişmelerine baktığımızda; Brnic ve Oğuz Aydın 6'şar asistle liderliğe ortak oldular. Greenwood ise gol sayısını 9'a çıkardı. Trossard asistlerini 5'lerken, Salah 10 gole ulaşarak tek başına 3.lük koltuğuna oturdu gol krallığında.
           </p>
         </div>
 
