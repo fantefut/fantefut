@@ -14,7 +14,7 @@ const SUPER_LIG_TAKIMLARI = [
 const FORM_VERILERI = {
   "Alanyaspor": "BGMGBGBMMMMMMBM", "Amed Sportif Faaliyetler": "GMGBGGBGGGMMGBG", "Başakşehir": "GMBMMGBGMGGGGB", "Beşiktaş": "GMGGGMGMGBGGBG", "Çorum FK": "BMMGGMGGMGMMMMM", 
   "Erzurumspor FK": "MMBGMGBGGMMMMBM", "Eyüpspor": "MMGMMMMMMMMMMBM", "Fenerbahçe": "MGGMBGGGMMGBGB", "Galatasaray": "BGGGGMGGGGGGBGG", "Gaziantep FK": "BGMGBMMMMMMMMM", 
-  "Gençlerbirliği": "GGBMMMBMMGMGMB", "Göztepe": "BMMMBBGGGGMGMB", "Kasımpaşa": "BGBBGBMGGBGGMBG", "Kocaelispor": "MGGGMGMMGBGBGB", "Konyaspor": "MMMMGBBMGMMMGG", 
+  "Gençlerbirliği": "GGBMMMBMMGMGMBM", "Göztepe": "BMMMBBGGGGMGMB", "Kasımpaşa": "BGBBGBMGGBGGMBG", "Kocaelispor": "MGGGMGMMGBGBGBG", "Konyaspor": "MMMMGBBMGMMMGG", 
   "Rizespor": "GMGMGBMMMBGGGM", "Samsunspor": "BGMMMMMMMMGMGMG", "Trabzonspor": "BGMGMGGGGGGGGG"
 };
 
@@ -90,7 +90,7 @@ const renderFormSatiri = (takim) => {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Süper Lig takımlarının son maçlardaki galibiyet, beraberlik ve mağlubiyet serilerini inceleyin. Genel form ile iç saha ve deplasman performanslarını karşılaştırarak haftalık fantezi lig kadronuz için takım ve oyuncu tercihlerinizi değerlendirin. Sol taraf ilk maç, sağ taraf takımların oynadıkları son maçtır. Son güncelleme: 12.12.2026 20:18
+          Süper Lig takımlarının son maçlardaki galibiyet, beraberlik ve mağlubiyet serilerini inceleyin. Genel form ile iç saha ve deplasman performanslarını karşılaştırarak haftalık fantezi lig kadronuz için takım ve oyuncu tercihlerinizi değerlendirin. Sol taraf ilk maç, sağ taraf takımların oynadıkları son maçtır. Son güncelleme: 13.12.2026 15:33
         </div>
 
         {/* 🔄 MOBİL GEÇİŞ KÖPRÜSÜ - TAM ORTALANMIŞ VE SABİT STANDART */}
@@ -186,7 +186,7 @@ const renderFormSatiri = (takim) => {
             Form Durumları Dikkatimizi Çeken Takımlar
           </h2>
           <p style={{ fontSize: '11px', color: '#475569', lineHeight: '1.6', margin: 0 }}>
-            Güncel form durumlarına bakıldığında Gaziantep FK'nin 9 maçlık yenilgi serisi dikkat çekiyor. Bu şekilde uzun yenilgi serileri bulunan takımların rakiplerinden hücumcular değerlendirilebilir. Zirve hattında ise Trabzonspor dokuz maçtır istikrarlı çıkışını sürdürüyor. Kocaelispor 6 maçtır mağlup olmuyor. Çorum FK'nın mağlubiyet serisi 5 maç. Erzurumspor 6, Alanyaspor 9 maçtır kazanamıyor. Galatasaray 9 maçtır kaybetmezken, Eyüpspor'un kazanamama serisi 12 maç.
+            Güncel form durumlarına bakıldığında Gaziantep FK'nin 9 maçlık yenilgi serisi dikkat çekiyor. Bu şekilde uzun yenilgi serileri bulunan takımların rakiplerinden hücumcular değerlendirilebilir. Zirve hattında ise Trabzonspor dokuz maçtır istikrarlı çıkışını sürdürüyor. Kocaelispor 7 maçtır mağlup olmuyor. Çorum FK'nın mağlubiyet serisi 5 maç. Erzurumspor 6, Alanyaspor 9 maçtır kazanamıyor. Galatasaray 9 maçtır kaybetmezken, Eyüpspor'un kazanamama serisi 12 maç.
           </p>
         </div>
 

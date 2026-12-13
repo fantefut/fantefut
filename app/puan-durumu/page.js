@@ -5,27 +5,28 @@ import { Navbar, Header, Footer, BAŞLIK_FONTU, ICERIK_FONTU } from '../utils';
 import ScrollToTop from '../ScrollToTop';
 
 
-// 📊 GÜNCELLENMİŞ EN SON VERİ HAVUZU (Galatasaray 3-0 Eyüpspor Eklendi)
+// 📊 GÜNCELLENMİŞ EN SON VERİ HAVUZU (Kocaelispor 2-1 Gençlerbirliği Eklendi)
 const PUAN_DATA = [
-  { sira: 1, takim: "Galatasaray", o: 15, g: 12, b: 2, m: 1, ag: 37, yg: 19, av: 18, p: 38 }, // 🟢 3 puan aldı, liderliğini sürdürdü ve averajını +17'ye çıkardı.
+  { sira: 1, takim: "Galatasaray", o: 15, g: 12, b: 2, m: 1, ag: 37, yg: 19, av: 18, p: 38 },
   { sira: 2, takim: "Trabzonspor", o: 14, g: 11, b: 1, m: 2, ag: 31, yg: 8, av: 23, p: 34 },
   { sira: 3, takim: "Amed SF", o: 15, g: 9, b: 3, m: 3, ag: 35, yg: 19, av: 16, p: 30 },
   { sira: 4, takim: "Beşiktaş", o: 14, g: 9, b: 2, m: 3, ag: 34, yg: 17, av: 17, p: 29 },
   { sira: 5, takim: "Kasımpaşa", o: 15, g: 7, b: 6, m: 2, ag: 23, yg: 16, av: 7, p: 27 },
-  { sira: 6, takim: "Fenerbahçe", o: 14, g: 7, b: 3, m: 4, ag: 36, yg: 14, av: 22, p: 24 },
-  { sira: 7, takim: "Başakşehir", o: 14, g: 7, b: 3, m: 4, ag: 30, yg: 22, av: 8, p: 24 },
-  { sira: 8, takim: "Kocaelispor", o: 14, g: 7, b: 3, m: 4, ag: 18, yg: 13, av: 5, p: 24 },
+  { sira: 6, takim: "Kocaelispor", o: 15, g: 8, b: 3, m: 4, ag: 20, yg: 14, av: 6, p: 27 }, // 🟢 3 puan aldı, averajını +6'ya çıkardı ve 6. sıraya yükseldi.
+  { sira: 7, takim: "Fenerbahçe", o: 14, g: 7, b: 3, m: 4, ag: 36, yg: 14, av: 22, p: 24 },
+  { sira: 8, takim: "Başakşehir", o: 14, g: 7, b: 3, m: 4, ag: 30, yg: 22, av: 8, p: 24 },
   { sira: 9, takim: "Rizespor", o: 14, g: 6, b: 2, m: 6, ag: 20, yg: 21, av: -1, p: 20 },
   { sira: 10, takim: "Göztepe", o: 14, g: 5, b: 4, m: 5, ag: 24, yg: 21, av: 3, p: 19 },
   { sira: 11, takim: "Çorum FK", o: 15, g: 5, b: 1, m: 9, ag: 23, yg: 33, av: -10, p: 16 },
-  { sira: 12, takim: "Gençlerbirliği", o: 14, g: 4, b: 3, m: 7, ag: 14, yg: 24, av: -10, p: 15 },
+  { sira: 12, takim: "Gençlerbirliği", o: 15, g: 4, b: 3, m: 8, ag: 15, yg: 26, av: -11, p: 15 }, // 🔴 Mağlup oldu, averajı -11'e düştü ve 12. sırada kaldı.
   { sira: 13, takim: "Erzurumspor FK", o: 15, g: 4, b: 3, m: 8, ag: 12, yg: 24, av: -12, p: 15 },
   { sira: 14, takim: "Konyaspor", o: 14, g: 4, b: 2, m: 8, ag: 12, yg: 19, av: -7, p: 14 },
   { sira: 15, takim: "Alanyaspor", o: 15, g: 3, b: 4, m: 8, ag: 13, yg: 25, av: -12, p: 13 },
   { sira: 16, takim: "Samsunspor", o: 15, g: 4, b: 1, m: 10, ag: 19, yg: 36, av: -17, p: 13 },
   { sira: 17, takim: "Gaziantep FK", o: 14, g: 2, b: 2, m: 10, ag: 10, yg: 24, av: -14, p: 8 },
-  { sira: 18, takim: "Eyüpspor", o: 15, g: 1, b: 1, m: 13, ag: 4, yg: 40, av: -36, p: 4 } // 🔴 Mağlup oldu, averajı -35'e düştü ve 18. sırada kaldı.
+  { sira: 18, takim: "Eyüpspor", o: 15, g: 1, b: 1, m: 13, ag: 4, yg: 40, av: -36, p: 4 }
 ];
+
 
 
 
@@ -69,7 +70,7 @@ export default function PuanDurumuSayfasi() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Süper Lig güncel puan durumunu, takımların galibiyet, beraberlik, mağlubiyet, attığı ve yediği gol sayılarını inceleyin. Şampiyonluk yarışı, Avrupa kupaları sıralaması ve küme düşme hattını takip ederek fantezi lig kadronuz için takım değerlendirmeleri yapın. <strong>Son güncelleme: 12.12.2026 20:27</strong>
+          Süper Lig güncel puan durumunu, takımların galibiyet, beraberlik, mağlubiyet, attığı ve yediği gol sayılarını inceleyin. Şampiyonluk yarışı, Avrupa kupaları sıralaması ve küme düşme hattını takip ederek fantezi lig kadronuz için takım değerlendirmeleri yapın. <strong>Son güncelleme: 13.12.2026 15:37</strong>
         </div>
 {/* 📱 GÜNCEL PUAN CETVELİ TABLOSU */}
         <div style={{ width: '100%', boxShadow: '0 1px 3px rgba(0,0,0,0.05)', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
