@@ -19,7 +19,7 @@ const ILK_OYUNCULAR = {
   "Galatasaray": "Osimhen - Sakat - Rehab. - Ocak ayı\nLeao - Sakat - Adale - Aralık sonu", "Gaziantep FK": "Camara - Sakat - Omuz - Belli değil\nTobiasz - Şüpheli - Belli değil - Belli değil\nFuat Bavuk - Sakat - Ayak b. - Belli değil\nStewart - Şüpheli - Belli değil - Belli değil\nSylla - Şüpheli - Belli değil - Belli değil", 
   "Gençlerbirliği": "Niasse - Cezalı - Sarı kart - 17.hafta\nOğulcan - Cezalı - Sarı kart - 17. hafta\nGoutas - Sakat - Çapraz bağ - Sezon sonu", 
   "Göztepe": "Anjorin - Şüpheli - Belli değil - Belli değil\nMiroshi - Sakat - Adale - Şubat ayı\nLuka - Kadro dışı - Soruşturma - Belli değil\nFurkan B. - Sakat - Belli değil - Belli değil\nEfkan - Şüpheli - Belli değil - Belli değil\nGökdeniz - Şüpheli - Belli değil - Belli değil\nŞamil - Şüpheli - Belli değil - Belli değil", 
-  "Kasımpaşa": "Kerem - Cezalı - Sarı kart - 17. hafta\nKamil Ahmet - Sakat - Aşil - Sezon sonu\nMouanga - Şüpheli - Belli değil - Belli değil\nGianniotis - Şüpheli - Hasta - Belli değil", "Kocaelispor": "Jovanovic - Ayrıldı - Belli değil - Fesih\nAgyei - Sakat - Uyluk - Ocak ayı\nShow - Şüpheli - Adale - Belli değil\nHaidara - Sakat - Tendon - Ocak ayı", "Konyaspor": "Melih - Cezalı - Sarı kart - 16. hafta\nBaniya - Sakat - Kaval k. - Ocak ayı\nDompe - Sakat - Adale - Ocak ayı\nColley - Sakat - Diz - Ocak ayı\nAdil - Sakat - Çapraz bağ - Sezon sonu\nAwaziem - Sakat - Hamstring - Ocak ayı", "Rizespor": "Sagnan - Sakat - Belli değil - Belli değil\nZafer - Şüpheli - Belli değil - Belli değil\nMocsi - Şüpheli - Belli değil - Belli değil\nCan - Sakat - Fbf - Ocak ayı\nMihaila - Şüpheli - Belli değil - Belli değil\nTaha - Şüpheli - Belli değil - Belli değil", "Samsunspor": "Mendes - Cezalı - Kırmızı kart - 17. hafta\nCelil - Şüpheli - Uyluk - Belli değil", "Trabzonspor": "Franculino - Şüpheli - Belli değil - Belli değil\nOkay - Sakat - Bireysel - 2027"
+  "Kasımpaşa": "Kerem - Cezalı - Sarı kart - 17. hafta\nKamil Ahmet - Sakat - Aşil - Sezon sonu\nMouanga - Şüpheli - Belli değil - Belli değil\nGianniotis - Şüpheli - Hasta - Belli değil", "Kocaelispor": "Jovanovic - Ayrıldı - Belli değil - Fesih\nAgyei - Sakat - Uyluk - Ocak ayı\nShow - Şüpheli - Adale - Belli değil\nHaidara - Sakat - Tendon - Ocak ayı", "Konyaspor": "Baniya - Sakat - Kaval k. - Ocak ayı\nDompe - Sakat - Adale - Ocak ayı\nColley - Sakat - Diz - Ocak ayı\nAdil - Sakat - Çapraz bağ - Sezon sonu\nAwaziem - Sakat - Hamstring - Ocak ayı", "Rizespor": "Sagnan - Sakat - Belli değil - Belli değil\nZafer - Şüpheli - Belli değil - Belli değil\nMocsi - Şüpheli - Belli değil - Belli değil\nCan - Sakat - Fbf - Ocak ayı\nMihaila - Şüpheli - Belli değil - Belli değil\nTaha - Şüpheli - Belli değil - Belli değil", "Samsunspor": "Mendes - Cezalı - Kırmızı kart - 17. hafta\nCelil - Şüpheli - Uyluk - Belli değil", "Trabzonspor": "Franculino - Şüpheli - Belli değil - Belli değil\nOkay - Sakat - Bireysel - 2027"
 };
 
 export default function Home() {
@@ -104,7 +104,7 @@ export default function Home() {
   fontFamily: ICERIK_FONTU,
   width: '100%'
 }}>
-  Süper Lig sakat ve cezalı oyuncular listesiyle takımların eksiklerini takip edin. Sakat, cezalı, şüpheli ve kadro dışı futbolcuları, sarı kart sınırındaki oyuncuları ve olası dönüş tarihlerini inceleyerek fantezi lig kadronuzu daha bilinçli oluşturun. Veriler, kulüplerin resmi açıklamaları ve muhabirlerin aktardığı bilgilere göre güncellenmektedir. <strong>Son güncelleme: 13.12.2026 16:27</strong>
+  Süper Lig sakat ve cezalı oyuncular listesiyle takımların eksiklerini takip edin. Sakat, cezalı, şüpheli ve kadro dışı futbolcuları, sarı kart sınırındaki oyuncuları ve olası dönüş tarihlerini inceleyerek fantezi lig kadronuzu daha bilinçli oluşturun. Veriler, kulüplerin resmi açıklamaları ve muhabirlerin aktardığı bilgilere göre güncellenmektedir. <strong>Son güncelleme: 13.12.2026 17:02</strong>
 </div>
 
         {/* Tüm takımların listelendiği ana döngü */}
@@ -154,7 +154,7 @@ export default function Home() {
           <li><strong style={{ color: '#1e293b' }}>Galatasaray:</strong> Barış Alper, Roland Sallai, Rafael Leão</li>
           <li><strong style={{ color: '#1e293b' }}>Gaziantep FK:</strong> Sorescu, Kacper Kozłowski, Camara, Meleke</li>
           <li><strong style={{ color: '#1e293b' }}>Gençlerbirliği:</strong> Traore, Pereira</li>
-          <li><strong style={{ color: '#1e293b' }}>Göztepe:</strong> Arda Okan Kurtulan, Alexis Antunes, Juan, Sinclair Armstrong</li>
+          <li><strong style={{ color: '#1e293b' }}>Göztepe:</strong> Arda Okan Kurtulan, Alexis Antunes, Juan, Sinclair Armstrong, Rhaldney</li>
           <li><strong style={{ color: '#1e293b' }}>Kasımpaşa:</strong> Baldursson</li>
           <li><strong style={{ color: '#1e293b' }}>Kocaelispor:</strong> Emir Ortakaya</li>
           <li><strong style={{ color: '#1e293b' }}>Konyaspor:</strong> Masuaku, Marko Jevtović, Adil Demirbağ</li>

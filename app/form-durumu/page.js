@@ -12,10 +12,10 @@ const SUPER_LIG_TAKIMLARI = [
 ];
 
 const FORM_VERILERI = {
-  "Alanyaspor": "BGMGBGBMMMMMMBM", "Amed Sportif Faaliyetler": "GMGBGGBGGGMMGBG", "Başakşehir": "GMBMMGBGMGGGGB", "Beşiktaş": "GMGGGMGMGBGGBG", "Çorum FK": "BMMGGMGGMGMMMMM", 
+  "Alanyaspor": "BGMGBGBMMMMMMBM", "Amed Sportif Faaliyetler": "GMGBGGBGGGMMGBG", "Başakşehir": "GMBMMGBGMGGGGBM", "Beşiktaş": "GMGGGMGMGBGGBG", "Çorum FK": "BMMGGMGGMGMMMMM", 
   "Erzurumspor FK": "MMBGMGBGGMMMMBM", "Eyüpspor": "MMGMMMMMMMMMMBM", "Fenerbahçe": "MGGMBGGGMMGBGB", "Galatasaray": "BGGGGMGGGGGGBGG", "Gaziantep FK": "BGMGBMMMMMMMMM", 
-  "Gençlerbirliği": "GGBMMMBMMGMGMBM", "Göztepe": "BMMMBBGGGGMGMB", "Kasımpaşa": "BGBBGBMGGBGGMBG", "Kocaelispor": "MGGGMGMMGBGBGBG", "Konyaspor": "MMMMGBBMGMMMGG", 
-  "Rizespor": "GMGMGBMMMBGGGM", "Samsunspor": "BGMMMMMMMMGMGMG", "Trabzonspor": "BGMGMGGGGGGGGG"
+  "Gençlerbirliği": "GGBMMMBMMGMGMBM", "Göztepe": "BMMMBBGGGGMGMBG", "Kasımpaşa": "BGBBGBMGGBGGMBG", "Kocaelispor": "MGGGMGMMGBGBGBG", "Konyaspor": "MMMMGBBMGMMMGGM", 
+  "Rizespor": "GMGMGBMMMBGGGMG", "Samsunspor": "BGMMMMMMMMGMGMG", "Trabzonspor": "BGMGMGGGGGGGGG"
 };
 
 export default function FormDurumuSayfasi() {
@@ -90,7 +90,7 @@ const renderFormSatiri = (takim) => {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Süper Lig takımlarının son maçlardaki galibiyet, beraberlik ve mağlubiyet serilerini inceleyin. Genel form ile iç saha ve deplasman performanslarını karşılaştırarak haftalık fantezi lig kadronuz için takım ve oyuncu tercihlerinizi değerlendirin. Sol taraf ilk maç, sağ taraf takımların oynadıkları son maçtır. Son güncelleme: 13.12.2026 15:33
+          Süper Lig takımlarının son maçlardaki galibiyet, beraberlik ve mağlubiyet serilerini inceleyin. Genel form ile iç saha ve deplasman performanslarını karşılaştırarak haftalık fantezi lig kadronuz için takım ve oyuncu tercihlerinizi değerlendirin. Sol taraf ilk maç, sağ taraf takımların oynadıkları son maçtır. Son güncelleme: 13.12.2026 17:03
         </div>
 
         {/* 🔄 MOBİL GEÇİŞ KÖPRÜSÜ - TAM ORTALANMIŞ VE SABİT STANDART */}
