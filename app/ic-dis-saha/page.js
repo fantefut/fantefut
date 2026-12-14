@@ -15,13 +15,13 @@ const IC_DIS_SAHA_VERILERI = {
   "Alanyaspor": { icSaha: "GBBMMMM", disSaha: "BMGGMMMB" }, 
   "Amed Sportif Faaliyetler": { icSaha: "GGGGGGMB", disSaha: "MBBGMGG" }, 
   "Başakşehir": { icSaha: "GBMGGGGB", disSaha: "MMBMGG" }, 
-  "Beşiktaş": { icSaha: "GGGGGGBG", disSaha: "MGMMBG" }, 
+  "Beşiktaş": { icSaha: "GGGGGGBG", disSaha: "MGMMBGG" }, 
   "Çorum FK": { icSaha: "MGMGMMM", disSaha: "BMGGMGMM" }, 
   "Erzurumspor FK": { icSaha: "MGGGMMBM", disSaha: "MBMBGMM" }, 
   "Eyüpspor": { icSaha: "MGMMMMMM", disSaha: "MMMMMMB" }, 
   "Fenerbahçe": { icSaha: "GMGGMGG", disSaha: "MGBGMGBB" }, 
   "Galatasaray": { icSaha: "BGGGGGGG", disSaha: "GGMGGBG" }, 
-  "Gaziantep FK": { icSaha: "BMBMMMM", disSaha: "GGMMMMM" }, 
+  "Gaziantep FK": { icSaha: "BMBMMMMM", disSaha: "GGMMMMM" }, 
   "Gençlerbirliği": { icSaha: "GBMBMGGB", disSaha: "GMMMMMM" }, 
   "Göztepe": { icSaha: "MMBGMM", disSaha: "BMBGGGGB" }, 
   "Kasımpaşa": { icSaha: "BBBGBGB", disSaha: "GBGMGGMG" }, 
@@ -109,7 +109,7 @@ const renderFormSatiri = (takim) => {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Takımların kendi sahasında ve deplasmanda oynadığı maçların sonuçlarını karşılaştırın. İç saha ve deplasman formunu inceleyerek haftalık fantezi lig kadronuzda öne çıkan takım ve oyuncuları keşfedin. Sağ taraf en son oynadıkları maçtır, soldan sağa, eskiden yeniye doğru gösterilmiştir. Son güncelleme: 13.12.2026 22:08
+          Takımların kendi sahasında ve deplasmanda oynadığı maçların sonuçlarını karşılaştırın. İç saha ve deplasman formunu inceleyerek haftalık fantezi lig kadronuzda öne çıkan takım ve oyuncuları keşfedin. Sağ taraf en son oynadıkları maçtır, soldan sağa, eskiden yeniye doğru gösterilmiştir. Son güncelleme: 14.12.2026 22:08
         </div>
 
         {/* 🔄 MOBİL GEÇİŞ KÖPRÜSÜ - TAM ORTALANMIŞ VE SABİT STANDART */}

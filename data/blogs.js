@@ -2,6 +2,23 @@
 
 export const blogsData = [
 {
+    grupAdi: "Süper Lig 16. Hafta ve Fantezi Lig Analizi",
+    yazilar: [
+{
+  "tip": "gundem",
+  "dugmeAdi": "15. Hafta Fantezi Lig Puanlarımız / Yapay Zekanın xG ve xA Beklentileri",
+  "slug": "fantezi-lig-puanlari-yapay-zeka-xg-xa-16",
+  "title": "FanteFut'un 15. Hafta TFF Fantezi Lig Puanları ile Yapay Zekanın Süper Lig 16. Hafta Beklentileri",
+  "description": "Süper Lig 15. haftanın sonunda FanteFut kadro önerilerinin fantezi lig puanları ile yapay zekanın 16. hafta için ilk on beş xG ve xA beklentileri.pazar günü oynanan karşılaşmalarının golleri, sakatlık ve kart cezası gelişmeleri ile günün en yüksek fantezi futbol puanları.",
+  "content": [
+    "FanteFut'un fantezi ligdeki başarısı devam ediyor; on beşinci haftada da nokta atışı önerilerle fantezi ligde yüzlerce sıra yukarıya tırmandık. Haftanın en çok puan toplayan yedi oyuncusundan dördünü 'Tüyolar' sekmesindeki seçimlerimizde belirttik. Attıkları ikişer golle Göztepe'li Juan ve kaptan önerimiz Amed SF'li Gift Orban ile yaptığı bir gol bir asist sonucu Gabriel Sara 13'er puan alırken, yine gol ve asist yapmasına rağmen sarı kart gören Fenerbahçe'nin İngiliz yıldızı Mason Greenwood 12 puan aldı ve haftayı ilk yedide kapattılar. Diğer önerilerimizin aldığı puanları mevki ayrımına göre burada listeleyelim. Kaleci önerilerimizden gol yemeyen Uğurcan 6 puan aldı. Çok güvendiğimiz Kocaelispor ise yine penaltıdan gol yiyerek Serhat'ı 2 puanda bıraktı. Defans önerilerinde yer verdiğimiz, Sallai clean sheet bonusu alıp hanelere 6 yazarken Abdülkerim oynamadı. Dijksteel, Maglica, Arda Okan ve Giorbelidze ise 2'şer yazdı. Gelelim diğer orta saha seçimlerimize; yazının başında belirttiğimiz oyuncuların yanında seçimlerimizden Samuel Ballet gol atmasına rağmen sarı kart gördüğü için 10 puan getireceği yerde 7 getirdi. Barış ve Berkan asistleriyle 6 ve 4 puan kazandırdılar. Yine Orkun da asisti ile 4 puan aldı. En çok kazanan forvetlerimizin haricinde diğer forvet seçimimiz Vedat ise gol atmasına rağmen ilk yarıda kaçırdığı penaltı sebebiyle 4 puan aldı.",
+    "Süper Lig'de 15. hafta heyecanı yeni bitmişken 16. hafta için yapay zeka veri modellerinin erken gol ve asist beklentilerini (xG ve xA) sizin için derledik. Rakip savunma zafiyetleri, iç-dış saha avantajları ve hücum verilerine göre hesaplanan haftanın en yüksek gol beklentisine (xG) sahip isimleri arasında ilk 15 oyuncu 14 Aralık 2026 21:01 güncellemesine göre şu şekilde sıralanıyor: Zirvede 0.88 gol beklentisiyle Beşiktaş'ın golcüsü Dušan Vlahović yer alırken, onu 0.68 ile Fenerbahçe'den Vedat Muriqi ve 0.65 ile Amed SF'den Gift Orban takip ediyor. Dördüncü sırada 0.61 ile Başakşehir'in forveti Eldor Shomurodov, beşinci sırada ise 0.57 gol beklentisiyle Samsunspor'dan Mohamed Bayo bulunuyor. Listenin devamında 0.53 ile Fenerbahçe'nin İngiliz yıldızı Mason Greenwood, 0.50 ile Galatasaray'dan Aleksey Batrakov, 0.48 ile Beşiktaş'ın Güney Kore'li forveti Hyeon-gyu Oh, 0.47 ile Başakşehir'den Davie Selke ve 0.46 gol beklentisiyle Kasımpaşa'nın golcüsü Adrian Benedyczak 10'u tamamlıyor. İlk 15 içerisindeki diğer yüksek gol potansiyelli isimler ise sırasıyla Galatasaray'dan Barış Alper Yılmaz (0.42), Göztepe'den Juan (0.40), Konyaspor'dan Jackson Muleka (0.40), Erzurumspor'dan Ibrahim Diabaté (0.35) ve Samsunspor'dan Tanguy Coulibaly (0.35) olarak öne çıkıyor.",
+"Haftanın en yüksek asist beklentisine (xA) sahip ilk 15 oyuncusu incelendiğinde ise bekler, kanatlar ve oyun kurucu orta sahaların skor katkısı potansiyeli dikkat çekiyor. Yapay zeka istatistiksel tahminlerinde 14 Aralık 2026 güncellemesinde zirvede 0.56 asist beklentisiyle Konyaspor'dan Deniz Türüç yer alırken, onu 0.48 ile Galatasaray'dan Aleksey Batrakov ve 0.40 ile takım arkadaşı Gabriel Sara takip ediyor. Başakşehir'den Ivan Brnic (0.37) ve Beşiktaş'tan Orkun Kökçü (0.37) ilk beşi tamamlıyor. Konyaspor'dan Yhoan Andzouana 0.35 ile altıncı sıradayken, onu yine 0.35 ile takip edenler Beşiktaş'lı Leandro Trossard ve Ernest Poku. Listede 0.34 asist beklentisine sahip iki oyuncu Fenerbahçe'nin yıldızı Mason Greenwood ve Gaziantep FK'dan Juninho Bacuna ilk 10'u kapatırken, Amed SF'den Yira Sor ve Galatasaray'ın son haftalardaki parlayan yıldızı Barış Alper 0.33 ile hemen arkalarında yer alıyor. On üçüncü sırada 0.32 ile Beşiktaş'tan Junior Olaitan kendine yer bulurken, ilk on beşi 0.29 ile Amed SF'den Rayan Lutin ve 0.28 ile Fenerbahçe'den Archie Brown tamamlıyor."
+  ]
+}
+]
+},
+{
     grupAdi: "Süper Lig 15. Hafta ve Fantezi Lig Analizi ile Temsilcilerimizin Avrupa Maçları",
     yazilar: [
 {
