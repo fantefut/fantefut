@@ -7,24 +7,24 @@ import ScrollToTop from '../ScrollToTop';
 // 🏆 1. VERİ HAVUZU: GEÇEN HAFTANIN EN İYİLERİ
 const GEÇEN_HAFTA_DATA = {
   "Kaleciler": [
-    { oyuncu: "Emre", takim: "Eyüpspor", puan: 10 },
-    { oyuncu: "Muhammed", takim: "Başakşehir", puan: 10 },
-    { oyuncu: "İrfan", takim: "Gençlerbirliği", puan: 8 }
+    { oyuncu: "Lafont", takim: "Amed SF", puan: 10 },
+    { oyuncu: "Ali Emre", takim: "Kasımpaşa", puan: 9 },
+    { oyuncu: "Fofana", takim: "Rizespor", puan: 8 }
   ],
   "Defanslar": [
-    { oyuncu: "Pina", takim: "Trabzonspor", puan: 12 },
-    { oyuncu: "Masuaku", takim: "Konyaspor", puan: 12 },
-    { oyuncu: "Gerxhaliu", takim: "Erzurumspor", puan: 9 }
+    { oyuncu: "Tayyip", takim: "Rizespor", puan: 15 },
+    { oyuncu: "Eren", takim: "Galatasaray", puan: 15 },
+    { oyuncu: "Skriniar", takim: "Fenerbahçe", puan: 10 }
   ],
   "Orta Sahalar": [
-    { oyuncu: "Miretti", takim: "Beşiktaş", puan: 19 },
-    { oyuncu: "Barış", takim: "Galatasaray", puan: 15 },
-    { oyuncu: "Emrecan", takim: "Rizespor", puan: 11 }
+    { oyuncu: "Sara", takim: "Galatasaray", puan: 13 },
+    { oyuncu: "Batrakov", takim: "Galatasaray", puan: 13 },
+    { oyuncu: "Greenwood", takim: "Fenerbahçe", puan: 12 }
   ],
   "Forvetler": [
-    { oyuncu: "Oh", takim: "Beşiktaş", puan: 14 },
-    { oyuncu: "Bayo", takim: "Samsunspor", puan: 11 },
-    { oyuncu: "Aye", takim: "Kocaelispor", puan: 9 }
+    { oyuncu: "Orban", takim: "Amed SF", puan: 13 },
+    { oyuncu: "Juan", takim: "Göztepe", puan: 13 },
+    { oyuncu: "Oh", takim: "Beşiktaş", puan: 12 }
   ]
 };
 
@@ -47,7 +47,7 @@ const GENEL_TOPLAM_DATA = {
   ],
   "Forvetler": [
     { oyuncu: "Orban", takim: "Amed SF", puan: 113 },
-    { oyuncu: "Vlahovic", takim: "Beşiktaş", puan: 88 },
+    { oyuncu: "Vlahovic", takim: "Beşiktaş", puan: 96 },
     { oyuncu: "Benedyczak", takim: "Kasımpaşa", puan: 90 }
   ]
 };
@@ -103,7 +103,7 @@ export default function HaftaninYildizlariSayfasi() {
   fontFamily: ICERIK_FONTU,
   width: '100%'
 }}>
-  <strong>Veri Güncelleme Notu:</strong> Fantezi lig haftalık ve toplam en çok puan kazananlar tablolarımız, maçlardan sonra puanlar kesinleşince ve hafta bitiminde resmi bilgilendirmeler doğrultusunda düzenli olarak işlenmektedir, bu süreçte sıralamalar değişebilir. Bu veriler ışığında hem haftalık çıkış yakalayan sürpriz isimleri hem de sezon boyunca istikrarını koruyan güvenilir oyuncuları tek ekranda karşılaştırabilirsiniz. Son güncelleme: 14.12.2026 21:54
+  <strong>Veri Güncelleme Notu:</strong> Fantezi lig haftalık ve toplam en çok puan kazananlar tablolarımız, maçlardan sonra puanlar kesinleşince ve hafta bitiminde resmi bilgilendirmeler doğrultusunda düzenli olarak işlenmektedir, bu süreçte sıralamalar değişebilir. Bu veriler ışığında hem haftalık çıkış yakalayan sürpriz isimleri hem de sezon boyunca istikrarını koruyan güvenilir oyuncuları tek ekranda karşılaştırabilirsiniz. Son güncelleme: 14.12.2026 22:24
 </div>
 
 
@@ -130,7 +130,7 @@ export default function HaftaninYildizlariSayfasi() {
           color: '#334155',
           fontFamily: ICERIK_FONTU
         }}>
-          15. haftaya sürprizler damga vurdu. En çok puan kazananlar şu şekilde: Miretti 19, Barış Alper 15, Oh 14, Masuaku 12, Emircan, Bayo ve Diarra 11 puan. FanteFut önerileri ise kalede Kocaelispor'un duran toplardan yediği iki gol nedeniyle bekleneni veremezken alınan puanlar şöyle: <strong>Pina 12, Salah ve Greenwood 10, Muleka 8, Dia Saba 6, Onuachu, Vlahovic ve Berkan 5, Trossard ve Murillo 4, Lafont ve Muçi 3, Serhat, Orban ve Orkun 2.</strong>
+          15. haftaya iki defans oyuncusu damga vurdu. En çok puan kazananlar şu şekilde: Tayyip Talha ve Eren 15, Orban, Juan, Sara ve Batrakov 13, Greenwood ve Oh 12 puan alırken onları 11'er puanla Andre, Sekongo ve Hajradinovic takip etti. FanteFut önerilerinin aldığı puanlar şöyle: <strong>Orban, Juan ve Sara 13, Greenwood 12, Ballet 7, Sallai, Barış ve Uğurcan 6, Vedat, Berkan ve Orkun 4, Dijksteel, Maglica ve Serhat 2</strong>
         </div>
 
         {/* 📊 2. SET: TOPLAM OYUNCU PUANLARI */}

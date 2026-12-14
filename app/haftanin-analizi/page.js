@@ -45,7 +45,7 @@ const REHBER_DATA = {
 const REHBER_ANALIZLERI = {
   "Kaleci": <>Haftalık kaleci performans analizlerinde; o haftaki rakipleri, kurtarış yüzdeleri ve takımların savunma direnci çok önemlidir. <strong>Ligin son sırasındaki Eyüpspor ile karşılaşacak Konyaspor'un kalecisi ilk seçimimiz doğal olarak.</strong> Rakiplerine karşı kuvvetli gördüğümüz ev sahibi ekiplerin kalecileri ile seçimleri tamamladık.</>,
   
-  "Defans": <>Defans oyuncusu seçimlerinde hem gol yememe (clean sheet) potansiyeli yüksek takımlara hem hücuma katkı sağlayan beklere hem de duran toptan goller atan stoperlere yönelmek puanınızı çoğaltacaktır. On altıncı hafta eşleşmelerine göre yaptığımız analizlerde öne çıkan isimleri sizin için derledik. <strong>Alanyaspor'un Galatasaray deplasmanında gol bulma ihtimali düşük. Masuaku hücum katkısıyla öne çıkarken rakip Eyüpspor, seçimi cazip kılıyor. Hücuma sık çıkan bekler ve duran toptan gol tehdidi Savic ile seçimleri tamamladık. Sakatlıkları ana sayfadan ve sosyal medya hesaplarımızdan takip edip kadronuzu güncelleyebilirsiniz.</strong> </>,
+  "Defans": <>Defans oyuncusu seçimlerinde hem gol yememe (clean sheet) potansiyeli yüksek takımlara hem hücuma katkı sağlayan beklere hem de duran toptan goller atan stoperlere yönelmek puanınızı çoğaltacaktır. On altıncı hafta eşleşmelerine göre yaptığımız analizlerde öne çıkan isimleri sizin için derledik. <strong>Alanyaspor'un Galatasaray deplasmanında gol bulma ihtimali düşük. Masuaku hücum katkısıyla öne çıkarken rakip Eyüpspor, seçimi cazip kılıyor. Hücuma sık çıkan bekler ve duran toptan gol tehdidi Savic ile seçimleri tamamladık. Sakatlıkları ana sayfadan ve sosyal medya hesaplarımızdan takip edip kadronuzu güncelleyebilirsiniz.</strong> Konyaspor'dan defans hattını kurmak isteyenlere Andzouana eklemesini tavsiye ederiz. </>,
   
   "Orta Saha": <><strong>Konyaspor - Eyüpspor maçının Dompe'lik maç olacağını düşünüyorduk ama oyuncunun sakatlığı var ve genç Emir'e fırsat doğdu. Duran top kullanan, asist ve gol beklentisiyle Deniz Türüç bol puan getirebilir.</strong> Yanlarına oynadığı futbolu beğendiğimiz ve istatistiklerine bakarak etkili olabileceğine inandığımız orta alan oyuncularını ekledik. Listeye eklemek isteyip kararsız kaldığımız isimler ise; Yunus Akgün ve Skov Olsen.</>,
   
@@ -119,7 +119,7 @@ export default function HaftaninAnaliziSayfasi() {
   fontFamily: ICERIK_FONTU,
   width: '100%'
 }}>
-  <strong>Kadro Strateji Notu:</strong> Haftalık fantezi lig mücadelelerinde fark yaratabilecek oyuncu önerileri, kaptan seçimleri, bütçe dostu alternatifler oyun içi futbolcu fiyatlarıyla birlikte pozisyonlarına göre güncellenmektedir. Oyuncuların yanındaki Ⓚ işareti, eğer o mevkiden kaptan seçme düşünceniz varsa tavsiye niteliğindedir. Son güncelleme: 14.12.2026 14:26
+  <strong>Kadro Strateji Notu:</strong> Haftalık fantezi lig mücadelelerinde fark yaratabilecek oyuncu önerileri, kaptan seçimleri, bütçe dostu alternatifler oyun içi futbolcu fiyatlarıyla birlikte pozisyonlarına göre güncellenmektedir. Oyuncuların yanındaki Ⓚ işareti, eğer o mevkiden kaptan seçme düşünceniz varsa tavsiye niteliğindedir. Son güncelleme: 14.12.2026 22:26
 </div>
 
 

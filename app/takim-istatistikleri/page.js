@@ -7,32 +7,32 @@ import ScrollToTop from '../ScrollToTop';
 // 🏆 SEÇKİN TAKIM İSTATİSTİK VERİ HAVUZU (Savunma Odaklı xGA ve Yenilenen Sıralama)
 const TAKIM_ISTATISTIK_DATA = {
   "xG (Gol Beklentisi-Lig Toplamı)": [
-{ takim: "Galatasaray", deger: "30,0", ekBilgi: "1" },
-{ takim: "Fenerbahçe", deger: "29,0", ekBilgi: "5" },
-{ takim: "Beşiktaş", deger: "28,4", ekBilgi: "3" },
-{ takim: "Trabzonspor", deger: "26,9", ekBilgi: "2" },
-{ takim: "Amed SF", deger: "26,9", ekBilgi: "4" }
+{ takim: "Galatasaray", deger: "32,1", ekBilgi: "1" },
+{ takim: "Fenerbahçe", deger: "32,0", ekBilgi: "5" },
+{ takim: "Beşiktaş", deger: "31,4", ekBilgi: "3" },
+{ takim: "Amed SF", deger: "29,3", ekBilgi: "4" },
+{ takim: "Trabzonspor", deger: "27,8", ekBilgi: "2" }
   ],
   "xGA (Verilen Gol Beklentisi-Lig Toplamı)": [
-  { takim: "Beşiktaş", deger: "12,6", ekBilgi: "3" },
-  { takim: "Amed SF", deger: "14,2", ekBilgi: "4" },
-  { takim: "Kocaelispor", deger: "16,3", ekBilgi: "8" },
+  { takim: "Beşiktaş", deger: "13,7", ekBilgi: "3" },
+  { takim: "Amed SF", deger: "15,3", ekBilgi: "4" },
   { takim: "Galatasaray", deger: "17,1", ekBilgi: "1" },
-  { takim: "Konyaspor", deger: "17,4", ekBilgi: "14" }
+  { takim: "Kocaelispor", deger: "17,5", ekBilgi: "7" },
+  { takim: "Rizespor", deger: "18,1", ekBilgi: "9" }
   ],
   "Topla Oynama (Maç Başı Ortalama)": [
 { takim: "Beşiktaş", deger: "%61,5", ekBilgi: "3" },
-{ takim: "Galatasaray", deger: "%58,2", ekBilgi: "1" },
-{ takim: "Fenerbahçe", deger: "%57,7", ekBilgi: "5" },
-{ takim: "Trabzonspor", deger: "%54,6", ekBilgi: "2" },
-{ takim: "Ç. Rizespor", deger: "%52,6", ekBilgi: "9" }
+{ takim: "Galatasaray", deger: "%59,3", ekBilgi: "1" },
+{ takim: "Fenerbahçe", deger: "%57,5", ekBilgi: "5" },
+{ takim: "Trabzonspor", deger: "%54,0", ekBilgi: "2" },
+{ takim: "Rizespor", deger: "%52,0", ekBilgi: "9" }
   ],
   "Karşılıklı Gol (Lig Maçları)": [
-  { takim: "Kasımpaşa", deger: "%71", ekBilgi: "dep Erzurumspor" },
-  { takim: "Göztepe", deger: "%64", ekBilgi: "ev Konyaspor" },
-  { takim: "Amed SF", deger: "%64", ekBilgi: "dep Çorum FK" },
-  { takim: "Başakşehir", deger: "%64", ekBilgi: "dep Rizespor" },
-  { takim: "Galatasaray", deger: "%64", ekBilgi: "dep Eyüpspor" }
+  { takim: "Kasımpaşa", deger: "%67", ekBilgi: "ev Fenerbahçe" },
+  { takim: "Göztepe", deger: "%67", ekBilgi: "dep Amed SF" },
+  { takim: "Amed SF", deger: "%60", ekBilgi: "ev Göztepe" },
+  { takim: "Başakşehir", deger: "%60", ekBilgi: "ev Erzurumspor" },
+  { takim: "Galatasaray", deger: "%60", ekBilgi: "ev Alanyaspor" }
   ]
 };
 
@@ -107,7 +107,7 @@ export default function TakimlarIstatistikSayfasi() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Fantezi liglerde sadece oyuncu seçimi değil, oyuncuların formasını giydiği takımların oyun üstünlükleri ve zafiyetleri de önemlidir. Başarılı kadrolar kurmak adına takım istatistiklerini göz önünde bulundurmanızın faydalı olacağını düşünüyoruz. Tablolardaki 'dep' ve 'ev' karşılaşacakları takımlarla maçların nerede oynanacağıdır. Oyuncu istatistikleri için alttan ilgili düğmeye basıp diğer sayfaya geçebilirsiniz. <strong>Son güncelleme: 08.12.2026 01:11</strong>
+          Fantezi liglerde sadece oyuncu seçimi değil, oyuncuların formasını giydiği takımların oyun üstünlükleri ve zafiyetleri de önemlidir. Başarılı kadrolar kurmak adına takım istatistiklerini göz önünde bulundurmanızın faydalı olacağını düşünüyoruz. Tablolardaki 'dep' ve 'ev' karşılaşacakları takımlarla maçların nerede oynanacağıdır. Oyuncu istatistikleri için alttan ilgili düğmeye basıp diğer sayfaya geçebilirsiniz. <strong>Son güncelleme: 14.12.2026 23:01</strong>
         </div>
 
         {/* 🔄 İSTATİSTİKLER ALT SAYFA GEÇİŞ DÜĞMELERİ */}
@@ -161,7 +161,7 @@ export default function TakimlarIstatistikSayfasi() {
           "🧱", 
           "ist-takimxga",
           "Lig Sıralaması",
-          "Kalesinde rakiplerine en az net gol şansı tanıyan, savunma disiplini en yüksek takımların listesidir. Düşük xGA değerine sahip takımlar rakiplerine daha az gol pozisyonu verdiği için kaleci ve savunma oyuncusu seçimlerinde değerlendirilebilir. Beşiktaş'ın oyun anlayışı bu listede neden zirvede olduğunun en net göstergesi. FanteFut'un en favori savunma takımlarından Kocaelispor listede bu hafta 3. sırada. Sürpriz ise ligde 14. olan Konyaspor'un listeye girmesi."
+          "Kalesinde rakiplerine en az net gol şansı tanıyan, savunma disiplini en yüksek takımların listesidir. Düşük xGA değerine sahip takımlar rakiplerine daha az gol pozisyonu verdiği için kaleci ve savunma oyuncusu seçimlerinde değerlendirilebilir. Beşiktaş'ın oyun anlayışı bu listede neden zirvede olduğunun en net göstergesi. FanteFut'un en favori savunma takımlarından Kocaelispor listede bu hafta 4. sırada. Sürpriz ise ligde 9. olan Rizespor'un ilk 5'e girmesi. Fenerbahçe'yi merak edenlere; xGA:19.6 ile sekizinci en az."
         )}
 
         {/* 3. 👟 TOPLA OYNAMA TABLOSU */}
@@ -171,7 +171,7 @@ export default function TakimlarIstatistikSayfasi() {
           "👟", 
           "ist-toplaoynama",
           "Lig Sıralaması",
-          "Maç içerisinde topa daha fazla hükmeden ve pas trafiğini yönlendiren takımlar, doğrudan fantezi puan getirmeyeceği gibi hücum potansiyeli hakkında fikir verir. Büyük bütçeli ekipler topa yön verme konusunda ligin liderliğini üstlenirken, Recep Uçar ile Rizespor yakın takibini sürdürüyor ve orta saha tercihlerinde dikkat çekiyor."
+          "Maç içerisinde topa daha fazla hükmeden ve pas trafiğini yönlendiren takımlar, doğrudan fantezi puan getirmeyeceği gibi hücum potansiyeli hakkında fikir verir. Büyük bütçeli ekipler topa yön verme konusunda ligin liderliğini üstlenirken, Recep Uçar ile Rizespor yakın takibini sürdürüyor."
         )}
         
         {/* 4. 🤝 KARŞILIKLI GOL (KG) TABLOSU */}
@@ -181,7 +181,7 @@ export default function TakimlarIstatistikSayfasi() {
           "🤝", 
           "ist-takimkg",
           "Gelecek Maç",
-          "Hem hücumda üretken olan hem de kalesini kapatmakta zorlanan, yani maçları bol gollü geçen ekiplerin Karşılıklı Gol Var yüzdeleridir. Bu takımların sıradaki rakiplerine bakarak hem hücum hattından güvenle oyuncu seçebilir hem de gol yememe bonusu beklediğiniz kaleci ve stoper tercihlerinizde bu ekiplerden uzak durabilirsiniz. <strong>⚠️ Bu listedeki 5 takımın tamamının 14. hafta maçları KG oldu.</strong>"
+          "Hem hücumda üretken olan hem de kalesini kapatmakta zorlanan, yani maçları bol gollü geçen ekiplerin Karşılıklı Gol Var yüzdeleridir. Bu takımların sıradaki rakiplerine bakarak hem hücum hattından güvenle oyuncu seçebilir hem de gol yememe bonusu beklediğiniz kaleci ve stoper tercihlerinizde bu ekiplerden uzak durabilirsiniz. <strong>Amed SF - Göztepe maçı bu tabloya bakınca dikkat çekici olacak gibi görünüyor.</strong>"
         )}
 
         {/* 📝 SEO UYUMLU DETAYLI BİLGİLENDİRME METNİ */}
