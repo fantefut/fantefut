@@ -5,6 +5,18 @@ export const blogsData = [
     grupAdi: "Süper Lig 16. Hafta ve Fantezi Lig Analizi",
     yazilar: [
 {
+"tip": "gundem",
+"dugmeAdi": "16. Hafta Açılış Maçları Muhtemel 11'ler / Kart Sınırları ve Trabzonspor",
+"slug": "super-lig-16-hafta-muhtemel-11ler-kart-sinirlari-trabzonspor",
+"title": "Süper Lig 16. Hafta Açılış Maçları Muhtemel 11'leri, Kart Sınırları ve Trabzonspor'un Kızılyıldız Maçı",
+"description": "Süper Lig'de bu akşam oynanacak Kasımpaşa-Fenerbahçe ve Amed SF-Göztepe maçlarının muhtemel 11'leri, sarı kart sınırındaki oyuncular ve Trabzonspor'un Kızılyıldız karşılaşması detayları.",
+"content": [
+"Trendyol Süper Lig'de 16. hafta heyecanı bu akşam saat 20.00'de oynanacak iki kritik mücadeleyle başlıyor. Recep Tayyip Erdoğan Stadyumu'nda Fenerbahçe'yi konuk edecek Kasımpaşa'nın sahaya Gianniotis, Winck, Ilie, Arous, Ayberk, Baldursson, Mendes, Hajradinovic, Rak-Sakyi, Diarra ve Benedyczak 11'iyle çıkması beklenirken; lacivert-beyazlılarda sarı kart cezalısı Kerem kadroda yer almıyor. Konuk ekip Fenerbahçe'nin ise Ederson, Semedo, Skriniar, Ake, Brown, Kante, Guendouzi (İsmail), Greenwood, Oğuz Aydın (İrfan Can), Kerem Aktürkoğlu ve Vedat Muriqi muhtemel 11'iyle sahada olması öngörülüyor; sarı-lacivertlilerde sakatlıkları bulunan Marco Asensio ve Mert Hakan Yandaş forma giyemeyecek. Günün diğer maçında Göztepe'yi ağırlayacak Amed SF'de ise kart cezalısı Samuel Ballet ile sakatlıkları devam eden Ermal Krasniqi ve Ali Turap Bülbül'ün oynaması beklenmiyor. Ev sahibi Diyarbakır temsilcisinin Lafont, Cisse, Dellova, Bates, Umut Meraş, Raveloson, Furkan, Saba, Lutin, Yira Sor ve Gift Orban; konuk Göztepe'nin ise Arda, Taha, Bokele, Sonko, Matos, Rhaldney, Arda Okan, Akonnor, Antunes, Juan, Andre muhtemel 11'leriyle sahaya çıkması bekleniyor.",
+"Haftanın açılış maçları öncesinde hem Amed SF hem de Göztepe cephesinde sarı kart ceza sınırındaki oyuncuların çokluğu teknik heyetleri düşündürüyor. 17. hafta oynanacak zorlu Fenerbahçe deplasmanı öncesinde Amed SF'de tam 7 futbolcu kart sınırında bulunuyor: Kaleci Alban Lafont'un yanı sıra savunmadan David Bates, Mehmet Yeşil ve Umut Meraş, orta sahadan Rayan Raveloson, hücum hattından ise Gift Orban ile sakatlığı süren Ermal Krasniqi sınırda yer alıyor. Göztepe cephesinde ise 5 oyuncu sarı kart ceza sınırında; sarı-kırmızılılarda Arda Okan, Antunes, Juan, Sinclair ve Rhaldney bu akşam kart görmeleri halinde 17. haftada Beşiktaş karşısında cezalı duruma düşecek. Ayrıca Fenerbahçe'de de Milan Skriniar, Nelson Semedo ve Mason Greenwood kart sınırında bulunuyor.",
+"Avrupa arenasındaki temsilcimiz Trabzonspor ise UEFA Avrupa Konferans Ligi lig aşamasının 6. ve son haftasında deplasmanda Sırbistan ekibi Kızılyıldız'a 2-1 mağlup oldu. Bordo-mavililer 43. dakikada Folcarelli'nin golüyle ilk yarıyı 1-0 önde kapatsa da ikinci yarıda 64. dakikada Dieng ve 85. dakikada Tomas Handel'in gollerine engel olamayınca sahadan puansız ayrıldı; ancak lig aşamasını 12 puanla 7. sırada tamamlayarak doğrudan son 16 turuna yükselmeyi başardı. Karşılaşmada sakatlıklarını atlatan isimlerden Aral Şimşir 70. dakikada Saviolo'nun yerine, Dju Franculino ise 81. dakikada Paul Onuachu'nun yerine oyuna dahil olarak formasına kavuştu. Aral Şimşir 83. dakikada Dju'nun pasıyla gole çok yaklaşsa da sert şutu üst direkten döndü."
+]
+},
+{
   "tip": "gundem",
   "dugmeAdi": "16. Hafta Öncesi Sakat - Cezalılar / Yapay Zekanın Güncel xG ve xA Beklentileri",
   "slug": "sakat-cezalilar-yapay-zeka-xg-xa-16-hafta",
