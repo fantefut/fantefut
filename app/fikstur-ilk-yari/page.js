@@ -180,8 +180,8 @@ const DATA = {
     "Gaziantep FK 1-3 Beşiktaş | Pazartesi 20:00"
   ],
   "16. Hafta": [
-    "Kasımpaşa-Fenerbahçe | Cuma 20:00",
-    "Amed SF-Göztepe | Cuma 20:00",
+    "Kasımpaşa 0-0 Fenerbahçe | Cuma 20:00",
+    "Amed SF 3-0 Göztepe | Cuma 20:00",
     "Konyaspor-Eyüpspor | Cumartesi 13:30",
     "Başakşehir-Erzurumspor | Cumartesi 16:00",
     "Galatasaray-Alanyaspor | Cumartesi 19:00",
@@ -392,7 +392,7 @@ export default function FiksturIlkYariSayfasi() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Süper Lig'in ilk yarısında oynanan maçların sonuçlarını ve kalan haftaların fikstürünü inceleyin. Takımların karşılaşma tarihlerini, maç saatlerini ve geçmiş skorlarını takip ederek sezonun ilk devresindeki fikstür akışını görüntüleyin. <strong>Son güncelleme: 14.12.2026 22:02</strong>
+          Süper Lig'in ilk yarısında oynanan maçların sonuçlarını ve kalan haftaların fikstürünü inceleyin. Takımların karşılaşma tarihlerini, maç saatlerini ve geçmiş skorlarını takip ederek sezonun ilk devresindeki fikstür akışını görüntüleyin. <strong>Son güncelleme: 18.12.2026 21:02</strong>
         </div>
 
         {/* 🔄 ORTALI MOBİL GEÇİŞ KÖPRÜSÜ */}
