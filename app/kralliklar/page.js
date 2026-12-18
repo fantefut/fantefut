@@ -6,7 +6,7 @@ import ScrollToTop from '../ScrollToTop';
 
 // TFF ve Oyuncu Performans Verileri Sezonu Güncel Verileri
 const GOL_KRALLIGI = [
-  { sira: 1, oyuncu: "Gift Orban", takim: "Amed SF", istatistik: 14 },
+  { sira: 1, oyuncu: "Gift Orban", takim: "Amed SF", istatistik: 16 },
   { sira: 2, oyuncu: "Dusan Vlahovic", takim: "Beşiktaş", istatistik: 14 },
   { sira: 3, oyuncu: "Mohamed Salah", takim: "Trabzonspor", istatistik: 11 },
   { sira: 4, oyuncu: "Greenwood", takim: "Fenerbahçe", istatistik: 10 },
@@ -71,7 +71,7 @@ export default function KralliklarSayfasi() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Süper Lig gol ve asist krallığı sıralamalarını inceleyerek sezonun en skorer oyuncularını takip edin. Gol ve asist sayılarını karşılaştırın, fantezi lig kadronuz için skor katkısı yüksek oyuncuları değerlendirin. <strong>Son güncelleme: 14.12.2026 22:13</strong>
+          Süper Lig gol ve asist krallığı sıralamalarını inceleyerek sezonun en skorer oyuncularını takip edin. Gol ve asist sayılarını karşılaştırın, fantezi lig kadronuz için skor katkısı yüksek oyuncuları değerlendirin. <strong>Son güncelleme: 18.12.2026 22:08</strong>
         </div>
 
         {/* ⚽ 10 Satırlık Genişletilmiş Gol Krallığı Tablosu */}
@@ -180,7 +180,7 @@ export default function KralliklarSayfasi() {
             Haftalık Gelişmeler
           </h2>
           <p style={{ fontSize: '11px', color: '#475569', lineHeight: '1.6', margin: 0 }}>
-            <strong>15. hafta</strong> kadroları için kaptan önerimiz Orban, Çorum FK karşısında attığı gollerle, gol krallığında zirveye yerleşti ama Vlahovic haftanın son maçında gol atarak Orban ile eşitledi. Orta saha için ilk sıradaki önerimiz Sara, Eyüpspor maçını 1 gol 1 asistle tamamladı ve 7 asist ile krallıkta zirveye oturdu. Forvet önerilerimizde üçüncü sırada bulunan Juan iki gol atarak 9'a geldi. Deniz Türüç, Göztepe deplasmanında yaptığı asistle 5'e ulaştı ve listeye girdi. Forvet önerimiz Vedat derbide golünü atıp 8'e yükselirken orta saha önerimiz Greenwood 1 gol 1 asistle maça damga vurdu ve iki listede de yükseldi. Salah da golünü attı ve 3. sırada bulunuyor krallıkta. <strong>14. haftanın</strong> öne çıkan gelişmelerine baktığımızda; Brnic ve Oğuz Aydın 6'şar asistle liderliğe ortak oldular. Greenwood ise gol sayısını 9'a çıkardı. Trossard asistlerini 5'lerken, Salah 10 gole ulaşarak tek başına 3.lük koltuğuna oturdu gol krallığında.
+            <strong>16. hafta</strong> açılış maçında duble yapan Orban, Vlahovic'le eşitliği bozdu ve krallıkta zirvenin 16 golle tek sahibi konumunda. Dia Saba ise 7 gol 4 asiste ulaştı. <strong>15. hafta</strong> kadroları için kaptan önerimiz Orban, Çorum FK karşısında attığı gollerle, gol krallığında zirveye yerleşti ama Vlahovic haftanın son maçında gol atarak Orban ile eşitledi. Orta saha için ilk sıradaki önerimiz Sara, Eyüpspor maçını 1 gol 1 asistle tamamladı ve 7 asist ile krallıkta zirveye oturdu. Forvet önerilerimizde üçüncü sırada bulunan Juan iki gol atarak 9'a geldi. Deniz Türüç, Göztepe deplasmanında yaptığı asistle 5'e ulaştı ve listeye girdi. Forvet önerimiz Vedat derbide golünü atıp 8'e yükselirken orta saha önerimiz Greenwood 1 gol 1 asistle maça damga vurdu ve iki listede de yükseldi. Salah da golünü attı ve 3. sırada bulunuyor krallıkta. <strong>14. haftanın</strong> öne çıkan gelişmelerine baktığımızda; Brnic ve Oğuz Aydın 6'şar asistle liderliğe ortak oldular. Greenwood ise gol sayısını 9'a çıkardı. Trossard asistlerini 5'lerken, Salah 10 gole ulaşarak tek başına 3.lük koltuğuna oturdu gol krallığında.
           </p>
         </div>
 
