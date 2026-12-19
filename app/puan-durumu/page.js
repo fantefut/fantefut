@@ -5,9 +5,9 @@ import { Navbar, Header, Footer, BAŞLIK_FONTU, ICERIK_FONTU } from '../utils';
 import ScrollToTop from '../ScrollToTop';
 
 
-// 📊 GÜNCELLENMİŞ EN SON VERİ HAVUZU (Amed SF 3-0 Göztepe, Kasımpaşa 0-0 Fenerbahçe, Konyaspor 1-0 Eyüpspor, Başakşehir 1-1 Erzurumspor FK Eklendi)
+// 📊 GÜNCELLENMİŞ EN SON VERİ HAVUZU (Galatasaray 1-0 Alanyaspor, Amed SF 3-0 Göztepe, Kasımpaşa 0-0 Fenerbahçe, Konyaspor 1-0 Eyüpspor, Başakşehir 1-1 Erzurumspor FK Eklendi)
 const PUAN_DATA = [
-  { sira: 1, takim: "Galatasaray", o: 15, g: 12, b: 2, m: 1, ag: 37, yg: 19, av: 18, p: 38 },
+  { sira: 1, takim: "Galatasaray", o: 16, g: 13, b: 2, m: 1, ag: 38, yg: 19, av: 19, p: 41 }, // 🟢 3 puan aldı, averajını +19'a çıkardı ve 41 puanla liderliğini sürdürdü.
   { sira: 2, takim: "Trabzonspor", o: 15, g: 11, b: 1, m: 3, ag: 32, yg: 11, av: 21, p: 34 },
   { sira: 3, takim: "Amed SF", o: 16, g: 10, b: 3, m: 3, ag: 38, yg: 19, av: 19, p: 33 }, // 🟢 3 puan aldı, averajını +19'a çıkardı ve Beşiktaş'ı geçerek 3. sıraya yükseldi.
   { sira: 4, takim: "Beşiktaş", o: 15, g: 10, b: 2, m: 3, ag: 37, yg: 18, av: 19, p: 32 }, // 🔽 4. sıraya geriledi.
@@ -21,14 +21,11 @@ const PUAN_DATA = [
   { sira: 12, takim: "Çorum FK", o: 15, g: 5, b: 1, m: 9, ag: 23, yg: 33, av: -10, p: 16 }, // 🔽 12. sıraya geriledi.
   { sira: 13, takim: "Erzurumspor FK", o: 16, g: 4, b: 4, m: 8, ag: 13, yg: 25, av: -12, p: 16 }, // 🟡 1 puan aldı, Gençlerbirliği'ni geçerek averaj farkıyla 13. sıraya yükseldi.
   { sira: 14, takim: "Gençlerbirliği", o: 15, g: 4, b: 3, m: 8, ag: 15, yg: 26, av: -11, p: 15 }, // 🔽 14. sıraya geriledi.
-  { sira: 15, takim: "Alanyaspor", o: 15, g: 3, b: 4, m: 8, ag: 13, yg: 25, av: -12, p: 13 },
+  { sira: 15, takim: "Alanyaspor", o: 16, g: 3, b: 4, m: 9, ag: 13, yg: 26, av: -13, p: 13 }, // 🔴 Mağlup oldu, averajı -13'e düştü ve 15. sırada kaldı.
   { sira: 16, takim: "Samsunspor", o: 15, g: 4, b: 1, m: 10, ag: 19, yg: 36, av: -17, p: 13 },
   { sira: 17, takim: "Gaziantep FK", o: 15, g: 2, b: 2, m: 11, ag: 11, yg: 27, av: -16, p: 8 },
   { sira: 18, takim: "Eyüpspor", o: 16, g: 1, b: 1, m: 14, ag: 4, yg: 41, av: -37, p: 4 } // 🔴 Mağlup oldu, averajı -37'ye düştü ve 18. sırada kaldı.
 ];
-
-
-
 
 
 
@@ -71,7 +68,7 @@ export default function PuanDurumuSayfasi() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Süper Lig güncel puan durumunu, takımların galibiyet, beraberlik, mağlubiyet, attığı ve yediği gol sayılarını inceleyin. Şampiyonluk yarışı, Avrupa kupaları sıralaması ve küme düşme hattını takip ederek fantezi lig kadronuz için takım değerlendirmeleri yapın. <strong>Son güncelleme: 19.12.2026 17:55</strong>
+          Süper Lig güncel puan durumunu, takımların galibiyet, beraberlik, mağlubiyet, attığı ve yediği gol sayılarını inceleyin. Şampiyonluk yarışı, Avrupa kupaları sıralaması ve küme düşme hattını takip ederek fantezi lig kadronuz için takım değerlendirmeleri yapın. <strong>Son güncelleme: 19.12.2026 20:20</strong>
         </div>
 {/* 📱 GÜNCEL PUAN CETVELİ TABLOSU */}
         <div style={{ width: '100%', boxShadow: '0 1px 3px rgba(0,0,0,0.05)', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
@@ -149,7 +146,7 @@ export default function PuanDurumuSayfasi() {
           color: '#475569',
           fontFamily: ICERIK_FONTU
         }}>
-          <strong>Puan Durumu ve Fantezi Lig Değerlendirmesi:</strong> Takımların ligdeki konumları, maç motivasyonları ve sezon hedefleri fantezi lig tercihlerini etkileyebilir. Şampiyonluk ve Avrupa mücadelesi veren ekiplerin yanı sıra küme düşme hattındaki takımların performanslarını da takip etmek önemlidir. Puan durumunu takım formu, iç saha ve deplasman istatistikleriyle birlikte değerlendirerek haftalık kadronuz için daha faydalı tercihler yapabilirsiniz. <strong>16. haftanın</strong> açılış gününde Amed SF, Göztepe'yi 3-0 mağlup ederken Kasımpaşa - Fenerbahçe maçından gol sesi çıkmadı. Avrupa potasında Galatasaray, Trabzonspor, Beşiktaş ve Amed SF bulunuyor. Düşme potasında ise Samsunspor, Gaziantep FK ve son sırada bitirmesine kesin gözüyle bakılan Eyüpspor var.
+          <strong>Puan Durumu ve Fantezi Lig Değerlendirmesi:</strong> Takımların ligdeki konumları, maç motivasyonları ve sezon hedefleri fantezi lig tercihlerini etkileyebilir. Şampiyonluk ve Avrupa mücadelesi veren ekiplerin yanı sıra küme düşme hattındaki takımların performanslarını da takip etmek önemlidir. Puan durumunu takım formu, iç saha ve deplasman istatistikleriyle birlikte değerlendirerek haftalık kadronuz için daha faydalı tercihler yapabilirsiniz. <strong>16. haftanın</strong> açılış gününde Amed SF, Göztepe'yi 3-0 mağlup ederken Kasımpaşa - Fenerbahçe maçından gol sesi çıkmadı. Lider evinde hata yapmadı. Avrupa potasında Galatasaray, Trabzonspor, Beşiktaş ve Amed SF bulunuyor. Düşme potasında ise Samsunspor, Gaziantep FK ve son sırada bitirmesine kesin gözüyle bakılan Eyüpspor var.
         </div>
 
         <Footer />

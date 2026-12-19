@@ -13,10 +13,10 @@ const SUPER_LIG_TAKIMLARI = [
 ];
 
 const ILK_OYUNCULAR = {
-  "Alanyaspor": "Yusuf - Sakat - Adale - Ocak ayı\nİbrahim - Sakat - Adale - Ocak ayı", "Amed Sportif Faaliyetler": "Bates - Şüpheli - Sağlık prob. - Belli değil\nAli Turap - Sakat - Adale - Belli değil\nBerk - Şüpheli - Uyluk - Belli değil\nDiagne - Ayrıldı - Bilinmiyor - Fesih", "Başakşehir": "Umut - Cezalı - Sarı kart - 18. hafta\nBrnic - Şüpheli - Belli değil - Belli değil\nEmin - Sakat - Ameliyat - Sezon sonu\nOperi - Sakat - Ameliyat - Mart ayı\nYusuf - Sakat - Menisküs - Aralık sonu\nFayzullayev - Şüpheli - Belli değil - Belli değil", "Beşiktaş": "Trossard - Şüpheli - Uyluk - Belli değil\nNdidi - Şüpheli - Adale - Belli değil\nAgbadou - Sakat - Bilek - Mart ayı", "Çorum FK": "Ramirez - Cezalı - Kırmızı kart - 18. hafta\nCengiz - Şüpheli - Belli değil - Belli değil\nBerat - Sakat - Adale - Ocak ayı\nGökhan - Sakat - Adale - Belli değil\nEmircan - Sakat - Rehab. - Nisan ayı", 
+  "Alanyaspor": "Maestro - Cezalı - Sarı kart - 18. hafta\nHwang - Sakat - İç yan bağ - Belli değil\nYusuf - Sakat - Adale - Ocak ayı\nİbrahim - Sakat - Adale - Ocak ayı", "Amed Sportif Faaliyetler": "Bates - Şüpheli - Sağlık prob. - Belli değil\nAli Turap - Sakat - Adale - Belli değil\nBerk - Şüpheli - Uyluk - Belli değil\nDiagne - Ayrıldı - Bilinmiyor - Fesih", "Başakşehir": "Umut - Cezalı - Sarı kart - 18. hafta\nBrnic - Şüpheli - Belli değil - Belli değil\nEmin - Sakat - Ameliyat - Sezon sonu\nOperi - Sakat - Ameliyat - Mart ayı\nYusuf - Sakat - Menisküs - Aralık sonu\nFayzullayev - Şüpheli - Belli değil - Belli değil", "Beşiktaş": "Trossard - Şüpheli - Uyluk - Belli değil\nNdidi - Şüpheli - Adale - Belli değil\nAgbadou - Sakat - Bilek - Mart ayı", "Çorum FK": "Ramirez - Cezalı - Kırmızı kart - 18. hafta\nCengiz - Şüpheli - Belli değil - Belli değil\nBerat - Sakat - Adale - Ocak ayı\nGökhan - Sakat - Adale - Belli değil\nEmircan - Sakat - Rehab. - Nisan ayı", 
   "Erzurumspor FK": "Cardoso - Cezalı - Sarı kart - 18. hafta\nMustafa - Cezalı - Kırmızı kart - 18. hafta\nKerk - Şüpheli - Belli değil - Beli değil\nAkhundzada - Şüpheli - Belli değil - Beli değil\nMujakic - Şüpheli - Belli değil - Beli değil\nEbosele - Sakat - Hamstring - Ocak ayı", "Eyüpspor": "Sadia - Şüpheli - Omuz - Belli değil\nMoldovan - Kadro dışı - Yönetim - Transfer\nEl Yamiq - Kadro dışı - Yönetim - Transfer\nSabiri - Kadro dışı - Yönetim - Transfer\nBoutobba - Kadro dışı - Yönetim - Transfer\nMichalak - Şüpheli - Belli değil - Belli değil", 
   "Fenerbahçe": "Greenwood - Cezalı - Sarı kart - 18. hafta\nSemedo - Hasta - Belli değil - Belli değil\nMert Hakan - Şüpheli - Adale - Belli değil\nOosterwolde - Liste dışı - Ameliyat oldu - Aralık ayı\nAsensio - Sakat - Diz - Ocak sonu\nAmara Diouf - Liste dışı - Özel program - Belli değil",
-  "Galatasaray": "Osimhen - Sakat - Rehab. - Ocak ayı\nLeao - Sakat - Adale - Aralık sonu", "Gaziantep FK": "Tobiasz - Şüpheli - Belli değil - Belli değil\nFuat Bavuk - Şüpheli - Maç ritmi - Belli değil\nStewart - Şüpheli - Belli değil - Belli değil\nPerez - Şüpheli - Belli değil - Belli değil", 
+  "Galatasaray": "Sallai - Cezalı - Sarı kart - 18. hafta\nOsimhen - Sakat - Rehab. - Ocak ayı\nLeao - Sakat - Adale - Aralık sonu", "Gaziantep FK": "Tobiasz - Şüpheli - Belli değil - Belli değil\nFuat Bavuk - Şüpheli - Maç ritmi - Belli değil\nStewart - Şüpheli - Belli değil - Belli değil\nPerez - Şüpheli - Belli değil - Belli değil", 
   "Gençlerbirliği": "Niasse - Cezalı - Sarı kart - 17.hafta\nOğulcan - Cezalı - Hakaret - 18. hafta\nGouveia - Şüpheli - Belli değil - Belli deği\nGoutas - Sakat - Çapraz bağ - Sezon sonu", 
   "Göztepe": "Antunes - Cezalı - Sarı kart - 18. hafta\nAnjorin - Şüpheli - Belli değil - Belli değil\nMiroshi - Sakat - Adale - Şubat ayı\nLuka - Kadro dışı - Soruşturma - Belli değil\nFurkan B. - Sakat - Belli değil - Belli değil\nEfkan - Şüpheli - Belli değil - Belli değil\nGökdeniz - Şüpheli - Belli değil - Belli değil\nAndre - Şüpheli - Belli değil - Belli değil", 
   "Kasımpaşa": "Rak Sakyi - Sakat - Belli değil - Belli değil\nKamil Ahmet - Sakat - Aşil - Sezon sonu\nMouanga - Şüpheli - Belli değil - Belli değil", "Kocaelispor": "Jovanovic - Ayrıldı - Belli değil - Fesih\nAgyei - Sakat - Uyluk - Ocak ayı\nShow - Şüpheli - Adale - Belli değil\nHaidara - Sakat - Tendon - Ocak ayı", "Konyaspor": "Arif - Cezalı - Kırmızı kart - 17. hafta\nColley - Sakat - Diz - Ocak ayı\nAdil - Sakat - Çapraz bağ - Sezon sonu\nAwaziem - Sakat - Hamstring - Ocak ayı", "Rizespor": "Laci - Şüpheli - Belli değil - Belli değil\nSagnan - Sakat - Belli değil - Belli değil\nZafer - Şüpheli - Belli değil - Belli değil\nMocsi - Şüpheli - Belli değil - Belli değil\nCan - Sakat - Fbf - Ocak ayı\nMihaila - Şüpheli - Belli değil - Belli değil\nTaha - Şüpheli - Belli değil - Belli değil", "Samsunspor": "Mendes - Cezalı - Kırmızı kart - 17. hafta\nCelil - Şüpheli - Uyluk - Belli değil", "Trabzonspor": "Salah - Şüpheli - Uyluk - Belli değil\nFabinho - Cezalı - Sarı kart - 17. hafta\nOkay - Sakat - Bireysel - 2027"
@@ -104,7 +104,7 @@ export default function Home() {
   fontFamily: ICERIK_FONTU,
   width: '100%'
 }}>
-  Süper Lig sakat ve cezalı oyuncular listesiyle takımların eksiklerini takip edin. Sakat, cezalı, şüpheli ve kadro dışı futbolcuları, sarı kart sınırındaki oyuncuları ve olası dönüş tarihlerini inceleyerek fantezi lig kadronuzu daha bilinçli oluşturun. Veriler, kulüplerin resmi açıklamaları ve muhabirlerin aktardığı bilgilere göre güncellenmektedir. <strong>Son güncelleme: 19.12.2026 17:49</strong>
+  Süper Lig sakat ve cezalı oyuncular listesiyle takımların eksiklerini takip edin. Sakat, cezalı, şüpheli ve kadro dışı futbolcuları, sarı kart sınırındaki oyuncuları ve olası dönüş tarihlerini inceleyerek fantezi lig kadronuzu daha bilinçli oluşturun. Veriler, kulüplerin resmi açıklamaları ve muhabirlerin aktardığı bilgilere göre güncellenmektedir. <strong>Son güncelleme: 19.12.2026 20:13</strong>
 </div>
 
         {/* Tüm takımların listelendiği ana döngü */}
@@ -143,7 +143,7 @@ export default function Home() {
           flexDirection: 'column',
           gap: '8px' // Takımlar arasındaki dikey boşluk (6px-10px arası değiştirebilirsin)
         }}>
-          <li><strong style={{ color: '#1e293b' }}>Alanyaspor:</strong> Aliti, Maestro</li>
+          <li><strong style={{ color: '#1e293b' }}>Alanyaspor:</strong> Aliti</li>
           <li><strong style={{ color: '#1e293b' }}>Amed Sportif Faaliyetler:</strong> Bates, Orban, Ermal Krasniqi, Rayan Raveloson, Lafont, Umut, Mehmet</li>
           <li><strong style={{ color: '#1e293b' }}>Başakşehir:</strong> Saba, Ousseynou Ba, Oliver Kemen</li>
           <li><strong style={{ color: '#1e293b' }}>Beşiktaş:</strong> Emirhan Topçu, Murillo, Salih</li>
@@ -151,7 +151,7 @@ export default function Home() {
           <li><strong style={{ color: '#1e293b' }}>Erzurumspor FK:</strong> Eren</li>
           <li><strong style={{ color: '#1e293b' }}>Eyüpspor:</strong> Anıl Yaşar</li>
           <li><strong style={{ color: '#1e293b' }}>Fenerbahçe:</strong> Milan Skriniar, Nélson Semedo</li>
-          <li><strong style={{ color: '#1e293b' }}>Galatasaray:</strong> Barış Alper, Roland Sallai, Rafael Leão</li>
+          <li><strong style={{ color: '#1e293b' }}>Galatasaray:</strong> Barış Alper, Rafael Leão</li>
           <li><strong style={{ color: '#1e293b' }}>Gaziantep FK:</strong> Hansen, Sorescu, Kacper Kozłowski, Camara, Meleke</li>
           <li><strong style={{ color: '#1e293b' }}>Gençlerbirliği:</strong> Traore, Pereira</li>
           <li><strong style={{ color: '#1e293b' }}>Göztepe:</strong> Arda Okan Kurtulan, Akonnor, Juan, Sinclair Armstrong, Rhaldney</li>
