@@ -104,7 +104,7 @@ export default function Home() {
   fontFamily: ICERIK_FONTU,
   width: '100%'
 }}>
-  Süper Lig sakat ve cezalı oyuncular listesiyle takımların eksiklerini takip edin. Sakat, cezalı, şüpheli ve kadro dışı futbolcuları, sarı kart sınırındaki oyuncuları ve olası dönüş tarihlerini inceleyerek fantezi lig kadronuzu daha bilinçli oluşturun. Veriler, kulüplerin resmi açıklamaları ve muhabirlerin aktardığı bilgilere göre güncellenmektedir. <strong>Son güncelleme: 18.12.2026 13:52</strong>
+  Süper Lig sakat ve cezalı oyuncular listesiyle takımların eksiklerini takip edin. Sakat, cezalı, şüpheli ve kadro dışı futbolcuları, sarı kart sınırındaki oyuncuları ve olası dönüş tarihlerini inceleyerek fantezi lig kadronuzu daha bilinçli oluşturun. Veriler, kulüplerin resmi açıklamaları ve muhabirlerin aktardığı bilgilere göre güncellenmektedir. <strong>Son güncelleme: 19.12.2026 13:52</strong>
 </div>
 
         {/* Tüm takımların listelendiği ana döngü */}
