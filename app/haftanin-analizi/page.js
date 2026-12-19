@@ -16,7 +16,7 @@ const REHBER_DATA = {
     { isim: "Tomasson Ⓚ", takim: "Samsunspor", fiyat: "4.5M" },
     { isim: "Pina", takim: "Trabzonspor", fiyat: "5M" },
     { isim: "Mithat", takim: "Rizespor", fiyat: "4.5M" },
-    { isim: "Sallai", takim: "Galatasaray", fiyat: "5M" },
+    { isim: "Davinson", takim: "Galatasaray", fiyat: "5.5M" },
     { isim: "Abdülkerim", takim: "Galatasaray", fiyat: "5.5M" },
     { isim: "Ariss", takim: "Rizespor", fiyat: "4.5M" },
     { isim: "Savic", takim: "Trabzonspor", fiyat: "4.5M" },
@@ -45,7 +45,7 @@ const REHBER_DATA = {
 const REHBER_ANALIZLERI = {
   "Kaleci": <>Haftalık kaleci performans analizlerinde; o haftaki rakipleri, kurtarış yüzdeleri ve takımların savunma direnci çok önemlidir. <strong>Erzurumspor'un ev sahibi olmasına rağmen Trabzonspor karşısında fazla pozisyon bulamayacağını düşünüyoruz hücum istatistiklerine bakınca, o yüzden Onana ilk tercihimiz.</strong> Rakiplerine karşı kuvvetli gördüğümüz ekiplerin kalecileri ile seçimleri tamamladık.</>,
   
-  "Defans": <>Defans oyuncusu seçimlerinde hem gol yememe (clean sheet) potansiyeli yüksek takımlara hem hücuma katkı sağlayan beklere hem de duran toptan goller atan stoperlere yönelmek puanınızı çoğaltacaktır. On yedinci hafta eşleşmelerine göre yaptığımız analizlerde öne çıkan isimleri sizin için derledik. <strong>Favori gördüğümüz takımların hücuma katkı sağlayan beklerine öncelik verdik. Yanlarına takımlarının gol yeme ihtimali düşük ve duran toptan kafa tehdidi olan stoperleri ekledik. Sakatlıkları ana sayfadan ve sosyal medya hesaplarımızdan takip edip kadronuzu güncelleyebilirsiniz.</strong> Konyaspor'dan defans hattını kurmak isteyenlere Andzouana eklemesini tavsiye ederiz. </>,
+  "Defans": <>Defans oyuncusu seçimlerinde hem gol yememe (clean sheet) potansiyeli yüksek takımlara hem hücuma katkı sağlayan beklere hem de duran toptan goller atan stoperlere yönelmek puanınızı çoğaltacaktır. On yedinci hafta eşleşmelerine göre yaptığımız analizlerde öne çıkan isimleri sizin için derledik. <strong>Favori gördüğümüz takımların hücuma katkı sağlayan beklerine öncelik verdik. Yanlarına takımlarının gol yeme ihtimali düşük ve duran toptan kafa tehdidi olan stoperleri ekledik. Sakatlıkları ana sayfadan ve sosyal medya hesaplarımızdan takip edip kadronuzu güncelleyebilirsiniz.</strong> </>,
   
   "Orta Saha": <><strong>Samsunspor ve Trabzonspor'dan maçın hızını arttıran oyuncuları, Beşiktaş ve Rize'den oyun kurucu - uzaktan şut tehdidi olan oyuncuları tercih ettik.</strong> Yanlarına oynadığı futbolu beğendiğimiz ve istatistiklerine bakarak etkili olabileceğine inandığımız orta alan oyuncularını ekledik.</>,
   
@@ -119,7 +119,7 @@ export default function HaftaninAnaliziSayfasi() {
   fontFamily: ICERIK_FONTU,
   width: '100%'
 }}>
-  <strong>Kadro Strateji Notu:</strong> Haftalık fantezi lig mücadelelerinde fark yaratabilecek oyuncu önerileri, kaptan seçimleri, bütçe dostu alternatifler oyun içi futbolcu fiyatlarıyla birlikte pozisyonlarına göre güncellenmektedir. Oyuncuların yanındaki Ⓚ işareti, eğer o mevkiden kaptan seçme düşünceniz varsa tavsiye niteliğindedir. Son güncelleme: 19.12.2026 16:05
+  <strong>Kadro Strateji Notu:</strong> Haftalık fantezi lig mücadelelerinde fark yaratabilecek oyuncu önerileri, kaptan seçimleri, bütçe dostu alternatifler oyun içi futbolcu fiyatlarıyla birlikte pozisyonlarına göre güncellenmektedir. Oyuncuların yanındaki Ⓚ işareti, eğer o mevkiden kaptan seçme düşünceniz varsa tavsiye niteliğindedir. Son güncelleme: 19.12.2026 21:55
 </div>
 
 
