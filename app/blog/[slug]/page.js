@@ -59,7 +59,7 @@ export async function generateMetadata({ params }) {
     title: `${bulunanYazi.title} - FanteFut Tüyolar`,
     description: bulunanYazi.description,
     alternates: {
-      canonical: `https://fantefut.com{slug}`,
+      canonical: `https://fantefut.com/blog/${slug}`,
     }
   };
 }
