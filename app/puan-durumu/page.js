@@ -8,14 +8,14 @@ import ScrollToTop from '../ScrollToTop';
 // 📊 GÜNCELLENMİŞ EN SON VERİ HAVUZU (Beşiktaş 2-0 Rizespor Eklendi)
 const PUAN_DATA = [
   { sira: 1, takim: "Galatasaray", o: 16, g: 12, b: 3, m: 1, ag: 38, yg: 20, av: 18, p: 39 },
-  { sira: 2, takim: "Beşiktaş", o: 16, g: 11, b: 2, m: 3, ag: 39, yg: 18, av: 21, p: 35 }, // 🟢 3 puan aldı, averajını +21'e çıkardı ve 2. sıraya yükseldi.
+  { sira: 2, takim: "Beşiktaş", o: 16, g: 11, b: 2, m: 3, ag: 40, yg: 18, av: 22, p: 35 }, // 🟢 3 puan aldı, averajını +21'e çıkardı ve 2. sıraya yükseldi.
   { sira: 3, takim: "Trabzonspor", o: 15, g: 11, b: 1, m: 3, ag: 32, yg: 11, av: 21, p: 34 }, // 🔽 3. sıraya geriledi.
   { sira: 4, takim: "Amed SF", o: 16, g: 10, b: 3, m: 3, ag: 38, yg: 19, av: 19, p: 33 }, // 🔽 4. sıraya geriledi.
   { sira: 5, takim: "Fenerbahçe", o: 16, g: 8, b: 4, m: 4, ag: 39, yg: 15, av: 24, p: 28 },
   { sira: 6, takim: "Kasımpaşa", o: 16, g: 7, b: 7, m: 2, ag: 23, yg: 16, av: 7, p: 28 },
   { sira: 7, takim: "Kocaelispor", o: 15, g: 8, b: 3, m: 4, ag: 20, yg: 14, av: 6, p: 27 },
   { sira: 8, takim: "Başakşehir", o: 16, g: 7, b: 4, m: 5, ag: 31, yg: 25, av: 6, p: 25 },
-  { sira: 9, takim: "Rizespor", o: 16, g: 7, b: 2, m: 7, ag: 22, yg: 23, av: -1, p: 23 }, // 🔴 Mağlup oldu, averajı -1'e düştü ve 9. sırada kaldı.
+  { sira: 9, takim: "Rizespor", o: 16, g: 7, b: 2, m: 7, ag: 22, yg: 24, av: -2, p: 23 }, // 🔴 Mağlup oldu, averajı -1'e düştü ve 9. sırada kaldı.
   { sira: 10, takim: "Göztepe", o: 16, g: 6, b: 4, m: 6, ag: 27, yg: 25, av: 2, p: 22 },
   { sira: 11, takim: "Gençlerbirliği", o: 16, g: 5, b: 3, m: 8, ag: 17, yg: 27, av: -10, p: 18 },
   { sira: 12, takim: "Konyaspor", o: 16, g: 5, b: 2, m: 9, ag: 14, yg: 22, av: -8, p: 17 },
@@ -68,7 +68,7 @@ export default function PuanDurumuSayfasi() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Süper Lig güncel puan durumunu, takımların galibiyet, beraberlik, mağlubiyet, attığı ve yediği gol sayılarını inceleyin. Şampiyonluk yarışı, Avrupa kupaları sıralaması ve küme düşme hattını takip ederek fantezi lig kadronuz için takım değerlendirmeleri yapın. <strong>Son güncelleme: 20.12.2026 20:29</strong>
+          Süper Lig güncel puan durumunu, takımların galibiyet, beraberlik, mağlubiyet, attığı ve yediği gol sayılarını inceleyin. Şampiyonluk yarışı, Avrupa kupaları sıralaması ve küme düşme hattını takip ederek fantezi lig kadronuz için takım değerlendirmeleri yapın. <strong>Son güncelleme: 20.12.2026 20:47</strong>
         </div>
 {/* 📱 GÜNCEL PUAN CETVELİ TABLOSU */}
         <div style={{ width: '100%', boxShadow: '0 1px 3px rgba(0,0,0,0.05)', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>

@@ -187,7 +187,7 @@ const DATA = {
     "Galatasaray 1-1 Alanyaspor | Cumartesi 19:00",
     "Gençlerbirliği 2-1 Çorum FK | Pazar 13:30",
     "Samsunspor 1-1 Gaziantep FK | Pazar 16:00",
-    "Beşiktaş-Rizespor | Pazar 19:00",
+    "Beşiktaş 3-0 Rizespor | Pazar 19:00",
     "Trabzonspor-Kocaelispor | Pazartesi 20:00"
   ],
   "17. Hafta": [
