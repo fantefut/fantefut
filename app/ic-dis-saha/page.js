@@ -25,11 +25,11 @@ const IC_DIS_SAHA_VERILERI = {
   "Gençlerbirliği": { icSaha: "GBMBMGGBG", disSaha: "GMMMMMM" }, 
   "Göztepe": { icSaha: "MMBGMM", disSaha: "BMBGGGGBM" }, 
   "Kasımpaşa": { icSaha: "BBBGBGBB", disSaha: "GBGMGGMG" }, 
-  "Kocaelispor": { icSaha: "GGGMBBG", disSaha: "MGMMGGGB" }, 
+  "Kocaelispor": { icSaha: "GGGMBBG", disSaha: "MGMMGGGBG" }, 
   "Konyaspor": { icSaha: "MMGBGMMGG", disSaha: "MMBMMG" }, 
   "Rizespor": { icSaha: "MMMMGG", disSaha: "GGGBMBGMM" }, 
   "Samsunspor": { icSaha: "BMMMMGGB", disSaha: "GMMMMMMG" }, 
-  "Trabzonspor": { icSaha: "GGGGGGG", disSaha: "BMMGGGGM" }
+  "Trabzonspor": { icSaha: "GGGGGGGM", disSaha: "BMMGGGGM" }
 };
 
 export default function IcDisSahaSayfasi() {
@@ -109,7 +109,7 @@ const renderFormSatiri = (takim) => {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Takımların kendi sahasında ve deplasmanda oynadığı maçların sonuçlarını karşılaştırın. İç saha ve deplasman formunu inceleyerek haftalık fantezi lig kadronuzda öne çıkan takım ve oyuncuları keşfedin. Sağ taraf en son oynadıkları maçtır, soldan sağa, eskiden yeniye doğru gösterilmiştir. Son güncelleme: 20.12.2026 20:28
+          Takımların kendi sahasında ve deplasmanda oynadığı maçların sonuçlarını karşılaştırın. İç saha ve deplasman formunu inceleyerek haftalık fantezi lig kadronuzda öne çıkan takım ve oyuncuları keşfedin. Sağ taraf en son oynadıkları maçtır, soldan sağa, eskiden yeniye doğru gösterilmiştir. Son güncelleme: 21.12.2026 21:58
         </div>
 
         {/* 🔄 MOBİL GEÇİŞ KÖPRÜSÜ - TAM ORTALANMIŞ VE SABİT STANDART */}
@@ -205,7 +205,7 @@ const renderFormSatiri = (takim) => {
             Dikkat Çeken Performanslar
           </h2>
           <p style={{ fontSize: '11px', color: '#475569', lineHeight: '1.6', margin: 0 }}>
-           Güncel tabloya baktığımızda Trabzonspor iç sahada henüz puan kaybetmedi. Gençlerbirliği 6 maçtır deplasmanda mağlup. Öte yandan Gaziantep FK iç sahada henüz galibiyetle tanışamadı. Kasımpaşa iç sahada hiç yenilmedi. Alanyaspor iç sahada 6 maçtır galibiyet alamazken, Eyüpspor evinde 6 maçtır mağlup. Başakşehir ev sahibi çıktığı son altı maçta kaybetmezken Gençlerbirliği'nde bu sayı dört.
+           Güncel tabloya baktığımızda Gençlerbirliği 6 maçtır deplasmanda mağlup. Öte yandan Gaziantep FK iç sahada henüz galibiyetle tanışamadı. Kasımpaşa iç sahada hiç yenilmedi. Alanyaspor iç sahada 6 maçtır galibiyet alamazken, Eyüpspor evinde 6 maçtır mağlup. Başakşehir ev sahibi çıktığı son altı maçta kaybetmezken Gençlerbirliği'nde bu sayı dört. Kocaelispor ise deplasmanda 5 maçtır mağlup olmuyor.
           </p>
         </div>
 

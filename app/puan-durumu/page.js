@@ -5,17 +5,17 @@ import { Navbar, Header, Footer, BAŞLIK_FONTU, ICERIK_FONTU } from '../utils';
 import ScrollToTop from '../ScrollToTop';
 
 
-// 📊 GÜNCELLENMİŞ EN SON VERİ HAVUZU (Beşiktaş 2-0 Rizespor Eklendi)
+// 📊 GÜNCELLENMİŞ EN SON VERİ HAVUZU (Kocaelispor 1-0 Trabzonspor Eklendi)
 const PUAN_DATA = [
   { sira: 1, takim: "Galatasaray", o: 16, g: 12, b: 3, m: 1, ag: 38, yg: 20, av: 18, p: 39 },
-  { sira: 2, takim: "Beşiktaş", o: 16, g: 11, b: 2, m: 3, ag: 40, yg: 18, av: 22, p: 35 }, // 🟢 3 puan aldı, averajını +21'e çıkardı ve 2. sıraya yükseldi.
-  { sira: 3, takim: "Trabzonspor", o: 15, g: 11, b: 1, m: 3, ag: 32, yg: 11, av: 21, p: 34 }, // 🔽 3. sıraya geriledi.
-  { sira: 4, takim: "Amed SF", o: 16, g: 10, b: 3, m: 3, ag: 38, yg: 19, av: 19, p: 33 }, // 🔽 4. sıraya geriledi.
-  { sira: 5, takim: "Fenerbahçe", o: 16, g: 8, b: 4, m: 4, ag: 39, yg: 15, av: 24, p: 28 },
-  { sira: 6, takim: "Kasımpaşa", o: 16, g: 7, b: 7, m: 2, ag: 23, yg: 16, av: 7, p: 28 },
-  { sira: 7, takim: "Kocaelispor", o: 15, g: 8, b: 3, m: 4, ag: 20, yg: 14, av: 6, p: 27 },
+  { sira: 2, takim: "Beşiktaş", o: 16, g: 11, b: 2, m: 3, ag: 40, yg: 18, av: 22, p: 35 },
+  { sira: 3, takim: "Trabzonspor", o: 16, g: 11, b: 1, m: 4, ag: 32, yg: 12, av: 20, p: 34 }, // 🔴 Mağlup oldu, averajı +20'ye düştü ve 3. sırada kaldı.
+  { sira: 4, takim: "Amed SF", o: 16, g: 10, b: 3, m: 3, ag: 38, yg: 19, av: 19, p: 33 },
+  { sira: 5, takim: "Kocaelispor", o: 16, g: 9, b: 3, m: 4, ag: 21, yg: 14, av: 7, p: 30 }, // 🟢 3 puan aldı, averajını +7'ye çıkardı ve 5. sıraya yükseldi.
+  { sira: 6, takim: "Fenerbahçe", o: 16, g: 8, b: 4, m: 4, ag: 39, yg: 15, av: 24, p: 28 }, // 🔽 6. sıraya geriledi.
+  { sira: 7, takim: "Kasımpaşa", o: 16, g: 7, b: 7, m: 2, ag: 23, yg: 16, av: 7, p: 28 }, // 🔽 7. sıraya geriledi.
   { sira: 8, takim: "Başakşehir", o: 16, g: 7, b: 4, m: 5, ag: 31, yg: 25, av: 6, p: 25 },
-  { sira: 9, takim: "Rizespor", o: 16, g: 7, b: 2, m: 7, ag: 22, yg: 24, av: -2, p: 23 }, // 🔴 Mağlup oldu, averajı -1'e düştü ve 9. sırada kaldı.
+  { sira: 9, takim: "Rizespor", o: 16, g: 7, b: 2, m: 7, ag: 22, yg: 24, av: -2, p: 23 },
   { sira: 10, takim: "Göztepe", o: 16, g: 6, b: 4, m: 6, ag: 27, yg: 25, av: 2, p: 22 },
   { sira: 11, takim: "Gençlerbirliği", o: 16, g: 5, b: 3, m: 8, ag: 17, yg: 27, av: -10, p: 18 },
   { sira: 12, takim: "Konyaspor", o: 16, g: 5, b: 2, m: 9, ag: 14, yg: 22, av: -8, p: 17 },
@@ -26,6 +26,7 @@ const PUAN_DATA = [
   { sira: 17, takim: "Gaziantep FK", o: 16, g: 2, b: 3, m: 11, ag: 12, yg: 28, av: -16, p: 9 },
   { sira: 18, takim: "Eyüpspor", o: 16, g: 1, b: 1, m: 14, ag: 4, yg: 41, av: -37, p: 4 }
 ];
+
 
 
 
@@ -68,7 +69,7 @@ export default function PuanDurumuSayfasi() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Süper Lig güncel puan durumunu, takımların galibiyet, beraberlik, mağlubiyet, attığı ve yediği gol sayılarını inceleyin. Şampiyonluk yarışı, Avrupa kupaları sıralaması ve küme düşme hattını takip ederek fantezi lig kadronuz için takım değerlendirmeleri yapın. <strong>Son güncelleme: 20.12.2026 20:47</strong>
+          Süper Lig güncel puan durumunu, takımların galibiyet, beraberlik, mağlubiyet, attığı ve yediği gol sayılarını inceleyin. Şampiyonluk yarışı, Avrupa kupaları sıralaması ve küme düşme hattını takip ederek fantezi lig kadronuz için takım değerlendirmeleri yapın. <strong>Son güncelleme: 21.12.2026 22:00</strong>
         </div>
 {/* 📱 GÜNCEL PUAN CETVELİ TABLOSU */}
         <div style={{ width: '100%', boxShadow: '0 1px 3px rgba(0,0,0,0.05)', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
@@ -146,7 +147,7 @@ export default function PuanDurumuSayfasi() {
           color: '#475569',
           fontFamily: ICERIK_FONTU
         }}>
-          <strong>Puan Durumu ve Fantezi Lig Değerlendirmesi:</strong> Takımların ligdeki konumları, maç motivasyonları ve sezon hedefleri fantezi lig tercihlerini etkileyebilir. Şampiyonluk ve Avrupa mücadelesi veren ekiplerin yanı sıra küme düşme hattındaki takımların performanslarını da takip etmek önemlidir. Puan durumunu takım formu, iç saha ve deplasman istatistikleriyle birlikte değerlendirerek haftalık kadronuz için daha faydalı tercihler yapabilirsiniz. <strong>16. haftanın</strong> açılış gününde Amed SF, Göztepe'yi 3-0 mağlup ederken Kasımpaşa - Fenerbahçe maçından gol sesi çıkmadı. Haftanın sürprizinde lider Galatasaray evinde Alanyaspor'a puan kaptırdı. Gençlerbirliği, Çorum FK'yi 2-1 yendi ve puan durumunda üstüne çıktı. Samsunspor son dakikalarda Gaziantep FK golüne engel olamayınca düşme potasında kaldı. Avrupa potasında Galatasaray, Trabzonspor, Beşiktaş ve Amed SF bulunuyor. Düşme potasında ise Samsunspor, Gaziantep FK ve son sırada bitirmesine kesin gözüyle bakılan Eyüpspor var.
+          <strong>Puan Durumu ve Fantezi Lig Değerlendirmesi:</strong> Takımların ligdeki konumları, maç motivasyonları ve sezon hedefleri fantezi lig tercihlerini etkileyebilir. Şampiyonluk ve Avrupa mücadelesi veren ekiplerin yanı sıra küme düşme hattındaki takımların performanslarını da takip etmek önemlidir. Puan durumunu takım formu, iç saha ve deplasman istatistikleriyle birlikte değerlendirerek haftalık kadronuz için daha faydalı tercihler yapabilirsiniz. <strong>16. haftanın</strong> açılış gününde Amed SF, Göztepe'yi 3-0 mağlup ederken Kasımpaşa - Fenerbahçe maçından gol sesi çıkmadı. Haftanın sürprizinde lider Galatasaray evinde Alanyaspor'a puan kaptırdı. Gençlerbirliği, Çorum FK'yi 2-1 yendi ve puan durumunda üstüne çıktı. Samsunspor son dakikalarda Gaziantep FK golüne engel olamayınca düşme potasında kaldı. Rizespor'u yenen Beşiktaş, Trabzonspor'un puan kaybetmesiyle ikinciliğe yükseldi. Avrupa potasında Galatasaray, Beşiktaş, Trabzonspor ve Amed SF bulunuyor. Düşme potasında ise Samsunspor, Gaziantep FK ve son sırada bitirmesi yüksek ihtimal olan Eyüpspor var.
         </div>
 
         <Footer />
