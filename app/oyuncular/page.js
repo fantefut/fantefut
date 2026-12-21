@@ -7,32 +7,32 @@ import ScrollToTop from '../ScrollToTop';
 // 🏆 FOTMOB İSTATİSTİK VERİ HAVUZU (AdSense Dostu: Takım ve Fantezi Lig Fiyatları Eklenmiş Hali)
 const FOTMOB_OYUNCU_DATA = {
   "Kurtarma Yüzdesi": [
-    { oyuncu: "Onana", takim: "Trabzonspor", deger: "%85,5", fiyat: "5M" },
-    { oyuncu: "Ederson", takim: "Fenerbahçe", deger: "%80,6", fiyat: "5M" },
-    { oyuncu: "Arda", takim: "Göztepe", deger: "%78,4", fiyat: "4M" },
-    { oyuncu: "Serhat", takim: "Kocaelispor", deger: "%75,9", fiyat: "4M" },
-    { oyuncu: "Gianniotis", takim: "Kasımpaşa", deger: "%74,2", fiyat: "4.5M" }
+    { oyuncu: "Onana", takim: "Trabzonspor", deger: "%85,0", fiyat: "5M" },
+    { oyuncu: "Ederson", takim: "Fenerbahçe", deger: "%81,4", fiyat: "5M" },
+    { oyuncu: "Serhat", takim: "Kocaelispor", deger: "%77,8", fiyat: "4M" },
+    { oyuncu: "Arda", takim: "Göztepe", deger: "%76,7", fiyat: "4M" },
+    { oyuncu: "Gianniotis", takim: "Kasımpaşa", deger: "%75,4", fiyat: "4.5M" }
   ],
   "90 Dakikada Yenilen Gol": [
-    { oyuncu: "Emre", takim: "Eyüpspor", deger: "2,80", fiyat: "4M" },
-    { oyuncu: "Okan", takim: "Samsunspor", deger: "2,22", fiyat: "4.M" },
+    { oyuncu: "Emre", takim: "Eyüpspor", deger: "2,59", fiyat: "4M" },
+    { oyuncu: "Okan", takim: "Samsunspor", deger: "2,10", fiyat: "4.M" },
     { oyuncu: "Felipe", takim: "Çorum FK", deger: "2,07", fiyat: "4M" },
-    { oyuncu: "İrfan", takim: "Gençlerbirliği", deger: "1,73", fiyat: "4.5M" },
-    { oyuncu: "Victor", takim: "Alanyaspor", deger: "1,67", fiyat: "4.5M" }
+    { oyuncu: "İrfan", takim: "Gençlerbirliği", deger: "1,69", fiyat: "4.5M" },
+    { oyuncu: "Tobiasz", takim: "Gaziantep FK", deger: "1,64", fiyat: "4.5M" }
   ],
   "90 Dakikada xG (Beklenen Gol)": [
-    { oyuncu: "Borrelli", takim: "Rizespor", deger: "1,56", fiyat: "5M" },
     { oyuncu: "Osimhen", takim: "Galatasaray", deger: "1,19", fiyat: "12M" },
-    { oyuncu: "Oh", takim: "Beşiktaş", deger: "1,18", fiyat: "6.5M" },
-    { oyuncu: "Vedat", takim: "Fenerbahçe", deger: "1,08", fiyat: "9M" },
+    { oyuncu: "Borrelli", takim: "Rizespor", deger: "1,17", fiyat: "5M" },
+    { oyuncu: "Oh", takim: "Beşiktaş", deger: "1,06", fiyat: "6.5M" },
+    { oyuncu: "Vedat", takim: "Fenerbahçe", deger: "1,03", fiyat: "9M" },
     { oyuncu: "Efkan", takim: "Göztepe", deger: "0,88", fiyat: "5M" }
   ],
   "90 Dakikada xA (Beklenen Asist)": [
-    { oyuncu: "Salah", takim: "Trabzonspor", deger: "0,39", fiyat: "12M" },
-    { oyuncu: "Sara", takim: "Galatasaray", deger: "0,38", fiyat: "7M" },
+    { oyuncu: "Oğuz", takim: "Fenerbahçe", deger: "0,39", fiyat: "5.5M" },
     { oyuncu: "Brnic", takim: "Başakşehir", deger: "0,37", fiyat: "5M" },
-    { oyuncu: "Dompe", takim: "Konyaspor", deger: "0,37", fiyat: "5M" },
-    { oyuncu: "Laçi", takim: "Rizespor", deger: "0,36", fiyat: "6M" }
+    { oyuncu: "Hajradinovic", takim: "Kasımpaşa", deger: "0,37", fiyat: "5.5M" },
+    { oyuncu: "Salah", takim: "Trabzonspor", deger: "0,37", fiyat: "12M" },
+    { oyuncu: "Dompe", takim: "Konyaspor", deger: "0,37", fiyat: "5M" }
   ]
 };
 
@@ -107,7 +107,7 @@ export default function OyuncularIstatistikSayfasi() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Süper Lig oyuncularının kurtarış yüzdesi, gol beklentisi (xG) ve asist beklentisi (xA) istatistiklerini inceleyin. Oyuncuların performanslarını karşılaştırarak daha detaylı tercihler yapın. <strong>Son güncelleme: 14.12.2026 22:50</strong>
+          Süper Lig oyuncularının kurtarış yüzdesi, gol beklentisi (xG) ve asist beklentisi (xA) istatistiklerini inceleyin. Oyuncuların performanslarını karşılaştırarak daha detaylı tercihler yapın. <strong>Son güncelleme: 21.12.2026 22:50</strong>
         </div>
 
         {/* 🔄 İSTATİSTİKLER ALT SAYFA GEÇİŞ DÜĞMELERİ */}
@@ -151,7 +151,7 @@ export default function OyuncularIstatistikSayfasi() {
           istatistikler["Kurtarma Yüzdesi"], 
           "🧤", 
           "ist-kurtarma",
-          "15. hafta sonunda Onana ve Ederson yüzde 80 üzerindeler. Sıralamadaki diğer dikkat çeken isimler olan Ertuğrul ve Muhammed'i de bu tabloyu inceleyen okuyucular için özel olarak vurgulayalım."
+          "16. hafta sonunda Onana ve Ederson yüzde 80 üzerindeler. Sıralamadaki diğer dikkat çeken isimler olan Ertuğrul ve Lafont'u da bu tabloyu inceleyen okuyucular için özel olarak vurgulayalım."
         )}
         
         {renderTablo(
@@ -159,7 +159,7 @@ export default function OyuncularIstatistikSayfasi() {
           istatistikler["90 Dakikada Yenilen Gol"], 
           "🥅", 
           "ist-yenilentop",
-          "16. hafta öncesi istatistikleri sizlerle. Güncel olarak kadro dışı veya yedek durumdaki kaleciler ana sıralamaya dahil edilmemiştir: Luka, Deniz D., Deniz E., Bilal, Moldovan, Fofana. Tobiasz ve Lafont ise maç başına en çok gol yiyen altıncı ve yedinci kaleci."
+          "17. hafta öncesi istatistikleri sizlerle. Güncel olarak kadro dışı veya yedek durumdaki kaleciler ana sıralamaya dahil edilmemiştir: Luka, Deniz D., Deniz E., Bilal, Moldovan, Fofana. Victor ve Ertuğrul ise maç başına en çok gol yiyen altıncı ve yedinci kaleci."
         )}
 
         {/* 🎯 DİĞER İKİ İSTATİSTİK KUTUSU (Ofans Departmanı) */}
@@ -168,7 +168,7 @@ export default function OyuncularIstatistikSayfasi() {
           istatistikler["90 Dakikada xG (Beklenen Gol)"], 
           "🔥", 
           "ist-xg",
-          "Süper Lig'de oynadığı 90 dakika başına en yüksek gol beklentisi (xG) yakalayan hücumcular burada listelenmektedir. Şansları gole çevirme oranlarına da dikkat edilmesi gereken bu isimler, ceza sahası içinde çok topla buluşan ve fantezi lig kadrolarının değişmez golcü adayları olan oyunculardır. 0,80 istatistikli Diagne takımından ayrıldığı için listeye dahil edilmemiştir. Vlahovic ve Orban bu hafta altıncı ve yedinci sıradalar."
+          "Süper Lig'de oynadığı 90 dakika başına en yüksek gol beklentisi (xG) yakalayan hücumcular burada listelenmektedir. Şansları gole çevirme oranlarına da dikkat edilmesi gereken bu isimler, ceza sahası içinde çok topla buluşan ve fantezi lig kadrolarının değişmez golcü adayları olan oyunculardır. 0,80 istatistikli Diagne takımından ayrıldığı için listeye dahil edilmemiştir. Orakpo ve Vlahovic bu hafta altıncı ve yedinci sıradalar."
         )}
         
         {renderTablo(
@@ -176,7 +176,7 @@ export default function OyuncularIstatistikSayfasi() {
           istatistikler["90 Dakikada xA (Beklenen Asist)"], 
           "🎯", 
           "ist-xa",
-          "Üçüncü bölgede anahtar paslar ve gol pası beklentisi (xA) üreten yaratıcı oyuncular, takım arkadaşlarını net gol pozisyonuna sokma becerileriyle öne çıkar. Duran top kullanan ve asist potansiyeli yüksek orta saha veya bekleri seçerken bu veriler yönlendiricidir. Yunus ve Kerem takım arkadaşlarına yarattıkları pozisyonlarla listenin devamındalar."
+          "Üçüncü bölgede anahtar paslar ve gol pası beklentisi (xA) üreten yaratıcı oyuncular, takım arkadaşlarını net gol pozisyonuna sokma becerileriyle öne çıkar. Duran top kullanan ve asist potansiyeli yüksek orta saha veya bekleri seçerken bu veriler yönlendiricidir. Sara ve Laçi takım arkadaşlarına yarattıkları pozisyonlarla listenin devamındalar."
         )}
 
 
