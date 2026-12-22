@@ -282,3 +282,10 @@ export default function Home() {
     yapılmasına yardımcı olabilir.
   </p>
 </div>
+
+        <Footer />
+        <ScrollToTop />
+      </div>
+    </div>
+  );
+}
