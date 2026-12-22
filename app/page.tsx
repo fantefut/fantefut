@@ -110,59 +110,72 @@ export default function Home() {
         {/* Tüm takımların listelendiği ana döngü */}
         {SUPER_LIG_TAKIMLARI.map((takim) => renderTakimKutusu(takim))}
 
-      {/* 🟨 SARI KART SINIRINDAKİLER */}
-      <div style={{
-        padding: '16px',
-        backgroundColor: '#ffffff',
-        borderRadius: '8px',
-        border: '1px solid #e2e8f0',
-        boxShadow: '0 1px 2px rgba(0,0,0,0.05)',
-        marginTop: '24px',
-        fontFamily: ICERIK_FONTU
-      }}>
-        <h2 style={{
-          fontSize: '1.0rem',
-          fontFamily: BAŞLIK_FONTU, // Sitenin ana başlık fontu
-          color: '#1e293b',
-          borderBottom: '2px solid #cbd5e1',
-          paddingBottom: '6px',
-          margin: '0 0 14px 0',
-          fontWeight: 'bold'
-        }}>
-          Süper Lig Sarı Kart Sınırındaki Oyuncular
-        </h2>
+      
+{/* 🟨 SARI KART SINIRINDAKİLER */}
+<div style={{
+  padding: '16px',
+  backgroundColor: '#ffffff',
+  borderRadius: '8px',
+  border: '1px solid #e2e8f0',
+  boxShadow: '0 1px 2px rgba(0,0,0,0.05)',
+  marginTop: '24px',
+  fontFamily: ICERIK_FONTU
+}}>
+  <h2 style={{
+    fontSize: '1.0rem',
+    fontFamily: BAŞLIK_FONTU,
+    color: '#1e293b',
+    borderBottom: '2px solid #cbd5e1',
+    paddingBottom: '6px',
+    margin: '0 0 10px 0',
+    fontWeight: 'bold'
+  }}>
+    Süper Lig Sarı Kart Sınırındaki Oyuncular
+  </h2>
 
-        <ul style={{
-          margin: 0,
-          paddingLeft: '2px',
-          fontSize: '0.85rem',
-          lineHeight: '1.45',
-          color: '#475569',
-          fontFamily: ICERIK_FONTU,
-          display: 'flex',
-          flexDirection: 'column',
-          gap: '8px' // Takımlar arasındaki dikey boşluk (6px-10px arası değiştirebilirsin)
-        }}>
-          <li><strong style={{ color: '#1e293b' }}>Alanyaspor:</strong> Sarı kart sınırında oyuncu bulunmamaktadır.</li>
-          <li><strong style={{ color: '#1e293b' }}>Amed Sportif Faaliyetler:</strong> Bates, Orban, Ermal Krasniqi, Rayan Raveloson, Lafont, Umut, Mehmet</li>
-          <li><strong style={{ color: '#1e293b' }}>Başakşehir:</strong> Saba, Ousseynou Ba, Oliver Kemen</li>
-          <li><strong style={{ color: '#1e293b' }}>Beşiktaş:</strong> Emirhan Topçu, Murillo, Salih</li>
-          <li><strong style={{ color: '#1e293b' }}>Çorum FK:</strong> Ramadani, Çağlar</li>
-          <li><strong style={{ color: '#1e293b' }}>Erzurumspor FK:</strong> Eren</li>
-          <li><strong style={{ color: '#1e293b' }}>Eyüpspor:</strong> Anıl Yaşar</li>
-          <li><strong style={{ color: '#1e293b' }}>Fenerbahçe:</strong> Milan Skriniar, Nélson Semedo</li>
-          <li><strong style={{ color: '#1e293b' }}>Galatasaray:</strong> Barış Alper, Rafael Leão</li>
-          <li><strong style={{ color: '#1e293b' }}>Gaziantep FK:</strong> Hansen, Sorescu, Kacper Kozłowski, Camara, Meleke</li>
-          <li><strong style={{ color: '#1e293b' }}>Gençlerbirliği:</strong> Thalisson, Pereira</li>
-          <li><strong style={{ color: '#1e293b' }}>Göztepe:</strong> Arda Okan Kurtulan, Akonnor, Juan, Sinclair Armstrong, Rhaldney</li>
-          <li><strong style={{ color: '#1e293b' }}>Kasımpaşa:</strong> Baldursson</li>
-          <li><strong style={{ color: '#1e293b' }}>Kocaelispor:</strong> Sousa, Emir Ortakaya</li>
-          <li><strong style={{ color: '#1e293b' }}>Konyaspor:</strong> Deniz Türüç, Masuaku, Marko Jevtović, Adil Demirbağ</li>
-          <li><strong style={{ color: '#1e293b' }}>Rizespor:</strong> Mithat Pala, Zakaria Ariss, Attila Mocsi, Borrelli</li>
-          <li><strong style={{ color: '#1e293b' }}>Samsunspor:</strong> Samed, Sekongo, Watt</li>
-          <li><strong style={{ color: '#1e293b' }}>Trabzonspor:</strong> Sarı kart sınırında oyuncu bulunmamaktadır.</li>
-        </ul>
-      </div>
+  <p style={{
+    margin: '0 0 14px 0',
+    fontSize: '0.82rem',
+    lineHeight: '1.5',
+    color: '#64748b'
+  }}>
+    Süper Lig'de 4 sarı kart gören futbolcular cezalı duruma düşer.
+    Listede yer alan oyuncular, bir sonraki sarı kartlarında
+    ligdeki ilk resmi maçta forma giyemeyecektir.
+  </p>
+
+  <ul style={{
+    margin: 0,
+    paddingLeft: '2px',
+    fontSize: '0.85rem',
+    lineHeight: '1.45',
+    color: '#475569',
+    fontFamily: ICERIK_FONTU,
+    display: 'flex',
+    flexDirection: 'column',
+    gap: '8px'
+  }}>
+    <li><strong style={{ color: '#1e293b' }}>Alanyaspor:</strong> Sarı kart sınırında oyuncu bulunmamaktadır.</li>
+    <li><strong style={{ color: '#1e293b' }}>Amed Sportif Faaliyetler:</strong> Bates, Orban, Ermal Krasniqi, Rayan Raveloson, Lafont, Umut, Mehmet</li>
+    <li><strong style={{ color: '#1e293b' }}>Başakşehir:</strong> Saba, Ousseynou Ba, Oliver Kemen</li>
+    <li><strong style={{ color: '#1e293b' }}>Beşiktaş:</strong> Emirhan Topçu, Murillo, Salih</li>
+    <li><strong style={{ color: '#1e293b' }}>Çorum FK:</strong> Ramadani, Çağlar</li>
+    <li><strong style={{ color: '#1e293b' }}>Erzurumspor FK:</strong> Eren</li>
+    <li><strong style={{ color: '#1e293b' }}>Eyüpspor:</strong> Anıl Yaşar</li>
+    <li><strong style={{ color: '#1e293b' }}>Fenerbahçe:</strong> Milan Skriniar, Nélson Semedo</li>
+    <li><strong style={{ color: '#1e293b' }}>Galatasaray:</strong> Barış Alper, Rafael Leão</li>
+    <li><strong style={{ color: '#1e293b' }}>Gaziantep FK:</strong> Hansen, Sorescu, Kacper Kozłowski, Camara, Meleke</li>
+    <li><strong style={{ color: '#1e293b' }}>Gençlerbirliği:</strong> Thalisson, Pereira</li>
+    <li><strong style={{ color: '#1e293b' }}>Göztepe:</strong> Arda Okan Kurtulan, Akonnor, Juan, Sinclair Armstrong, Rhaldney</li>
+    <li><strong style={{ color: '#1e293b' }}>Kasımpaşa:</strong> Baldursson</li>
+    <li><strong style={{ color: '#1e293b' }}>Kocaelispor:</strong> Sousa, Emir Ortakaya</li>
+    <li><strong style={{ color: '#1e293b' }}>Konyaspor:</strong> Deniz Türüç, Masuaku, Marko Jevtović, Adil Demirbağ</li>
+    <li><strong style={{ color: '#1e293b' }}>Rizespor:</strong> Mithat Pala, Zakaria Ariss, Attila Mocsi, Borrelli</li>
+    <li><strong style={{ color: '#1e293b' }}>Samsunspor:</strong> Samed, Sekongo, Watt</li>
+    <li><strong style={{ color: '#1e293b' }}>Trabzonspor:</strong> Sarı kart sınırında oyuncu bulunmamaktadır.</li>
+  </ul>
+</div>
+
 
 
 {/* 🎯 KADRO YÖNLENDİRME */}
@@ -201,52 +214,71 @@ export default function Home() {
 
 
 
-        {/* 🔄 REHBER METNİ */}
-        <div style={{
-          padding: '16px',
-          backgroundColor: '#f8fafc',
-          borderRadius: '8px',
-          border: '1px solid #e2e8f0',
-          marginTop: '24px',
-          marginBottom: '24px',
-          fontSize: '0.85rem',
-          lineHeight: '1.6',
-          color: '#475569',
-          fontFamily: ICERIK_FONTU
-        }}>
-          <h3 style={{ fontSize: '0.95rem', color: '#1e293b', fontWeight: 'bold', margin: '0 0 8px 0' }}>
-            Süper Lig Eksik Listesi ve Fantezi Futbol Kadro Planlamasına Etkisi
-          </h3>
-          <p style={{ margin: '0 0 12px 0' }}>
-            Süper Lig eksik listeleri, fantezi lig sıralamasında rakiplerinin önüne geçmek ve transfer bütçesini doğru yönetmek isteyen oyuncular için kritik veri kaynağıdır. Özellikle hücum ve savunma kurgularında haftalık transfer haklarını kullanırken, oyuncuların sakatlık nedenlerini, kart sınırlarını ve tahmini dönüş sürelerini analiz etmek uzun vadeli başarı getirir.
-          </p>
+        
+{/* 🔄 REHBER METNİ */}
+<div style={{
+  padding: '16px',
+  backgroundColor: '#f8fafc',
+  borderRadius: '8px',
+  border: '1px solid #e2e8f0',
+  marginTop: '24px',
+  marginBottom: '24px',
+  fontSize: '0.85rem',
+  lineHeight: '1.6',
+  color: '#475569',
+  fontFamily: ICERIK_FONTU
+}}>
+  <h3 style={{
+    fontSize: '0.95rem',
+    color: '#1e293b',
+    fontWeight: 'bold',
+    margin: '0 0 8px 0'
+  }}>
+    Süper Lig Eksik Listesi ve Fantezi Futbol Kadro Planlaması
+  </h3>
 
-          <h4 style={{ margin: '14px 0 6px 0', fontSize: '1.05em' }}>
-            <strong>Yeni Hafta Öncesi Öne Çıkan Sakat ve Cezalı Oyuncular</strong>
-          </h4>
-          <p style={{ margin: '0 0 12px 0' }}>
-            <strong>16. hafta ve öncesi önemli gelişmeler:</strong> Rizespor'da Borrelli, Kocaelispor'da Sousa üç sarı kartlı oyunculara katıldılar. Maglica ayak bileğinden sakatlandı. Gençlerbirliği'nde sarı kart gören Thalisson üçe ulaştı, Traore cezalı duruma düştü. Moukoko ayak bileğinden sakatlanıp Thiam ile değişti. Galatasaray - Alanyaspor maçında Sallai, Aliti ve Maestro 4. sarı kartlarını gördüler. Torreira arka adale sakatlığı yaşayıp oyundan çıktı. Başakşehir - Erzurumspor maçında Umut ve Cardozo cezalı duruma düşerken Eren sınıra geldi. Konyaspor - Eyüpspor maçında Sadia omzundan sakatlandı. Göztepe'de Andre Henrique sakatlığı nedeniyle kadroya alınmazken Amed SF, Bates'in sağlık sorunları nedeniyle bu hafta olmadığını açıkladı. Maçta ise sarı kart gören oyunculardan Akonnor sınıra gelirken, Antunes 17. hafta için cezalı. Kasımpaşa'da Rak-Sakyi sakatlığı, Fenerbahçe'de Semedo ise hastalığı nedeniyle maç kadrosunda yer almadı. Greenwood 27. dakikada sarı kart görerek 17. haftada cezası nedeniyle olamayacak. Konyaspor'da Dompe ve Baniya, Perşembe günü takımla antrenmanın bir bölümünde çalıştı. Salah, tedavisi için İngiltere'ye gitti. NTV Spor'un haberine göre Kocaelispor maçını kaçıracak, yine de son kontrollerin neticesini beklemek lazım. <strong>15. hafta ve öncesi önemli gelişmeler:</strong> Gaziantep FK'de Hansen sarı kart sınırına geldi. Fenerbahçe - Trabzonspor maçında; Fabinho hem sarı kart görüp cezalı duruma düştü hem de sakatlanıp oyundan çıktı. Greenwood ise 3 sarı kartlılara eklendi. Rizespor'da Sagnan sakatlığından dolayı oyundan çıktı. Başakşehir'li Kaluzinski 4. sarı kartını gördüğünden haftaya yok. Konyaspor maç öncesi Dompe ve Baniya'nın sakatlıklarını açıklarken maçta Masuaku sarı kart görüp sınıra geldi, Arif direkt kırmızı kart gördü. Gençlerbirliği'nde Niasse ve Oğulcan sarı kart cezalısı durumuna düşerlerken, Traore ve Pereira sınıra geldi. Samsunspor'da Sekongo ve Samed üç sarı kartlı isimlere katıldı. Alanyaspor, İbrahim ve Yusuf'un adale sakatlıklarını açıkladı. Kasımpaşa'da Kerem sarı kart cezalısı durumuna düştü, Erzurumspor'da Mustafa Yumlu direkt kırmızı kart gördü. Erzurumspor - Kasımpaşa maçından önce iki takımdan yapılan açıklamalara göre yeni eksikler: Kerk, Akhundzada ve Gianniotis. Çorum FK - Amed SF maçında, Ramadani ligde bu sezonki 3. sarı kartını gördü. Orban attığı gollerle, gol krallığında zirveye oturdu. Ramirez ilk yarının son dakikasında Lafont'a tabanla yaptığı müdahale sonucu direkt kırmızı kart gördü. Ballet, Göztepe maçı öncesi cezalı duruma düştü. Amed SF açıklamasında Mehmet Yeşil'in tendon zorlanmasına yer verildi. Beşiktaş, Vlahovic ve Murillo'nun uyluk adalesinde ödem olduğunu açıkladı, Gaziantep FK maçında tedaviye yanıt verme durumlarına göre oynama ihtimalleri var ama riskli olabilir. Agbadou ise evinde kaza geçirdi, ayak bileğinde kırık var yaklaşık üç ay oynayamayacak. Ndidi kas ağrısı nedeniyle Leverkusen maçına çıkamadı. Trossard, Avrupa Ligi maçının ilk yarısında sakatlandı, yerine İlhan oyuna girdi. Salah, Jablonec maçının ilk yarısının sonlarında kasığında ağrı hissetti ve ikinci yarıya çıkmadı, durumu takip edilmeli. <strong>14. haftadaki</strong> güncel gelişmelere baktığımızda; Galatasaray - Rizespor maçında konuk ekip stoperi Mocsi oyuna devam edemedi yerini Sagnan'a bıraktı. Kaleci Zafer 3. golde darbe aldı, kendini denedi 72'de çıktı. Ev sahibinde Davinson sarı kart görerek Eyüpspor maçında cezalı duruma düştü. Osimhen ve Leao'nun sakatlıkları sürüyor. Konyaspor'un açıklamasında Colley'in diz bağlarında yaralanma var denildi, Baniya ikinci yarıda sakatlanıp çıktı, Melih cezalı duruma düştüğü için 15. haftada oynayamayacak. Gaziantep FK'de Tobiasz tedavisinden dolayı maça çıkamadı. Camara omzundan sakatlandı sekizinci dakikada değişti, Sorescu üç sarı karta ulaştı. Amed SF - Alanyaspor maçında; Yusuf sakatlandı, Lima, Furkan, Dia Saba, Elia cezalı duruma düştü ve Ballet, Mehmet, Bates ile Maestro sarı kart sayısını 3'e çıkardı. Fenerbahçe teknik direktörü Emre Belözoğlu, Trabzonspor maçında cezası nedeniyle kulübede olamayacak. Başakşehir'de Saba ve Kaluzinski üç sarı karta ulaştı. Pazar maçlarında Tayfur, Mendes, Trossard, Pintor cezalı duruma düştüler, Oğulcan 3 sarı karta ulaştı. Osimhen rehabilitasyon için Fransa'ya gitti, sahalara dönüşü Ocak ayı olarak tahmin ediliyor. Kasımpaşa'da Winck ve Arous cezalı duruma düştüler ve Erzurumspor maçında yoklar, sonraki maç olan Fenerbahçe karşılaşmasında oynayacaklar. Göztepe'de Anjorin sakatlanıp oyundan çıktı.
-          </p>
+  <p style={{ margin: '0 0 12px 0' }}>
+    Süper Lig sakat ve cezalı oyuncu listesi, fantezi futbol kadrosunu
+    oluştururken takip edilmesi gereken önemli bilgilerden biridir.
+    Futbolcuların sakatlık durumları, kart cezaları ve takıma dönüş
+    süreçleri, kadro tercihlerinde dikkate alınabilecek gelişmelerdir.
+    Bu sayfada takımların eksik oyuncularını ve sarı kart sınırındaki
+    futbolcuları bir arada takip edebilirsiniz.
+  </p>
 
-          <h4 style={{ margin: '14px 0 6px 0', fontSize: '1.05em' }}>
-            <strong>Eksik Listesi Fantezi Kadronuzda Nasıl Avantaja Çevrilir?</strong>
-          </h4>
-          <p style={{ margin: '0 0 12px 0' }}>
-            Kadro kurulum süreçlerinde sadece popüler isimlere yönelmek yerine, yıldız oyuncuların yokluğunda formayı devralacak düşük bütçeli alternatifleri tespit etmek size büyük bir puan avantajı sağlar. Örneğin, as forveti veya oyun kurucusu sakatlanan bir takımın yedek oyuncusu, uygun maliyetiyle kadronuzun diğer bölgelerine yıldız isimler almanıza olanak tanır. Aynı şekilde, savunma hattında önemli eksikleri bulunan takımların rakiplerinden hücum oyuncusu seçmek haftalık puan potansiyelinizi artıracaktır.
-          </p>
+  <h4 style={{ margin: '14px 0 6px 0', fontSize: '1.05em' }}>
+    <strong>Yeni Hafta Öncesi Öne Çıkan Sakat ve Cezalı Oyuncular</strong>
+  </h4>
 
-          <h4 style={{ margin: '14px 0 6px 0', fontSize: '1.05em' }}>
-            Rotasyon Riski ve Maç Takvimi Takibi
-          </h4>
-          <p style={{ margin: 0 }}>
-            Takımların Avrupa kupalarındaki yoğun maç takvimlerini ve teknik direktörlerin olası rotasyon tercihlerini hesaba katmanız fantezi takımınızın istikrarı açısından oldukça önemlidir. Sayfamızda yer alan sakatlık ve ceza verileri düzenli periyotlarla resmi açıklamalardan ve kulüp muhabirlerinden alınarak, kadro kilidi kapanmadan önce en doğru hamleleri yapmanıza katkı sağlamayı amaçlamaktadır.
-          </p>
+  <p style={{ margin: '0 0 12px 0' }}>
+    <strong>16. hafta ve öncesi önemli gelişmeler:</strong> Rizespor'da Borrelli, Kocaelispor'da Sousa üç sarı kartlı oyunculara katıldılar. Maglica ayak bileğinden sakatlandı. Gençlerbirliği'nde sarı kart gören Thalisson üçe ulaştı, Traore cezalı duruma düştü. Moukoko ayak bileğinden sakatlanıp Thiam ile değişti. Galatasaray - Alanyaspor maçında Sallai, Aliti ve Maestro 4. sarı kartlarını gördüler. Torreira arka adale sakatlığı yaşayıp oyundan çıktı. Başakşehir - Erzurumspor maçında Umut ve Cardozo cezalı duruma düşerken Eren sınıra geldi. Konyaspor - Eyüpspor maçında Sadia omzundan sakatlandı. Göztepe'de Andre Henrique sakatlığı nedeniyle kadroya alınmazken Amed SF, Bates'in sağlık sorunları nedeniyle bu hafta olmadığını açıkladı. Maçta ise sarı kart gören oyunculardan Akonnor sınıra gelirken, Antunes 17. hafta için cezalı. Kasımpaşa'da Rak-Sakyi sakatlığı, Fenerbahçe'de Semedo ise hastalığı nedeniyle maç kadrosunda yer almadı. Greenwood 27. dakikada sarı kart görerek 17. haftada cezası nedeniyle olamayacak. Konyaspor'da Dompe ve Baniya, Perşembe günü takımla antrenmanın bir bölümünde çalıştı. Salah, tedavisi için İngiltere'ye gitti. NTV Spor'un haberine göre Kocaelispor maçını kaçıracak, yine de son kontrollerin neticesini beklemek lazım.
+  </p>
 
-        </div>
+  <h4 style={{ margin: '14px 0 6px 0', fontSize: '1.05em' }}>
+    <strong>Eksik Listesi Fantezi Kadro Planlamasında Nasıl Kullanılır?</strong>
+  </h4>
 
-        <Footer />
-        <ScrollToTop />
-      </div>
-    </div>
-  );
-}
+  <p style={{ margin: '0 0 12px 0' }}>
+    Bir takımda sakat veya cezalı oyuncuların bulunması, diğer
+    futbolcuların forma şansını ve sahadaki görevlerini etkileyebilir.
+    Özellikle ilk 11'de düzenli oynayan bir futbolcunun yokluğunda,
+    onun yerine görev alabilecek oyuncuları takip etmek faydalı olabilir.
+    Bununla birlikte, bir oyuncunun forma şansı elde etmesi tek başına
+    yüksek fantezi puanı alacağı anlamına gelmez. Kadro tercihlerinde
+    oyuncunun performansı, rakibi ve maç koşulları da değerlendirilmelidir.
+  </p>
+
+  <h4 style={{ margin: '14px 0 6px 0', fontSize: '1.05em' }}>
+    Rotasyon Riski ve Maç Takvimi Takibi
+  </h4>
+
+  <p style={{ margin: 0 }}>
+    Sakatlıktan yeni dönen veya yoğun maç takviminde görev alan
+    futbolcuların forma ve süre durumları belirsizlik taşıyabilir.
+    Teknik direktörlerin rotasyon tercihleri de ilk 11 seçimlerini
+    etkileyebilir. Bu nedenle sakatlık ve ceza bilgilerinin yanı sıra
+    maç öncesi kadro açıklamalarını ve oyuncuların son durumlarını
+    takip etmek, fantezi kadro planlamasında daha bilinçli tercihler
+    yapılmasına yardımcı olabilir.
+  </p>
+</div>
