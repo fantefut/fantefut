@@ -1,3 +1,4 @@
+
 'use client';
 import Link from 'next/link';
 import { Navbar, Header, Footer, ICERIK_FONTU } from '../utils';
@@ -5,14 +6,13 @@ import { Navbar, Header, Footer, ICERIK_FONTU } from '../utils';
 export default function IletisimSayfasi() {
   return (
     <div className="p-3 bg-white min-h-screen text-slate-800 antialiased" style={{ fontFamily: ICERIK_FONTU }}>
-      <Header altBaslik="Resmi İletişim ve Destek" />
+      <Header altBaslik="İletişim" />
 
       <div className="w-full mx-auto max-w-[650px] lg:max-w-[1024px]" style={{ fontFamily: ICERIK_FONTU }}>
         <Navbar aktifSayfa="iletisim" />
 
         <div className="w-full flex flex-col gap-4">
           
-          {/* SİTENİN GÖRSEL STANDARTLARINA GÖRE HİZALANMIŞ ÜST ALAN BOŞLUĞU */}
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: '20px', marginBottom: '16px' }}>
             <Link 
               href="/" 
@@ -25,11 +25,10 @@ export default function IletisimSayfasi() {
             </Link>
           </div>
 
-          {/* ✉️ RESMİ İLETİŞİM ALANI */}
           <div className="bg-slate-50 p-6 rounded-xl border border-slate-200 shadow-2xs">
             <h2 className="text-xl text-[#132444] font-bold mb-3">✉️ Bize Ulaşın</h2>
             <p className="text-slate-600 text-[14.5px] leading-relaxed mb-4">
-              FanteFut hakkındaki görüş, öneri ve geri bildirimlerinizi bizimle paylaşabilirsiniz. Sitede yer alan bilgilerle ilgili düzeltme talepleri, veri ortaklığı önerileri ve reklam iş birlikleri için aşağıdaki e-posta adresinden bize ulaşabilirsiniz.
+              FanteFut hakkındaki görüş, öneri ve geri bildirimlerinizi bizimle paylaşabilirsiniz. Sitede yer alan bilgilerle ilgili düzeltme talepleri, içerik önerileri ve iş birliği konularında aşağıdaki e-posta adresinden bize ulaşabilirsiniz.
             </p>
             <div className="bg-white p-4 rounded-lg border border-slate-100 flex flex-col gap-2">
               <p className="m-0 text-slate-700 text-[14.5px]">

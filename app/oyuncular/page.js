@@ -25,7 +25,7 @@ const OYUNCU_DATA = {
 
   "Penaltısız Gol ve Asist / 90": [
     { oyuncu: "Victor Osimhen", takim: "Galatasaray", deger: "1,79" },
-    { oyuncu: "Gift Orban", takim: "Amedspor", deger: "1,34" },
+    { oyuncu: "Gift Orban", takim: "Amed SF", deger: "1,34" },
     { oyuncu: "Dusan Vlahovic", takim: "Beşiktaş", deger: "1,14" },
     { oyuncu: "Mason Greenwood", takim: "Fenerbahçe", deger: "1,10" },
     { oyuncu: "Vedat Muriqi", takim: "Fenerbahçe", deger: "0,96" }

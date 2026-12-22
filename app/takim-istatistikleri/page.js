@@ -10,7 +10,7 @@ const TAKIM_ISTATISTIK_DATA = {
     { takim: "Fenerbahçe", deger: "4,31", ekBilgi: "6" },
     { takim: "Beşiktaş", deger: "3,94", ekBilgi: "2" },
     { takim: "Galatasaray", deger: "3,69", ekBilgi: "1" },
-    { takim: "Amedspor", deger: "3,56", ekBilgi: "4" },
+    { takim: "Amed SF", deger: "3,56", ekBilgi: "4" },
     { takim: "Trabzonspor", deger: "3,56", ekBilgi: "3" }
   ],
 
@@ -19,7 +19,7 @@ const TAKIM_ISTATISTIK_DATA = {
     { takim: "Trabzonspor", deger: "0,62", ekBilgi: "3" },
     { takim: "Fenerbahçe", deger: "0,81", ekBilgi: "6" },
     { takim: "Kasımpaşa", deger: "0,94", ekBilgi: "7" },
-    { takim: "Amedspor", deger: "1,06", ekBilgi: "4" }
+    { takim: "Amed SF", deger: "1,06", ekBilgi: "4" }
   ],
 
   "Topla Oynama (Maç Başı Ortalama)": [

@@ -118,7 +118,7 @@ export function Footer() {
       
       {/* Kompakt ve kurumsal telif uyarısı */}
       <p className="m-0 text-[#94a3b8] text-[10px] tracking-[0.1px]" style={{ fontFamily: ICERIK_FONTU, marginTop: '6px' }}>
-        © {currentYear} FanteFut. Tüm Hakları Saklıdır. Veriler lokal havuzdan işlenmektedir.
+        © {currentYear} FanteFut. Tüm Hakları Saklıdır. İstatistikler, FanteFut tarafından derlenen veriler kullanılarak hazırlanır.
       </p>
     </footer>
   );
