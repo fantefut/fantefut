@@ -1,234 +1,389 @@
+
 'use client';
-import { useState } from 'react';
+
 import Link from 'next/link';
 import { Navbar, Header, Footer, BAŞLIK_FONTU, ICERIK_FONTU } from '../utils';
 import ScrollToTop from '../ScrollToTop';
 
-// 🏆 FOTMOB İSTATİSTİK VERİ HAVUZU (AdSense Dostu: Takım ve Fantezi Lig Fiyatları Eklenmiş Hali)
-const FOTMOB_OYUNCU_DATA = {
+// FBref verileri ve oyuncu istatistikleri
+const OYUNCU_DATA = {
   "Kurtarma Yüzdesi": [
-    { oyuncu: "Onana", takim: "Trabzonspor", deger: "%85,0", fiyat: "5M" },
-    { oyuncu: "Ederson", takim: "Fenerbahçe", deger: "%81,4", fiyat: "5M" },
-    { oyuncu: "Serhat", takim: "Kocaelispor", deger: "%77,8", fiyat: "4M" },
-    { oyuncu: "Arda", takim: "Göztepe", deger: "%76,7", fiyat: "4M" },
-    { oyuncu: "Gianniotis", takim: "Kasımpaşa", deger: "%75,4", fiyat: "4.5M" }
+    { oyuncu: "Andre Onana", takim: "Trabzonspor", deger: "%84,4" },
+    { oyuncu: "Ederson Moraes", takim: "Fenerbahçe", deger: "%81,7" },
+    { oyuncu: "Serhat Öztaşdelen", takim: "Kocaelispor", deger: "%77,8" },
+    { oyuncu: "Arda Özçimen", takim: "Göztepe", deger: "%76,7" },
+    { oyuncu: "Andreas Gianniotis", takim: "Kasımpaşa", deger: "%75,0" }
   ],
+
   "90 Dakikada Yenilen Gol": [
-    { oyuncu: "Emre", takim: "Eyüpspor", deger: "2,59", fiyat: "4M" },
-    { oyuncu: "Okan", takim: "Samsunspor", deger: "2,10", fiyat: "4.M" },
-    { oyuncu: "Felipe", takim: "Çorum FK", deger: "2,07", fiyat: "4M" },
-    { oyuncu: "İrfan", takim: "Gençlerbirliği", deger: "1,69", fiyat: "4.5M" },
-    { oyuncu: "Tobiasz", takim: "Gaziantep FK", deger: "1,64", fiyat: "4.5M" }
+    { oyuncu: "Emre", takim: "Eyüpspor", deger: "2,59" },
+    { oyuncu: "Okan", takim: "Samsunspor", deger: "2,10" },
+    { oyuncu: "Felipe", takim: "Çorum FK", deger: "2,07" },
+    { oyuncu: "İrfan", takim: "Gençlerbirliği", deger: "1,69" },
+    { oyuncu: "Tobiasz", takim: "Gaziantep FK", deger: "1,64" }
   ],
-  "90 Dakikada xG (Beklenen Gol)": [
-    { oyuncu: "Osimhen", takim: "Galatasaray", deger: "1,19", fiyat: "12M" },
-    { oyuncu: "Borrelli", takim: "Rizespor", deger: "1,17", fiyat: "5M" },
-    { oyuncu: "Oh", takim: "Beşiktaş", deger: "1,06", fiyat: "6.5M" },
-    { oyuncu: "Vedat", takim: "Fenerbahçe", deger: "1,03", fiyat: "9M" },
-    { oyuncu: "Efkan", takim: "Göztepe", deger: "0,88", fiyat: "5M" }
+
+  "Penaltısız Gol ve Asist / 90": [
+    { oyuncu: "Victor Osimhen", takim: "Galatasaray", deger: "1,79" },
+    { oyuncu: "Gift Orban", takim: "Amedspor", deger: "1,34" },
+    { oyuncu: "Dusan Vlahovic", takim: "Beşiktaş", deger: "1,14" },
+    { oyuncu: "Mason Greenwood", takim: "Fenerbahçe", deger: "1,10" },
+    { oyuncu: "Vedat Muriqi", takim: "Fenerbahçe", deger: "0,96" }
   ],
-  "90 Dakikada xA (Beklenen Asist)": [
-    { oyuncu: "Oğuz", takim: "Fenerbahçe", deger: "0,39", fiyat: "5.5M" },
-    { oyuncu: "Brnic", takim: "Başakşehir", deger: "0,37", fiyat: "5M" },
-    { oyuncu: "Hajradinovic", takim: "Kasımpaşa", deger: "0,37", fiyat: "5.5M" },
-    { oyuncu: "Salah", takim: "Trabzonspor", deger: "0,37", fiyat: "12M" },
-    { oyuncu: "Dompe", takim: "Konyaspor", deger: "0,37", fiyat: "5M" }
+
+  "Asist / 90": [
+    { oyuncu: "Kerem Aktürkoğlu", takim: "Fenerbahçe", deger: "0,68" },
+    { oyuncu: "Ivan Brnic", takim: "Başakşehir", deger: "0,65" },
+    { oyuncu: "Gabriel Sara", takim: "Galatasaray", deger: "0,59" },
+    { oyuncu: "Ernest Muçi", takim: "Trabzonspor", deger: "0,53" },
+    { oyuncu: "Oğuz Aydın", takim: "Fenerbahçe", deger: "0,52" }
   ]
 };
 
 export default function OyuncularIstatistikSayfasi() {
-  const [istatistikler] = useState(FOTMOB_OYUNCU_DATA);
 
-  const renderTablo = (baslik, liste, emoji, ozelAnahtar, seoMetni) => (
-    <div key={ozelAnahtar} style={{ boxShadow: '0 1px 2px rgba(0,0,0,0.05)', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden', marginBottom: '20px' }}>
-      <div style={{ backgroundColor: '#f8fafc', padding: '10px 12px', fontWeight: 'bold', color: '#132444', borderBottom: '2px solid #e2e8f0', fontSize: '0.95rem' }}>
+  const renderTablo = (baslik, liste, emoji, ozelAnahtar, aciklama) => (
+    <div
+      key={ozelAnahtar}
+      style={{
+        boxShadow: '0 1px 2px rgba(0,0,0,0.05)',
+        borderRadius: '8px',
+        border: '1px solid #e2e8f0',
+        overflow: 'hidden',
+        marginBottom: '20px'
+      }}
+    >
+      <div
+        style={{
+          backgroundColor: '#f8fafc',
+          padding: '10px 12px',
+          fontWeight: 'bold',
+          color: '#132444',
+          borderBottom: '2px solid #e2e8f0',
+          fontSize: '0.95rem'
+        }}
+      >
         {emoji} {baslik}
       </div>
-      <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', fontSize: '12px', backgroundColor: '#ffffff' }}>
+
+      <table
+        style={{
+          width: '100%',
+          borderCollapse: 'collapse',
+          textAlign: 'left',
+          fontSize: '12px',
+          backgroundColor: '#ffffff'
+        }}
+      >
         <tbody>
           {liste.map((v, i) => (
-            <tr key={i} style={{ borderBottom: '1px solid #f1f5f9' }}>
-              <td style={{ padding: '10px 12px', fontWeight: 'bold', color: '#64748b', width: '25px', textAlign: 'center', fontSize: '13px' }}>
+            <tr
+              key={i}
+              style={{ borderBottom: '1px solid #f1f5f9' }}
+            >
+              <td
+                style={{
+                  padding: '10px 12px',
+                  fontWeight: 'bold',
+                  color: '#64748b',
+                  width: '25px',
+                  textAlign: 'center',
+                  fontSize: '13px'
+                }}
+              >
                 {i + 1}
               </td>
+
               <td style={{ padding: '10px 12px' }}>
-                <div style={{ fontWeight: '700', color: '#334155', fontSize: '14px', letterSpacing: '-0.2px' }}>
+                <div
+                  style={{
+                    fontWeight: '700',
+                    color: '#334155',
+                    fontSize: '14px',
+                    letterSpacing: '-0.2px'
+                  }}
+                >
                   {v.oyuncu}
                 </div>
-                <div style={{ fontSize: '11px', color: '#64748b', fontWeight: '500', marginTop: '2px' }}>
-                  {v.takim} • <span style={{ color: '#b45309', fontWeight: 'bold' }}>{v.fiyat}</span>
+
+                <div
+                  style={{
+                    fontSize: '11px',
+                    color: '#64748b',
+                    fontWeight: '500',
+                    marginTop: '2px'
+                  }}
+                >
+                  {v.takim}
                 </div>
               </td>
-              <td style={{ padding: '10px 12px', textAlign: 'right', fontWeight: '850', color: '#132444', fontSize: '1.05rem', paddingRight: '20px' }}>
+
+              <td
+                style={{
+                  padding: '10px 12px',
+                  textAlign: 'right',
+                  fontWeight: '850',
+                  color: '#132444',
+                  fontSize: '1.05rem',
+                  paddingRight: '20px'
+                }}
+              >
                 {v.deger}
               </td>
             </tr>
           ))}
         </tbody>
       </table>
-      <div style={{
-        padding: '10px 12px',
-        backgroundColor: '#f8fafc',
-        borderTop: '1px solid #e2e8f0',
-        fontSize: '11px',
-        lineHeight: '1.4',
-        color: '#475569',
-        fontFamily: 'Verdana, sans-serif',
-      }}>
-        {seoMetni}
+
+      <div
+        style={{
+          padding: '10px 12px',
+          backgroundColor: '#f8fafc',
+          borderTop: '1px solid #e2e8f0',
+          fontSize: '11px',
+          lineHeight: '1.5',
+          color: '#475569',
+          fontFamily: 'Verdana, sans-serif'
+        }}
+      >
+        {aciklama}
       </div>
     </div>
   );
 
   return (
-    <div style={{ padding: '10px', backgroundColor: '#ffffff', minHeight: '100vh', fontFamily: ICERIK_FONTU }}>
+    <div
+      style={{
+        padding: '10px',
+        backgroundColor: '#ffffff',
+        minHeight: '100vh',
+        fontFamily: ICERIK_FONTU
+      }}
+    >
       <Header altBaslik="" />
 
-      <div className="w-full mx-auto max-w-[650px] lg:max-w-[1024px]" style={{ fontFamily: ICERIK_FONTU }}>
+      <div
+        className="w-full mx-auto max-w-[650px] lg:max-w-[1024px]"
+        style={{ fontFamily: ICERIK_FONTU }}
+      >
         <Navbar aktifSayfa="oyuncular" />
 
-        {/* STANDART BOŞLUKLU BAŞLIK BLOKU */}
-        <div style={{ textAlign: 'center', marginTop: '20px', marginBottom: '16px' }}>
-          <h1 style={{ fontSize: '1.0rem', color: '#1e293b', fontWeight: 'bold', fontFamily: BAŞLIK_FONTU, margin: 0 }}>
+        {/* SAYFA BAŞLIĞI */}
+        <div
+          style={{
+            textAlign: 'center',
+            marginTop: '20px',
+            marginBottom: '16px'
+          }}
+        >
+          <h1
+            style={{
+              fontSize: '1.0rem',
+              color: '#1e293b',
+              fontWeight: 'bold',
+              fontFamily: BAŞLIK_FONTU,
+              margin: 0
+            }}
+          >
             Fantezi Lig Oyuncu İstatistikleri
           </h1>
         </div>
 
-        {/* STANDART YEŞİL KUTU */}
-        <div style={{
-          padding: '12px 14px',
-          backgroundColor: '#f0fdf4',
-          borderRadius: '8px',
-          border: '1px solid #bbf7d0',
-          marginBottom: '16px',
-          fontSize: '13px',
-          lineHeight: '1.5',
-          color: '#166534',
-          fontFamily: ICERIK_FONTU,
-          width: '100%'
-        }}>
-          Süper Lig oyuncularının kurtarış yüzdesi, gol beklentisi (xG) ve asist beklentisi (xA) istatistiklerini inceleyin. Oyuncuların performanslarını karşılaştırarak daha detaylı tercihler yapın. <strong>Son güncelleme: 21.12.2026 22:50</strong>
+        {/* GÜNCELLEME VE SAYFA AÇIKLAMASI */}
+        <div
+          style={{
+            padding: '12px 14px',
+            backgroundColor: '#f0fdf4',
+            borderRadius: '8px',
+            border: '1px solid #bbf7d0',
+            marginBottom: '12px',
+            fontSize: '13px',
+            lineHeight: '1.5',
+            color: '#166534',
+            fontFamily: ICERIK_FONTU,
+            width: '100%'
+          }}
+        >
+          Süper Lig oyuncularının kaleci performansı, hücum katkısı ve asist üretimi gibi farklı alanlardaki istatistiklerini karşılaştırın. Veriler, oyuncuların yalnızca toplam sayılarına değil, sahada geçirdikleri süreye oranla ortaya koydukları performansa da bakmayı sağlar. Bu karşılaştırmalar, fantezi lig kadrosu oluştururken oyuncu tercihlerinizi değerlendirmenize yardımcı olabilir.
+
+          <strong> Son güncelleme: 22.12.2026</strong>
         </div>
 
-        {/* 🔄 İSTATİSTİKLER ALT SAYFA GEÇİŞ DÜĞMELERİ */}
+        {/* ORTAK VERİ SEÇİM NOTU */}
+        <div
+          style={{
+            padding: '9px 12px',
+            marginBottom: '16px',
+            backgroundColor: '#f8fafc',
+            border: '1px solid #e2e8f0',
+            borderRadius: '7px',
+            color: '#475569',
+            fontSize: '11px',
+            lineHeight: '1.5'
+          }}
+        >
+          Oyuncu karşılaştırmalarında daha anlamlı bir örneklem oluşturmak için en az 500 dakika süre almış futbolcular dikkate alınmıştır. Sıralamalar ilgili istatistik değerlerine göre hazırlanmıştır.
+        </div>
+
+        {/* İSTATİSTİK SAYFALARI ARASI GEÇİŞ */}
         <div className="flex justify-center items-center gap-2 mb-5 w-full">
-          <Link href="/oyuncular" style={{
-            fontSize: '11.5px',
-            fontFamily: ICERIK_FONTU,
-            padding: '6px 16px',
-            borderRadius: '14px',
-            backgroundColor: '#0369a1',
-            color: '#ffffff',
-            fontWeight: 'bold',
-            textDecoration: 'none',
-            border: '1px solid #075985',
-            display: 'inline-block',
-            boxShadow: '0 1px 2px rgba(0,0,0,0.06)',
-            WebkitTapHighlightColor: 'transparent'
-          }}>
+          <Link
+            href="/oyuncular"
+            style={{
+              fontSize: '11.5px',
+              fontFamily: ICERIK_FONTU,
+              padding: '6px 16px',
+              borderRadius: '14px',
+              backgroundColor: '#0369a1',
+              color: '#ffffff',
+              fontWeight: 'bold',
+              textDecoration: 'none',
+              border: '1px solid #075985',
+              display: 'inline-block',
+              boxShadow: '0 1px 2px rgba(0,0,0,0.06)',
+              WebkitTapHighlightColor: 'transparent'
+            }}
+          >
             Oyuncu İstatistikleri
           </Link>
-          <Link href="/takim-istatistikleri" style={{
-            fontSize: '11.5px',
-            fontFamily: ICERIK_FONTU,
-            padding: '6px 16px',
-            borderRadius: '14px',
-            backgroundColor: '#f0f9ff',
-            color: '#0369a1',
-            fontWeight: 'bold',
-            textDecoration: 'none',
-            border: '1px solid #bae6fd',
-            display: 'inline-block',
-            WebkitTapHighlightColor: 'transparent'
-          }}>
+
+          <Link
+            href="/takim-istatistikleri"
+            style={{
+              fontSize: '11.5px',
+              fontFamily: ICERIK_FONTU,
+              padding: '6px 16px',
+              borderRadius: '14px',
+              backgroundColor: '#f0f9ff',
+              color: '#0369a1',
+              fontWeight: 'bold',
+              textDecoration: 'none',
+              border: '1px solid #bae6fd',
+              display: 'inline-block',
+              WebkitTapHighlightColor: 'transparent'
+            }}
+          >
             Takım İstatistikleri
           </Link>
         </div>
 
-        {/* 🧤 İLK İKİ İSTATİSTİK KUTUSU (Kaleci Departmanı) */}
+        {/* KALECİ İSTATİSTİKLERİ */}
         {renderTablo(
-          "Kurtarma Yüzdesi En Yüksek Kaleciler (Lig)", 
-          istatistikler["Kurtarma Yüzdesi"], 
-          "🧤", 
+          "Kurtarma Yüzdesi En Yüksek Kaleciler",
+          OYUNCU_DATA["Kurtarma Yüzdesi"],
+          "🧤",
           "ist-kurtarma",
-          "16. hafta sonunda Onana ve Ederson yüzde 80 üzerindeler. Sıralamadaki diğer dikkat çeken isimler olan Ertuğrul ve Lafont'u da bu tabloyu inceleyen okuyucular için özel olarak vurgulayalım."
+          "Kurtarma yüzdesi, kalecinin karşılaştığı isabetli şutların ne kadarını kurtardığını gösterir. Bu oran, kalecinin şutları önleme başarısını değerlendirirken kullanılabilir. İlk beşin ardından Ertuğrul Taşkıran %74,1 ile altıncı, Alban Lafont ise %71,6 ile yedinci sıradadır. Fantezi lig açısından bu veri, kaleci tercihinde savunma performansını değerlendirirken dikkate alınabilecek göstergelerden biridir."
         )}
-        
+
         {renderTablo(
-          "Ligde (90' Başına) Yenilen Gol", 
-          istatistikler["90 Dakikada Yenilen Gol"], 
-          "🥅", 
+          "90 Dakikada Yenilen Gol",
+          OYUNCU_DATA["90 Dakikada Yenilen Gol"],
+          "🥅",
           "ist-yenilentop",
-          "17. hafta öncesi istatistikleri sizlerle. Güncel olarak kadro dışı veya yedek durumdaki kaleciler ana sıralamaya dahil edilmemiştir: Luka, Deniz D., Deniz E., Bilal, Moldovan, Fofana. Victor ve Ertuğrul ise maç başına en çok gol yiyen altıncı ve yedinci kaleci."
+          "90 dakika başına yenilen gol ortalaması, kalecinin görev yaptığı süreye oranla kalesinde kaç gol gördüğünü gösterir. Bu ölçüm, farklı sayıda maçta görev alan kalecilerin karşılaştırılmasını kolaylaştırır. Fantezi lig kadrosunda kaleci seçerken yalnızca kurtarış oranına değil, takımın savunma performansına ve yenilen gol ortalamasına da birlikte bakmak daha sağlıklı bir değerlendirme sağlar."
         )}
 
-        {/* 🎯 DİĞER İKİ İSTATİSTİK KUTUSU (Ofans Departmanı) */}
+        {/* HÜCUM İSTATİSTİKLERİ */}
         {renderTablo(
-          "xG (90' Başına Gol Beklentisi) Liderleri", 
-          istatistikler["90 Dakikada xG (Beklenen Gol)"], 
-          "🔥", 
-          "ist-xg",
-          "Süper Lig'de oynadığı 90 dakika başına en yüksek gol beklentisi (xG) yakalayan hücumcular burada listelenmektedir. Şansları gole çevirme oranlarına da dikkat edilmesi gereken bu isimler, ceza sahası içinde çok topla buluşan ve fantezi lig kadrolarının değişmez golcü adayları olan oyunculardır. 0,80 istatistikli Diagne takımından ayrıldığı için listeye dahil edilmemiştir. Orakpo ve Vlahovic bu hafta altıncı ve yedinci sıradalar."
+          "Penaltısız Gol ve Asist / 90 Liderleri",
+          OYUNCU_DATA["Penaltısız Gol ve Asist / 90"],
+          "🔥",
+          "ist-ga-pk",
+          "Penaltısız gol ve asist toplamının 90 dakikaya oranı, oyuncunun penaltı golleri hariç doğrudan hücum katkısını gösterir. Bu ölçüm, yalnızca gol sayısına bakmak yerine oyuncunun gol ve asist üretimini birlikte değerlendirmeye imkan verir. İlk beşin ardından Mohamed Salah 0,96 ile altıncı, Emrecan Bulut ise 0,93 ile yedinci sıradadır. Fantezi ligde hücum oyuncularını karşılaştırırken bu değer, süre başına üretkenliği görmek için kullanılabilir."
         )}
-        
+
         {renderTablo(
-          "xA (90' Başına Asist Beklentisi) Liderleri", 
-          istatistikler["90 Dakikada xA (Beklenen Asist)"], 
-          "🎯", 
-          "ist-xa",
-          "Üçüncü bölgede anahtar paslar ve gol pası beklentisi (xA) üreten yaratıcı oyuncular, takım arkadaşlarını net gol pozisyonuna sokma becerileriyle öne çıkar. Duran top kullanan ve asist potansiyeli yüksek orta saha veya bekleri seçerken bu veriler yönlendiricidir. Sara ve Laçi takım arkadaşlarına yarattıkları pozisyonlarla listenin devamındalar."
+          "90 Dakikada Asist Liderleri",
+          OYUNCU_DATA["Asist / 90"],
+          "🎯",
+          "ist-asist",
+          "Asist / 90 istatistiği, oyuncunun sahada geçirdiği süreye oranla ne sıklıkta gol pası verdiğini gösterir. Özellikle hücum organizasyonlarında görev alan orta saha oyuncularını ve yaratıcı kanatları karşılaştırmak için yararlı bir ölçümdür. İlk beşin ardından Victor Osimhen 0,49 ile altıncı, Romelu Lukaku ise 0,47 ile yedinci sıradadır. Bu veriyi oyuncunun oynama süresi, takımının hücum gücü ve fikstürüyle birlikte değerlendirmek, asist potansiyeli olan isimleri belirlemeye yardımcı olabilir."
         )}
 
+        {/* KADRO YÖNLENDİRME */}
+        <div
+          style={{
+            marginTop: '16px',
+            padding: '12px 16px',
+            backgroundColor: '#f8fafc',
+            borderRadius: '8px',
+            border: '1px solid #e2e8f0',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            gap: '10px',
+            fontFamily: ICERIK_FONTU
+          }}
+        >
+          <span
+            style={{
+              fontSize: '13px',
+              color: '#334155',
+              fontWeight: 500
+            }}
+          >
+            İstatistiklere Göre Kadronu Dene →
+          </span>
 
-{/* 🎯 KADRO YÖNLENDİRME */}
-<div style={{
-  marginTop: '16px',
-  padding: '12px 16px',
-  backgroundColor: '#f8fafc',
-  borderRadius: '8px',
-  border: '1px solid #e2e8f0',
-  display: 'flex',
-  alignItems: 'center',
-  justifyContent: 'space-between',
-  gap: '10px',
-  fontFamily: ICERIK_FONTU
-}}>
-  <span style={{ fontSize: '13px', color: '#334155', fontWeight: 500 }}>
-    İstatistiklere Göre Kadronu Dene →
-  </span>
-  <Link
-    href="/kadronu-dene"
-    style={{
-      padding: '6px 14px',
-      backgroundColor: '#fffbeb',
-      color: '#b45309',
-      border: '1px solid #f59e0b',
-      borderRadius: '6px',
-      textDecoration: 'none',
-      fontSize: '13px',
-      fontWeight: 600,
-      whiteSpace: 'nowrap'
-    }}
-  >
-    Kadrom
-  </Link>
-</div>
+          <Link
+            href="/kadronu-dene"
+            style={{
+              padding: '6px 14px',
+              backgroundColor: '#fffbeb',
+              color: '#b45309',
+              border: '1px solid #f59e0b',
+              borderRadius: '6px',
+              textDecoration: 'none',
+              fontSize: '13px',
+              fontWeight: 600,
+              whiteSpace: 'nowrap'
+            }}
+          >
+            Kadrom
+          </Link>
+        </div>
 
+        {/* İSTATİSTİKLERİN FANTEZİ LİGDE KULLANIMI */}
+        <div
+          style={{
+            padding: '12px 14px',
+            backgroundColor: '#f8fafc',
+            borderRadius: '6px',
+            border: '1px solid #e2e8f0',
+            marginTop: '24px',
+            marginBottom: '24px',
+            fontSize: '0.85rem',
+            lineHeight: '1.6',
+            color: '#475569',
+            fontFamily: ICERIK_FONTU
+          }}
+        >
+          <strong>Oyuncu istatistikleri kadro seçiminde nasıl değerlendirilir?</strong>
 
-        {/* 📝 3. SEO UYUMLU DETAYLI BİLGİLENDİRME METNİ */}
-        <div style={{
-          padding: '12px 14px',
-          backgroundColor: '#f8fafc',
-          borderRadius: '6px',
-          border: '1px solid #e2e8f0',
-          marginTop: '24px',
-          marginBottom: '24px',
-          fontSize: '0.85rem',
-          lineHeight: '1.5',
-          color: '#475569',
-          fontFamily: ICERIK_FONTU
-        }}>
-          <strong>Oyuncu İstatistikleri,</strong> FotMob ve Fbref veri sağlayıcılarından derlenen performans ölçümleriyle hazırlanır ve fantezi lig oyun içi fiyatlarıyla birlikte değerlendirilir. xG ve xA gibi veriler, henüz gole veya asiste dönüşmemiş pozisyon üretimini görmeye yardımcı olur. Bu istatistikleri oyuncu fiyatları ve haftalık maç değerlendirmeleriyle birlikte inceleyerek kadronuz için alternatifler belirleyebilirsiniz.
+          <p style={{ marginTop: '8px' }}>
+            Bir oyuncunun toplam gol veya asist sayısı, performansını anlamak için tek başına yeterli olmayabilir. Sahada geçirdiği süreye göre ürettiği hücum katkısı, benzer pozisyondaki futbolcuları karşılaştırırken daha farklı bir bakış açısı sunar. Kalecilerde ise kurtarma yüzdesi ve 90 dakika başına yenilen gol ortalaması, savunma performansını iki ayrı yönden incelemeyi sağlar.
+          </p>
+
+          <p style={{ marginTop: '8px' }}>
+            Bu veriler tek başına gelecek haftanın puanını garanti etmez. Oyuncunun muhtemel ilk 11 durumu, rakibin gücü, iç saha veya deplasman performansı ve takımının maçtaki gol beklentisi gibi etkenlerle birlikte değerlendirilmelidir. İstatistikleri haftalık fikstür ve oyuncu tercihleriyle bir arada incelemek, kadro kurarken daha bilinçli kararlar vermenize yardımcı olabilir.
+          </p>
+
+          <p style={{ marginTop: '8px' }}>
+            <strong>Veri kaynağı:</strong>{' '}
+            <a
+              href="https://fbref.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{
+                color: '#0369a1',
+                textDecoration: 'underline'
+              }}
+            >
+              FBref
+            </a>
+            . İstatistikler ilgili lig ve oyuncu performans tablolarından derlenmiştir.
+          </p>
         </div>
 
         <Footer />
