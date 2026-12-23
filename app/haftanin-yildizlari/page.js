@@ -103,7 +103,7 @@ export default function HaftaninYildizlariSayfasi() {
   fontFamily: ICERIK_FONTU,
   width: '100%'
 }}>
-  <strong>Veri Güncelleme Notu:</strong> Fantezi lig haftalık ve toplam en çok puan kazananlar tablolarımız, maçlardan sonra puanlar kesinleşince ve hafta bitiminde resmi bilgilendirmeler doğrultusunda düzenli olarak işlenmektedir, bu süreçte sıralamalar değişebilir. Bu veriler ışığında hem haftalık çıkış yakalayan sürpriz isimleri hem de sezon boyunca istikrarını koruyan güvenilir oyuncuları tek ekranda karşılaştırabilirsiniz. Son güncelleme: 21.12.2026 22:34
+  <strong>Veri Güncelleme Notu:</strong> Haftalık ve toplam oyuncu puanları, resmi fantezi lig puanları kesinleştikçe güncellenmektedir. Son güncelleme: 21.12.2026 22:34
 </div>
 
 
@@ -156,7 +156,7 @@ export default function HaftaninYildizlariSayfasi() {
           color: '#334155',
           fontFamily: ICERIK_FONTU
         }}>
-          <strong>16. hafta sonunda</strong> Salah, en yüksek puan toplayan oyuncu konumunda ve orta sahadaki liderliğini bu hafta da koruyor. Orta saha sıralamasında Greenwood ikinci durumdayken üçüncü sıradaki Berkan bu hafta yaptığı asist ile farkı azalttı. En iyi forvetler sıralamasına Orban zirvede yer almaya devam ederken Vlahovic ve Benedyczak iki ve üçteler. Kaleci tablosunda bu hafta da değişiklik yok ilk üçte. Kaleciler bölümünde, yüksek kurtarış yüzdelerine sahip eldivenlerin performansları puan tablosuna da doğrudan yansırken, savunma hattında Skriniar ve Pina aynı puanla ilk ikideler. Genel toplam tabloları sezon başından bu yana istikrarını koruyan en güvenilir kaptan adaylarını belirlemeniz için önem taşır. Sitemizin diğer sekmelerindeki haberler ve oyuncu durumları ile buradaki genel istatistikleri harmanlayarak fantezi futbol kadrolarınızı doğru verilere dayalı olarak iyileştirebilirsiniz. Maç sonları ve hafta bitiminde, resmi fantezi lig uygulamasında açıklanan puanlar ile güncellenen tablolarımızda bu süreçte sıralama değişiklikleri olabilir.
+          <strong>16. hafta sonunda</strong> Salah 127 puanla genel sıralamada ve orta saha oyuncuları arasında zirvede yer alırken Greenwood 112, Berkan ise 97 puana ulaştı. Forvetlerde Orban 125 puanla ilk sırada, Vlahovic ve Benedyczak ise onu takip ediyor. Kaleci sıralamasında ilk üçteki oyuncuların yerleri geçen haftaya göre değişmedi. Aynı zamanda bu üçlü kurtarış yüzdelerinde en üst sıralarda. Kurtarış yüzdelerini 'Oyuncular' sayfamızdan inceleyebilirsiniz. Savunmada ise Pina ve Skriniar 91 puanla ilk iki sırayı paylaşıyor. Genel toplam puanları, sezon boyunca istikrarlı performans gösteren oyuncuları takip etmek için önemli bir karşılaştırma sunuyor.
         </div>
 
 {/* 🎯 KADRO YÖNLENDİRME */}
@@ -209,7 +209,7 @@ export default function HaftaninYildizlariSayfasi() {
           color: '#475569',
           fontFamily: ICERIK_FONTU
         }}>
-          <strong>Fantezi Lig En İyiler Analizi:</strong> Süper Lig'de geride kalan haftanın en yüksek performans ve skor katkısı gösteren oyuncuları ile mevkilerine göre dağılımları bu sayfada listelenmektedir. Kaleci, defans, orta saha ve forvet oyuncularının topladığı haftalık puanların yanı sıra genel toplamdaki en başarılı isimleri inceleyebilir, fantezi futbol kadrolarınızı bu istatistikler doğrultusunda oluşturabilirsiniz. En yüksek puanı toplayan oyuncuları tek bir kadroda buluşturmak bütçe sınırı nedeniyle her zaman mümkün olmayabileceğinden, en iyiler tablosundaki istikrarlı yıldızları kadronuzda tutup kalan bütçeyi fiyat-performans oranı yüksek yükselen isimlere ayırmak uzun vadede en dengeli stratejiyi sunar. Dönemsel form grafiklerini yakalamak adına güncel <strong>Blog</strong> analizlerimizi de takip listenize ekleyebilirsiniz.
+          <strong>Fantezi Lig En İyiler Analizi:</strong> Bu sayfada TFF Fantezi Lig'de haftalık ve sezonluk oyuncu performanslarını mevkilerine göre karşılaştırabilirsiniz. Kaleci, defans, orta saha ve forvet kategorilerindeki puan sıralamaları, haftanın öne çıkan isimlerini ve sezonun genelinde yüksek puan toplayan oyuncuları takip etmenizi sağlar. Kadro tercihlerinizi yaparken bu puanları güncel oyuncu durumları, maç programı ve bütçe imkanlarıyla birlikte değerlendirebilirsiniz. Haftalık gelişmeler ve oyuncu analizleri için <strong>Blog</strong> bölümümüzü de inceleyebilirsiniz.
         </div>
 
         <Footer />

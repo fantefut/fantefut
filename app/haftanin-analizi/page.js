@@ -1,10 +1,11 @@
+
 'use client';
 import { useState } from 'react';
 import { Navbar, Header, Footer, BAŞLIK_FONTU, ICERIK_FONTU } from '../utils';
 import Link from 'next/link';
 import ScrollToTop from '../ScrollToTop';
 
-// 📊 YENİ ÖZGÜN VE ESNEK OYUNCU ÖNERİLERİ HAVUZU (Takım ve Fiyat Bilgisiyle)
+// 📊 OYUNCU ÖNERİLERİ
 const REHBER_DATA = {
   "Kaleci": [
     { isim: "Onana Ⓚ", takim: "Trabzonspor", fiyat: "5M" },
@@ -41,16 +42,36 @@ const REHBER_DATA = {
   ]
 };
 
-// 📝 ADSENSE DOSTU TABLO ALTI ANALİZ METİNLERİ
+// 📝 MEVKİ ANALİZLERİ
 const REHBER_ANALIZLERI = {
-  "Kaleci": <>Haftalık kaleci performans analizlerinde; o haftaki rakipleri, kurtarış yüzdeleri ve takımların savunma direnci çok önemlidir. <strong>Erzurumspor'un ev sahibi olmasına rağmen Trabzonspor karşısında fazla pozisyon bulamayacağını düşünüyoruz hücum istatistiklerine bakınca, o yüzden Onana ilk tercihimiz.</strong> Rakiplerine karşı kuvvetli gördüğümüz ekiplerin kalecileri ile seçimleri tamamladık.</>,
-  
-  "Defans": <>Defans oyuncusu seçimlerinde hem gol yememe (clean sheet) potansiyeli yüksek takımlara hem hücuma katkı sağlayan beklere hem de duran toptan goller atan stoperlere yönelmek puanınızı çoğaltacaktır. On yedinci hafta eşleşmelerine göre yaptığımız analizlerde öne çıkan isimleri sizin için derledik. <strong>Favori gördüğümüz takımların hücuma katkı sağlayan beklerine öncelik verdik. Yanlarına takımlarının gol yeme ihtimali düşük ve duran toptan kafa tehdidi olan stoperleri ekledik. Sakatlıkları ana sayfadan ve sosyal medya hesaplarımızdan takip edip kadronuzu güncelleyebilirsiniz.</strong> </>,
-  
-  "Orta Saha": <><strong>Samsunspor ve Trabzonspor'dan maçın hızını arttıran oyuncuları, Beşiktaş ve Rize'den oyun kurucu - uzaktan şut tehdidi olan oyuncuları tercih ettik.</strong> Yanlarına oynadığı futbolu beğendiğimiz ve istatistiklerine bakarak etkili olabileceğine inandığımız orta alan oyuncularını ekledik.</>,
-  
-  "Forvet": <><strong>Yayda uygun pozisyonlarda topla buluşturulabilirse Shomurodov'un skor bulacağını düşünüyoruz. Oyun gücüyle Gençlerbirliği'ne karşı en az iki gol atmasını beklediğimiz Rizespor'da gelişmeler takip edilmeli Ali Sowe veya Borrelli seçimi ona göre yapılmalı.</strong> Fenerbahçe - Amed SF maçı gollü geçebilir ancak şimdilik Süper Kupa maçları ve transfer dönemini izleyelim. Takımların rotasyonlarının dikkatle takip edilmesi gerekir. Kadro kaydetme saatine kadar güncel futbol haberlerini kontrol etmeye devam ediyoruz.</>
+  "Kaleci": <>Haftalık kaleci performans analizlerinde; o haftaki rakipleri, kurtarış yüzdeleri ve takımların savunma direnci çok önemlidir. <strong> Erzurumspor'un hücum istatistiklerine bakınca ev sahibi olmasına rağmen Trabzonspor karşısında fazla pozisyon bulamayacağını düşünüyoruz, o yüzden Onana ilk tercihimiz.</strong> Rakiplerine karşı kuvvetli gördüğümüz ekiplerin kalecileri ile seçimleri tamamladık.</>,
+
+  "Defans": <>Defans oyuncusu seçimlerinde hem gol yememe (clean sheet) potansiyeli yüksek takımlara hem hücuma katkı sağlayan beklere hem de duran toptan goller atan stoperlere yönelmek puanınızı çoğaltabilir. On yedinci hafta eşleşmelerine göre yaptığımız analizlerde öne çıkan isimleri sizin için derledik. <strong>Favori gördüğümüz Samsunspor'un hücuma katkı veren sol beki Tomasson'u ilk sıraya yazdık. Skor potansiyelli bek oyuncularıyla devam ettik. Yanlarına takımlarının gol yeme ihtimali düşük ve duran toplarda kafa golü tehdidi olan stoperleri ekledik. Sakatlıkları ana sayfadan ve sosyal medya hesaplarımızdan takip edip kadronuzu güncelleyebilirsiniz.</strong></>,
+
+  "Orta Saha": <><strong>Samsunspor ve Trabzonspor'dan maçın hızını artıran oyuncuları, Beşiktaş ve Rizespor'dan oyun kurucu ve uzaktan şut tehdidi olan oyuncuları tercih ettik.</strong> Yanlarına oynadığı futbolu beğendiğimiz ve istatistiklerine bakarak etkili olabileceğine inandığımız orta alan oyuncularını ekledik.</>,
+
+  "Forvet": <><strong>Yayda uygun pozisyonlarda topla buluşturulabilirse Shomurodov'un skor bulacağını düşünüyoruz. Oyun gücüyle Gençlerbirliği karşısında en az iki gol atmasını beklediğimiz Rizespor'da Ali Sowe mu, Borrelli mi tercih edilmeli sorusunun cevabı maç öncesi kadro ve gelişmelere göre netleşecek.</strong> Fenerbahçe - Amed SF maçı gollü geçebilir ancak şimdilik Süper Kupa maçlarını ve transfer dönemini izleyelim. Takımların rotasyonlarının dikkatle takip edilmesi gerekir. Kadro kaydetme saatine kadar güncel futbol haberlerini kontrol etmeye devam ediyoruz.</>
 };
+
+// 🗓️ HAFTALIK DEĞERLENDİRMELER
+const HAFTALIK_DEGERLENDIRMELER = [
+  {
+    hafta: "17. Hafta",
+    metin: <>Başkanı istifa eden Gaziantep FK karşısında lider Galatasaray, topla oynama yüzdesi yüksek olup bu maçta da Gençlerbirliği'ne karşı oyunu kontrol etmesini beklediğimiz Rizespor ve deplasmanda olmalarına rağmen ligin hücum istatistikleri düşük takımlarıyla karşılaşacak Samsunspor, Trabzonspor ve Başakşehir önde gördüğümüz takımlar. Transfer sezonu dikkatle takip edilmeli, Süper Kupa maçları ve olası rotasyonlar da belirleyici olabilir.</>
+  },
+  {
+    hafta: "16. Hafta",
+    metin: <>Mütevazı kadrosu ile ligde yarışan Alanyaspor'u ağırlayacak olan Galatasaray'dan oyuncu alınabilir. Haftanın en net favorilerinden, lig sonuncusu Eyüpspor'u konuk edecek Konyaspor'dan üç oyuncu seçilebilir. Pozisyon tercihinize göre Bahadır, Masuaku, Andzouana, Emir, Deniz, Muleka ve Enis arasından seçim yapabilirsiniz. Dompe ve Baniya takımla çalışmalara başladı. Emre Belözoğlu teknik direktör olarak birkaç hafta önce çalıştırdığı Kasımpaşa deplasmanına Fenerbahçe ile favori olarak gidiyor. Vedat ve Greenwood seçimleri yapılabilir. Trabzonspor ise maddi sorunlarını çözmeye çalışan Kocaelispor'u ağırlıyor. Selçuk İnan idaresindeki oyuncular sahaya sorunlarını şu ana kadar yansıtmasa da bu durum bir noktada değişebilir; bu hafta Selçuk İnan cezası nedeniyle kulübede olamayacak. Salah, son haberlere göre sakatlığı nedeniyle Kocaelispor maçında olmayabilir. Başakşehir ise evinde Erzurumspor'a karşı favori. Gol yeme sorununu bu hafta çözeceğini düşünenler bek oyuncularını tercih edebilir.</>
+  },
+  {
+    hafta: "15. Hafta",
+    metin: <>Galatasaray haftanın en favori takımı, doğal olarak üç oyuncu seçimi yapılabilir ama Avrupa maçları sonrası rotasyonlara dikkat. Kocaelispor'a savunmada güvenmeye devam ediyoruz. Çıkış arayan Gaziantep FK karşısında Beşiktaş gol bulacaktır ama kalesini kapatabilir mi soru işareti. Göztepe'nin kendi sahasında Konyaspor'a gol ve goller atabileceğini düşünüyoruz. Zor maçlardan olduğu gibi bu derbiden de uzak durmakta fayda var. Yine de yapay zekaya hazırlattığımız, 15. hafta bazında istatistiksel veri ve beklentilere göre Vedat ve Greenwood'u önerilerimize yazdık. Başka oyuncu almak isteyenler, kontrataklarda etkili olabilecek Salah'ı deneyebilir.</>
+  },
+  {
+    hafta: "14. Hafta",
+    metin: <>Rakiplerine karşı oyun güçleriyle öne çıkan; bu haftanın gol yememe potansiyeli yüksek takımı Kocaelispor, gol atma potansiyeli yüksek takımı Trabzonspor olarak görünüyor. İç saha avantajlarıyla Galatasaray, Amed SF ve Beşiktaş değerlendirilmeli. Osimhen ve Dju takip edilmeli. Gençlerbirliği'ne güvenip oyuncu almak isteyenler Mendes, Traore, Gouveia ve İrfan Can arasından seçim yapabilir.</>
+  }
+];
 
 export default function HaftaninAnaliziSayfasi() {
   const [onerilenOyuncular] = useState(REHBER_DATA);
@@ -58,12 +79,14 @@ export default function HaftaninAnaliziSayfasi() {
   const renderMevkiTablosu = (mName, liste, emoji, uniqueKey) => (
     <div key={uniqueKey} style={{ marginBottom: '25px' }}>
       <div style={{ boxShadow: '0 1px 2px rgba(0,0,0,0.05)', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
-        <div style={{ backgroundColor: '#f8fafc', padding: '8px 12px', fontWeight: 'bold', color: '#132444', borderBottom: '2px solid #e2e8f0', fontSize: '0.95rem' }}>{emoji} {mName} Önerileri</div>
+        <div style={{ backgroundColor: '#f8fafc', padding: '8px 12px', fontWeight: 'bold', color: '#132444', borderBottom: '2px solid #e2e8f0', fontSize: '0.95rem' }}>
+          {emoji} {mName} Önerileri
+        </div>
         <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', fontSize: '12px', backgroundColor: '#ffffff' }}>
           <tbody>
             {liste.map((v, i) => (
               <tr key={i} style={{ borderBottom: '1px solid #f1f5f9' }}>
-                <td style={{ padding: '10px 12px', fontWeight: 'bold', color: '#64748b', width: '25px', textAlign: 'center', fontSize: '13px' }}>{i+1}</td>
+                <td style={{ padding: '10px 12px', fontWeight: 'bold', color: '#64748b', width: '25px', textAlign: 'center', fontSize: '13px' }}>{i + 1}</td>
                 <td style={{ padding: '10px 12px' }}>
                   <div style={{ fontWeight: '700', color: '#334155', fontSize: '14px', letterSpacing: '-0.2px' }}>{v.isim}</div>
                   <div style={{ fontSize: '11px', color: '#94a3b8', marginTop: '1px' }}>{v.takim}</div>
@@ -92,6 +115,7 @@ export default function HaftaninAnaliziSayfasi() {
       )}
     </div>
   );
+
   return (
     <div style={{ padding: '10px', backgroundColor: '#ffffff', minHeight: '100vh', fontFamily: ICERIK_FONTU }}>
       <Header altBaslik="" />
@@ -99,116 +123,164 @@ export default function HaftaninAnaliziSayfasi() {
       <div className="w-full mx-auto max-w-[650px] lg:max-w-[1024px]" style={{ fontFamily: ICERIK_FONTU }}>
         <Navbar aktifSayfa="analiz" />
 
-{/* STANDART BOŞLUKLU BAŞLIK BLOKU */}
-<div style={{ textAlign: 'center', marginTop: '20px', marginBottom: '16px' }}>
-  <h1 style={{ fontSize: '1.0rem', color: '#1e293b', fontWeight: 'bold', fontFamily: BAŞLIK_FONTU, margin: 0 }}>
-    Fantezi Lig Kaptan Önerileri Kadro Tüyoları
-  </h1>
-</div>
+        {/* SAYFA BAŞLIĞI */}
+        <div style={{ textAlign: 'center', marginTop: '20px', marginBottom: '16px' }}>
+          <h1 style={{ fontSize: '1.0rem', color: '#1e293b', fontWeight: 'bold', fontFamily: BAŞLIK_FONTU, margin: 0 }}>
+            Fantezi Lig Kaptan Önerileri Kadro Tüyoları
+          </h1>
+        </div>
 
-{/* YENİ EKLENEN STANDART YEŞİL KUTU */}
-<div style={{
-  padding: '12px 14px',
-  backgroundColor: '#f0fdf4',
-  borderRadius: '8px',
-  border: '1px solid #bbf7d0',
-  marginBottom: '20px',
-  fontSize: '13px',
-  lineHeight: '1.5',
-  color: '#166534',
-  fontFamily: ICERIK_FONTU,
-  width: '100%'
-}}>
-  <strong>Kadro Strateji Notu:</strong> Haftalık fantezi lig mücadelelerinde fark yaratabilecek oyuncu önerileri, kaptan seçimleri, bütçe dostu alternatifler oyun içi futbolcu fiyatlarıyla birlikte pozisyonlarına göre güncellenmektedir. Oyuncuların yanındaki Ⓚ işareti, eğer o mevkiden kaptan seçme düşünceniz varsa tavsiye niteliğindedir. Son güncelleme: 19.12.2026 21:55
-</div>
+        {/* YEŞİL KUTU */}
+        <div style={{
+          padding: '12px 14px',
+          backgroundColor: '#f0fdf4',
+          borderRadius: '8px',
+          border: '1px solid #bbf7d0',
+          marginBottom: '20px',
+          fontSize: '13px',
+          lineHeight: '1.5',
+          color: '#166534',
+          fontFamily: ICERIK_FONTU,
+          width: '100%'
+        }}>
+          <strong>Kadro Strateji Notu:</strong> Haftalık oyuncu önerileri, kaptan seçenekleri ve farklı bütçelere uygun alternatifler oyun içi futbolcu fiyatları dikkate alınarak mevkilerine göre sunulmaktadır. Oyuncuların yanındaki Ⓚ işareti, o mevkiden kaptan seçmeyi düşünenler için tavsiye niteliğindedir. Son güncelleme: 19.12.2026 21:55
+        </div>
 
-
-        <h2 style={{ 
-          fontSize: '0.85rem', color: '#64748b', marginBottom: '12px', marginTop: '14px',
-          fontFamily: ICERIK_FONTU, fontWeight: 'bold', 
-          letterSpacing: '0.5px', textAlign: 'left', width: '100%' 
+        {/* GÜNCEL HAFTANIN OYUNCU ÖNERİLERİ */}
+        <h2 style={{
+          fontSize: '0.85rem',
+          color: '#64748b',
+          marginBottom: '12px',
+          marginTop: '14px',
+          fontFamily: ICERIK_FONTU,
+          fontWeight: 'bold',
+          letterSpacing: '0.5px',
+          textAlign: 'left',
+          width: '100%'
         }}>
           Fantezi Lig On Yedinci Hafta Kadronuz İçin Oyuncu Önerileri ve Kaptan Seçimi
         </h2>
 
-        {/* 🧤 KALECİLER BÖLÜMÜ */}
         {renderMevkiTablosu("Kaleci", onerilenOyuncular["Kaleci"], "🧤", "t_k")}
-
-        {/* 🛡️ DEFANSLAR BÖLÜMÜ */}
         {renderMevkiTablosu("Defans", onerilenOyuncular["Defans"], "🛡️", "t_d")}
-
-        {/* 🎯 ORTA SAHALAR BÖLÜMÜ */}
         {renderMevkiTablosu("Orta Saha", onerilenOyuncular["Orta Saha"], "🎯", "t_o")}
-
-        {/* ⚽ FORVETLER BÖLÜMÜ */}
         {renderMevkiTablosu("Forvet", onerilenOyuncular["Forvet"], "⚽", "t_f")}
 
-
-{/* 🎯 KADRO YÖNLENDİRME */}
-<div style={{
-  marginTop: '16px',
-  padding: '12px 16px',
-  backgroundColor: '#f8fafc',
-  borderRadius: '8px',
-  border: '1px solid #e2e8f0',
-  display: 'flex',
-  alignItems: 'center',
-  justifyContent: 'space-between',
-  gap: '10px',
-  fontFamily: ICERIK_FONTU
-}}>
-  <span style={{ fontSize: '13px', color: '#334155', fontWeight: 500 }}>
-    Tüyolara Göre Kadronu Kur →
-  </span>
-  <Link
-    href="/kadronu-dene"
-    style={{
-      padding: '6px 14px',
-      backgroundColor: '#fffbeb',
-      color: '#b45309',
-      border: '1px solid #f59e0b',
-      borderRadius: '6px',
-      textDecoration: 'none',
-      fontSize: '13px',
-      fontWeight: 600,
-      whiteSpace: 'nowrap'
-    }}
-  >
-    Kadrom
-  </Link>
-</div>
-
-        {/* 3. 🎯 KISA SEO METNİ */}
+        {/* 17. HAFTA DEĞERLENDİRMESİ */}
         <div style={{
-          padding: '12px 14px',
           backgroundColor: '#f8fafc',
-          borderRadius: '6px',
           border: '1px solid #e2e8f0',
-          marginTop: '24px',
-          marginBottom: '12px',
-          fontSize: '0.85rem',
-          lineHeight: '1.5',
+          borderRadius: '8px',
+          padding: '14px',
+          marginTop: '8px',
+          marginBottom: '18px',
+          fontSize: '13px',
           color: '#475569',
-          fontFamily: ICERIK_FONTU
+          lineHeight: '1.6'
         }}>
-          <strong>Fantezi Futbol Tüyoları:</strong> <strong>17. haftanın düşünceleri:</strong> Başkanı istifa eden Gaziantep FK karşısında lider Galatasaray, topla oynama yüzdesi yüksek olup bu maçta da Gençlerbirliği'ne karşı oyunu kontrol etmesini beklediğimiz Rizespor ve deplasmanda olmalarına rağmen ligin hücum istatistikleri düşük takımlarıyla karşılaşacak Samsunspor, Trabzospor, Başakşehir önde gördüğümüz takımlar. Transfer sezonu dikkatle takip edilmeli, Süper Kupa maçları rotasyonları da belirleyici olabilir. <strong>16. haftanın düşünceleri:</strong> Mütevazi kadrosu ile ligde yarışan Alanyaspor'u ağırlayacak olan Galatasaray'dan oyuncu alınabilir. Haftanın en net favorilerinden, lig sonuncusu Eyüpspor'u konuk edecek Konyaspor'dan üç oyuncu kesinlikle seçilmeli. Pozisyon tercihinize göre Bahadır, Masuaku, Andzouana, Emir, Deniz, Muleka ve Enis arasından seçimler yapabilirsiniz. Dompe ve Baniya takımla çalışmalara başladı. Emre Belözoğlu teknik direktör olarak birkaç hafta önce çalıştırdığı Kasımpaşa deplasmanına favori olarak gidiyor Fenerbahçe ile. Vedat ve Greenwood seçimleri yapılabilir. Trabzonspor ise maddi sorunlarını çözmeye çalışan Kocaelispor'u ağırlıyor. Selçuk İnan idaresindeki oyuncular sahaya sorunlarını şu ana kadar yansıtmasa da bu durum bir noktada değişebilir ki bu hafta Selçuk İnan cezası nedeniyle kulübede olamayacak. Salah, son haberlere göre Kocaelispor maçında olmayacak sakatlığı nedeniyle. Başakşehir ise evinde Erzurumspor'a karşı favori, gol yeme sorununu bu hafta çözer diyenler bek oyuncularını tercih edebilir. <strong>15. haftanın düşünceleri:</strong> Galatasaray haftanın en favori takımı, doğal olarak 3 oyuncu seçimi yapılabilir ama Avrupa maçları sonrası rotasyonlara dikkat. Kocaelispor'a savunmada güvenmeye devam ediyoruz. Çıkış arayan Gaziantep FK karşısında Beşiktaş gol bulacaktır ama kalesini kapatabilir mi soru işareti. Göztepe'nin kendi sahasında Konyaspor'a gol ve goller atabileceğini düşünüyoruz. Zor maçlardan olduğu gibi bu derbiden de uzak durmakta fayda var, yine de yapay zekaya hazırlattığımız, 15. hafta bazında istatiksel veri/beklentilere göre Vedat ve Greenwood'u önerilerimize yazdık. Başka oyuncu almak isteyenler, kontralarda etkili olabilecek süperstar Salah'ı deneyebilir. <strong>14. haftanın düşünceleri:</strong> Rakiplerine karşı oyun güçleriyle öne çıkan; bu haftanın gol yemez takımı Kocaelispor, atar takımı Trabzonspor olarak görünüyor. İç saha avantajlarıyla Galatasaray, Amed SF ve Beşiktaş değerlendirilmeli. Osimhen ve Dju takip edilmeli. Gençlerbirliği'ne güvenip oyuncu almak isteyenler Mendes, Traore, Gouveia, İrfan Can arasından seçim yapabilir.
+          <h3 style={{ fontSize: '0.95rem', color: '#132444', fontWeight: 'bold', marginTop: 0, marginBottom: '8px' }}>
+            17. Hafta Değerlendirmesi
+          </h3>
+          {HAFTALIK_DEGERLENDIRMELER[0].metin}
         </div>
 
-        {/* 4. 📝 GENEL ANALİZ KUTUSU (UZUN SEO REHBERİ) */}
-        <div style={{ backgroundColor: '#f8fafc', border: '1px solid #cbd5e1', borderRadius: '8px', padding: '18px', color: '#1e293b', fontSize: '13.5px', fontWeight: '500', lineHeight: '1.65', marginBottom: '25px', marginTop: '0px' }}>
-          <h3 style={{ fontSize: '1.15rem', color: '#132444', fontWeight: 'bold', marginBottom: '12px', marginTop: '0' }}>Fantezi Lig Tüyo ve Eksik Analiz Rehberi</h3>
-          
+        {/* KADRO YÖNLENDİRME */}
+        <div style={{
+          marginTop: '16px',
+          padding: '12px 16px',
+          backgroundColor: '#f8fafc',
+          borderRadius: '8px',
+          border: '1px solid #e2e8f0',
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          gap: '10px',
+          fontFamily: ICERIK_FONTU
+        }}>
+          <span style={{ fontSize: '13px', color: '#334155', fontWeight: 500 }}>
+            Tüyolara Göre Kadronu Kur →
+          </span>
+          <Link href="/kadronu-dene" style={{
+            padding: '6px 14px',
+            backgroundColor: '#fffbeb',
+            color: '#b45309',
+            border: '1px solid #f59e0b',
+            borderRadius: '6px',
+            textDecoration: 'none',
+            fontSize: '13px',
+            fontWeight: 600,
+            whiteSpace: 'nowrap'
+          }}>
+            Kadrom
+          </Link>
+        </div>
+
+        {/* GENEL SEO REHBERİ */}
+        <div style={{
+          backgroundColor: '#f8fafc',
+          border: '1px solid #cbd5e1',
+          borderRadius: '8px',
+          padding: '18px',
+          color: '#1e293b',
+          fontSize: '13.5px',
+          fontWeight: '500',
+          lineHeight: '1.65',
+          marginTop: '24px',
+          marginBottom: '20px'
+        }}>
+          <h3 style={{ fontSize: '1.05rem', color: '#132444', fontWeight: 'bold', marginBottom: '12px', marginTop: 0 }}>
+            Fantezi Lig Tüyo ve Eksik Analiz Rehberi
+          </h3>
+
           <p style={{ margin: '0 0 12px 0' }}>
-            Haftalık oyuncu önerilerimizi hazırlarken takımların fikstürünü, iç saha ve deplasman performanslarını, oyuncuların son maçlardaki performanslarını ve sakatlık-ceza durumlarını birlikte değerlendiriyoruz. Yoğun fikstürlerde Avrupa maçlarını ve olası rotasyonları da göz önünde bulunduruyoruz.
+            Haftalık oyuncu önerilerimizi hazırlarken takımların fikstürünü, iç saha ve deplasman performanslarını, oyuncuların son maçlardaki performanslarını ve sakatlık - ceza durumlarını birlikte değerlendiriyoruz. Yoğun fikstürlerde Avrupa maçlarını ve olası rotasyonları da göz önünde bulunduruyoruz.
           </p>
 
           <p style={{ margin: '0 0 12px 0' }}>
-            Eksik Listesi bölümünden oynama ihtimali bulunmayan futbolcuları takip edebilir, En İyiler ve Gol & Asist sayfalarından oyuncuların performanslarını karşılaştırabilirsiniz. Önerilerimizde oyun içi futbolcu fiyatlarını da dikkate alarak farklı bütçelere uygun alternatifler sunuyoruz.
+            'Eksik Listesi' bölümünden oynama ihtimali bulunmayan futbolcuları takip edebilir, 'En İyiler' ve 'Gol & Asist' sayfalarından oyuncuların performanslarını karşılaştırabilirsiniz. Önerilerimizde oyun içi futbolcu fiyatlarını da dikkate alarak farklı bütçelere uygun alternatifler sunuyoruz.
           </p>
 
-          <p style={{ margin: '0' }}>
+          <p style={{ margin: 0 }}>
             Kadro tercihinizi kesinleştirmeden önce maç öncesi kadro haberlerini ve son güncellemeleri kontrol etmenizi öneririz.
           </p>
+        </div>
+
+        {/* ÖNCEKİ HAFTALARIN DEĞERLENDİRMELERİ */}
+        <div style={{
+          backgroundColor: '#f8fafc',
+          border: '1px solid #e2e8f0',
+          borderRadius: '8px',
+          padding: '16px',
+          marginBottom: '24px',
+          color: '#475569',
+          fontSize: '13px',
+          lineHeight: '1.65'
+        }}>
+          <h3 style={{
+            fontSize: '1rem',
+            color: '#132444',
+            fontWeight: 'bold',
+            marginTop: 0,
+            marginBottom: '14px'
+          }}>
+            Önceki Haftaların Değerlendirmeleri
+          </h3>
+
+          {HAFTALIK_DEGERLENDIRMELER.slice(1).map((item) => (
+            <div key={item.hafta} style={{ marginBottom: '14px' }}>
+              <h4 style={{
+                fontSize: '0.9rem',
+                color: '#334155',
+                fontWeight: 'bold',
+                margin: '0 0 5px 0'
+              }}>
+                {item.hafta} Düşünceleri
+              </h4>
+              <p style={{ margin: 0 }}>
+                {item.metin}
+              </p>
+            </div>
+          ))}
         </div>
 
         <Footer />
