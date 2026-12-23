@@ -1,3 +1,4 @@
+
 'use client';
 import { useState } from 'react';
 import Link from 'next/link';
@@ -49,7 +50,8 @@ export default function FormDurumuSayfasi() {
     }
     return <div style={{ display: 'flex', gap: '3px' }}>{kutular}</div>;
   };
-const renderFormSatiri = (takim) => {
+
+  const renderFormSatiri = (takim) => {
     return (
       <div key={takim} style={{ display: 'flex', flexDirection: 'column', paddingBottom: '8px', borderBottom: '1px solid #f1f5f9', gap: '4px' }}>
         <div className="text-[14px] lg:text-[16px] font-bold text-slate-800" style={{ fontFamily: ICERIK_FONTU, whiteSpace: 'nowrap' }}>
@@ -70,33 +72,33 @@ const renderFormSatiri = (takim) => {
       <div className="w-full mx-auto max-w-[650px] lg:max-w-[1024px]" style={{ fontFamily: ICERIK_FONTU }}>
         <Navbar aktifSayfa="form" />
 
-        {/* 🎯 SEO & ADSENSE DOSTU ORTAK H1 ANA BAŞLIK */}
+        {/* ANA BAŞLIK */}
         <div style={{ textAlign: 'center', marginTop: '20px', marginBottom: '16px' }}>
-          <h1 style={{ fontSize: '1.0rem', color: '#1e293b', fontWeight: 'bold', fontFamily: BAŞLIK_FONTU, margin: 0 }}>
+          <h1 style={{ fontSize: '16px', color: '#1e293b', fontWeight: 'bold', fontFamily: BAŞLIK_FONTU, margin: 0 }}>
             Süper Lig Genel Form Durumu
           </h1>
         </div>
 
-        {/* GÖRSEL TUTARLILIK İÇİN GÜNCELLENEN STANDART YEŞİL KUTU */}
+        {/* GÜNCELLEME VE BİLGİLENDİRME KUTUSU */}
         <div style={{
           padding: '12px 14px',
           backgroundColor: '#f0fdf4',
           borderRadius: '8px',
           border: '1px solid #bbf7d0',
           marginBottom: '20px',
-          fontSize: '13px',
+          fontSize: '14px',
           lineHeight: '1.5',
           color: '#166534',
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Süper Lig takımlarının son maçlardaki galibiyet, beraberlik ve mağlubiyet serilerini inceleyin. Genel form ile iç saha ve deplasman performanslarını karşılaştırarak haftalık fantezi lig kadronuz için takım ve oyuncu tercihlerinizi değerlendirin. Sol taraf ilk maç, sağ taraf takımların oynadıkları son maçtır. Son güncelleme: 21.12.2026 21:56
+          Süper Lig takımlarının sezon boyunca oynadığı maçların sonuçları soldan sağa doğru sıralanır. İlk kutu sezonun ilk maçını, son dolu kutu ise en güncel maçı gösterir. 34 maçlık sezon fikstürü, 17'şer maçlık iki satır halinde sunulur. Henüz oynanmamış maçların kutuları boş bırakılır. Yeşil galibiyeti, gri beraberliği, kırmızı mağlubiyeti ifade eder. Son güncelleme: 21.12.2026 21:56
         </div>
 
-        {/* 🔄 MOBİL GEÇİŞ KÖPRÜSÜ - TAM ORTALANMIŞ VE SABİT STANDART */}
+        {/* MOBİL SAYFA GEÇİŞLERİ */}
         <div className="flex lg:hidden justify-center items-center gap-2 mb-4 w-full">
           <Link href="/form-durumu" style={{
-            fontSize: '11px',
+            fontSize: '12px',
             fontFamily: ICERIK_FONTU,
             padding: '5px 14px',
             borderRadius: '12px',
@@ -111,7 +113,7 @@ const renderFormSatiri = (takim) => {
             Genel Form
           </Link>
           <Link href="/ic-dis-saha" style={{
-            fontSize: '11px',
+            fontSize: '12px',
             fontFamily: ICERIK_FONTU,
             padding: '5px 14px',
             borderRadius: '12px',
@@ -127,14 +129,14 @@ const renderFormSatiri = (takim) => {
           </Link>
         </div>
         
-        {/* ℹ️ Minimalist harf açıklamaları */}
+        {/* HARF AÇIKLAMALARI */}
         <div style={{ 
           backgroundColor: '#f8fafc', 
           border: '1px solid #cbd5e1', 
           borderRadius: '6px', 
           padding: '8px 12px', 
           color: '#64748b', 
-          fontSize: '11px', 
+          fontSize: '12px', 
           fontFamily: ICERIK_FONTU, 
           textAlign: 'center', 
           marginBottom: '20px', 
@@ -144,17 +146,17 @@ const renderFormSatiri = (takim) => {
           <span style={{ color: '#16a34a' }}>G: Galibiyet</span> | <span style={{ color: '#475569', marginLeft: '4px' }}>B: Beraberlik</span> | <span style={{ color: '#dc2626', marginLeft: '4px' }}>M: Mağlubiyet</span>
         </div>
         
-        {/* 🚀 ÜST GRUP (0'dan 8. takıma kadar) */}
+        {/* ÜST GRUP */}
         <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
           {SUPER_LIG_TAKIMLARI.slice(0, 8).map((takim) => renderFormSatiri(takim))}
         </div>
         
-        {/* 🚀 ALT GRUP (8. takımdan sonrasına kadar) */}
+        {/* ALT GRUP */}
         <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', marginTop: '10px' }}>
           {SUPER_LIG_TAKIMLARI.slice(8).map((takim) => renderFormSatiri(takim))}
         </div>
 
-        {/* 🚀 GOOGLE BOT DOSTU ZENGİN SEO AÇIKLAMA METNİ */}
+        {/* FORM DURUMU AÇIKLAMASI */}
         <div style={{ 
           marginTop: '30px', 
           marginBottom: '10px', 
@@ -164,15 +166,15 @@ const renderFormSatiri = (takim) => {
           border: '1px solid #e2e8f0',
           fontFamily: ICERIK_FONTU
         }}>
-          <h2 style={{ fontSize: '13px', fontWeight: 'bold', color: '#0f172a', margin: '0 0 8px 0' }}>
+          <h2 style={{ fontSize: '15px', fontWeight: 'bold', color: '#0f172a', margin: '0 0 8px 0' }}>
             Süper Lig Takımlarının Form Durumu Nasıl Değerlendirilir?
           </h2>
-          <p style={{ fontSize: '11px', color: '#475569', lineHeight: '1.6', margin: 0 }}>
+          <p style={{ fontSize: '14px', color: '#475569', lineHeight: '1.6', margin: 0 }}>
             Takımların son maçlardaki sonuçları, güncel performans eğilimlerini anlamaya yardımcı olur. Galibiyet serileri yakalayan ekipler hücum tercihleri açısından, üst üste puan kaybeden takımlar ise rakiplerinin hücum oyuncuları açısından değerlendirilebilir. Ancak kadro seçimlerinde yalnızca form durumuna değil, rakip gücüne, iç saha ve deplasman performansına ve oyuncuların bireysel istatistiklerine de bakmak gerekir.
           </p>
         </div>
 
-{/* 🚀 GOOGLE BOT DOSTU ZENGİN SEO AÇIKLAMA METNİ */}
+        {/* DİKKAT ÇEKEN TAKIMLAR */}
         <div style={{ 
           marginTop: '30px', 
           marginBottom: '10px', 
@@ -182,10 +184,10 @@ const renderFormSatiri = (takim) => {
           border: '1px solid #e2e8f0',
           fontFamily: ICERIK_FONTU
         }}>
-          <h2 style={{ fontSize: '13px', fontWeight: 'bold', color: '#0f172a', margin: '0 0 8px 0' }}>
+          <h2 style={{ fontSize: '15px', fontWeight: 'bold', color: '#0f172a', margin: '0 0 8px 0' }}>
             Form Durumları Dikkatimizi Çeken Takımlar
           </h2>
-          <p style={{ fontSize: '11px', color: '#475569', lineHeight: '1.6', margin: 0 }}>
+          <p style={{ fontSize: '14px', color: '#475569', lineHeight: '1.6', margin: 0 }}>
             Güncel form durumlarına bakıldığında Gaziantep FK'nin 12 maçlık kazanamama serisi dikkat çekiyor. Fenerbahçe 6 maçtır, Kocaelispor ve Beşiktaş 8 maçtır mağlup olmuyor. Çorum FK'nın mağlubiyet serisi 6 maç. Erzurumspor 7, Alanyaspor 10 maçtır kazanamıyor. Galatasaray 10 maçtır kaybetmezken, Eyüpspor'un kazanamama serisi 13 maç.
           </p>
         </div>

@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { Navbar, Header, Footer, BAŞLIK_FONTU, ICERIK_FONTU } from '../utils';
 import ScrollToTop from '../ScrollToTop';
 
-// TFF Resmi İkinci Yarı Planlama Takvimine göre yaklaşık hafta başlangıç tarihleri
+// TFF resmi ikinci yarı planlama takvimine göre yaklaşık hafta başlangıç tarihleri
 const HAFTA_TARIHLERI = {
   "18. Hafta": "22-25 Ocak", "19. Hafta": "29 Oca-01 Şub", "20. Hafta": "05-08 Şubat",
   "21. Hafta": "12-15 Şubat", "22. Hafta": "19-22 Şubat", "23. Hafta": "26 Şub-01 Mar",
@@ -94,7 +94,7 @@ const DATA = {
   ],
   "25. Hafta": [
     "Rizespor - Çorum FK | Tarih Açıklanmadı",
-    "Erzurumspor - Eyüpspor | Tarih Açıklanmadı",
+    "Eyüpspor - Erzurumspor | Tarih Açıklanmadı",
     "Galatasaray - Gençlerbirliği | Tarih Açıklanmadı",
     "Konyaspor - Amed SF | Tarih Açıklanmadı",
     "Alanyaspor - Fenerbahçe | Tarih Açıklanmadı",
@@ -145,26 +145,26 @@ const DATA = {
     "Alanyaspor - Kasımpaşa | Tarih Açıklanmadı",
     "Beşiktaş - Konyaspor | Tarih Açıklanmadı",
     "Eyüpspor - Trabzonspor | Tarih Açıklanmadı",
-    "Başakşehir - Çorum FK | Tarih Açıklanmadı"
+    "Çorum FK - Başakşehir | Tarih Açıklanmadı"
   ],
   "30. Hafta": [
-    "Gençlerbirliği - Samsunspor | Tarih Açıklanmadı",
-    "Gaziantep FK - Amed SF | Tarih Açıklanmadı",
-    "Kocaelispor - Çorum FK | Tarih Açıklanmadı",
     "Başakşehir - Eyüpspor | Tarih Açıklanmadı",
     "Konyaspor - Alanyaspor | Tarih Açıklanmadı",
     "Trabzonspor - Göztepe | Tarih Açıklanmadı",
+    "Kocaelispor - Çorum FK | Tarih Açıklanmadı",
     "Galatasaray - Beşiktaş | Tarih Açıklanmadı",
-    "Alanyaspor - Konyaspor | Tarih Açıklanmadı", // Orijinal listedeki bay/eşleşme düzeni korunmuştur
-    "Rizespor - Kasımpaşa | Tarih Açıklanmadı"
+    "Gençlerbirliği - Samsunspor | Tarih Açıklanmadı",
+    "Amed SF - Gaziantep FK | Tarih Açıklanmadı",
+    "Kasımpaşa - Rizespor | Tarih Açıklanmadı",
+    "Erzurumspor - Fenerbahçe | Tarih Açıklanmadı"
   ],
   "31. Hafta": [
     "Fenerbahçe - Başakşehir | Tarih Açıklanmadı",
     "Kocaelispor - Erzurumspor | Tarih Açıklanmadı",
-    "Amed SF - Alanyaspor | Tarih Açıklanmadı",
-    "Kasımpaşa - Göztepe | Tarih Açıklanmadı",
-    "Gençlerbirliği - Eyüpspor | Tarih Açıklanmadı",
-    "Konyaspor - Gaziantep FK | Tarih Açıklanmadı",
+    "Alanyaspor - Amed SF | Tarih Açıklanmadı",
+    "Göztepe - Kasımpaşa | Tarih Açıklanmadı",
+    "Eyüpspor - Gençlerbirliği | Tarih Açıklanmadı",
+    "Gaziantep FK - Konyaspor | Tarih Açıklanmadı",
     "Rizespor - Galatasaray | Tarih Açıklanmadı",
     "Samsunspor - Beşiktaş | Tarih Açıklanmadı",
     "Çorum FK - Trabzonspor | Tarih Açıklanmadı"
@@ -199,11 +199,10 @@ const DATA = {
     "Galatasaray - Gaziantep FK | Tarih Açıklanmadı",
     "Konyaspor - Çorum FK | Tarih Açıklanmadı",
     "Beşiktaş - Göztepe | Tarih Açıklanmadı",
-    "Erzurumspor - Trabzonspor | Tarih Açıklanmadı",
+    "Trabzonspor - Erzurumspor | Tarih Açıklanmadı",
     "Samsunspor - Eyüpspor | Tarih Açıklanmadı"
   ]
 };
-
 
 const TAKIM_RENKLERI = {
   "Galatasaray": { ust: "#FFED00", alt: "#A9043A" },
@@ -225,27 +224,29 @@ const TAKIM_RENKLERI = {
   "Rizespor": { ust: "#00A550", alt: "#00529B" },
   "Samsunspor": { ust: "#E30613", alt: "#FFFFFF" }
 };
+
+// Yeni hafta değerlendirmelerini bu diziye ekleyebilirsin.
+const HAFTALIK_DEGERLENDIRMELER = [];
+
 export default function FiksturIkinciYariSayfasi() {
   const [formVerileri] = useState(DATA);
   const hIsimleri = Object.keys(formVerileri);
 
-  // 🛠️ Yenilenen Metin Bölücü: Hem skorları hem de '|' sonrasındaki gün/saat bilgisini ayıklar
+  // Hem skorları hem de "|" sonrasındaki gün/saat bilgisini ayıklar.
   const macSatiriniAyristir = (macString) => {
     if (!macString) return { evSahibi: '', evSkor: '-', depSkor: '-', deplasman: '', tarihBilgisi: '' };
 
-    // Önce dizede tarih ayracı (|) var mı kontrol et
     const parcalarTarih = macString.split('|');
     const macKismi = parcalarTarih[0] ? parcalarTarih[0].trim() : '';
     const tarihBilgisi = parcalarTarih[1] ? parcalarTarih[1].trim() : '';
 
-    // Skorlu maç kontrolü (İleride skor girilirse diye korundu)
     const skorBulucu = macKismi.match(/\s+(\d+)-(\d+)\s+/);
 
     if (skorBulucu) {
       const tamSkorMetni = skorBulucu[0];
       const evSkor = skorBulucu[1];
       const depSkor = skorBulucu[2];
-      
+
       const takimlar = macKismi.split(tamSkorMetni);
       return {
         evSahibi: takimlar[0] ? takimlar[0].trim() : '',
@@ -256,7 +257,6 @@ export default function FiksturIkinciYariSayfasi() {
       };
     }
 
-    // Skorsuz gelecek maç kontrolü (Örn: "Göztepe - Samsunspor")
     const tireParcalari = macKismi.split('-');
     if (tireParcalari.length === 2) {
       return {
@@ -283,25 +283,25 @@ export default function FiksturIkinciYariSayfasi() {
       <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
         {formVerileri[h].map((m, i) => {
           const { evSahibi, evSkor, depSkor, deplasman, tarihBilgisi } = macSatiriniAyristir(m);
-          
+
           const evRenk = TAKIM_RENKLERI[evSahibi] || { ust: '#cbd5e1', alt: '#cbd5e1' };
           const depRenk = TAKIM_RENKLERI[deplasman] || { ust: '#cbd5e1', alt: '#cbd5e1' };
-          
+
           const evGecis = `linear-gradient(to bottom, ${evRenk.ust} 50%, ${evRenk.alt} 50%)`;
           const depGecis = `linear-gradient(to bottom, ${depRenk.ust} 50%, ${depRenk.alt} 50%)`;
 
           return (
-            <div 
-              key={i} 
-              style={{ 
+            <div
+              key={i}
+              style={{
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'space-between',
-                fontSize: '0.84rem', 
-                fontWeight: '600', 
-                color: '#1e293b', 
-                padding: '8px 4px 6px 4px', 
-                borderBottom: i !== 8 ? '1px dashed #f1f5f9' : 'none', 
+                fontSize: '0.84rem',
+                fontWeight: '600',
+                color: '#1e293b',
+                padding: '8px 4px 6px 4px',
+                borderBottom: i !== 8 ? '1px dashed #f1f5f9' : 'none',
                 fontFamily: ICERIK_FONTU,
                 backgroundColor: '#f8fafc',
                 borderRadius: '4px',
@@ -309,21 +309,19 @@ export default function FiksturIkinciYariSayfasi() {
                 position: 'relative'
               }}
             >
-              {/* 🏠 Ev Sahibi */}
-              <div style={{ 
+              <div style={{
                 flex: '1', textAlign: 'left', paddingLeft: '6px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap',
                 borderLeft: '4px solid transparent', borderImage: `${evGecis} 1`
               }}>
                 {evSahibi}
               </div>
 
-              {/* 🔴 Tarih/Saat ve Skor Orta Alanı */}
               <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', flexShrink: '0', minWidth: '70px', position: 'relative' }}>
                 {tarihBilgisi && (
-                  <span style={{ 
-                    fontSize: '9px', 
-                    color: '#64748b', 
-                    fontWeight: '700', 
+                  <span style={{
+                    fontSize: '9px',
+                    color: '#64748b',
+                    fontWeight: '700',
                     marginBottom: '3px',
                     lineHeight: '1',
                     textAlign: 'center',
@@ -332,7 +330,7 @@ export default function FiksturIkinciYariSayfasi() {
                     {tarihBilgisi}
                   </span>
                 )}
-                
+
                 <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
                   <div style={{
                     width: '28px', height: '24px',
@@ -354,8 +352,7 @@ export default function FiksturIkinciYariSayfasi() {
                 </div>
               </div>
 
-              {/* 🚀 Deplasman */}
-              <div style={{ 
+              <div style={{
                 flex: '1', textAlign: 'right', paddingRight: '6px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap',
                 borderRight: '4px solid transparent', borderImage: `${depGecis} 1`
               }}>
@@ -367,21 +364,20 @@ export default function FiksturIkinciYariSayfasi() {
       </div>
     </div>
   );
+
   return (
     <div style={{ padding: '10px', backgroundColor: '#ffffff', minHeight: '100vh', fontFamily: ICERIK_FONTU }}>
       <Header altBaslik="" />
 
       <div className="w-full mx-auto max-w-[650px] lg:max-w-[1024px]" style={{ fontFamily: ICERIK_FONTU }}>
         <Navbar aktifSayfa="fikstur2" />
-        
-        {/* 🎯 SEO & ADSENSE DOSTU ORTAK H1 ANA BAŞLIK */}
+
         <div style={{ textAlign: 'center', marginTop: '20px', marginBottom: '16px' }}>
           <h1 style={{ fontSize: '1.0rem', color: '#1e293b', fontWeight: 'bold', fontFamily: BAŞLIK_FONTU, margin: 0 }}>
             Süper Lig 2. Yarı Fikstür ve Maç Sonuçları
           </h1>
         </div>
 
-        {/* GÖRSEL TUTARLILIK İÇİN GÜNCELLENEN STANDART YEŞİL KUTU */}
         <div style={{
           padding: '12px 14px',
           backgroundColor: '#f0fdf4',
@@ -397,7 +393,6 @@ export default function FiksturIkinciYariSayfasi() {
           Süper Lig'in ikinci yarısında oynanacak karşılaşmaların haftalık fikstürünü inceleyin. Takımların maç tarihlerini, başlama saatlerini ve karşılaşma sonuçlarını takip ederek sezonun kalan bölümündeki maç programına göz atın. 20. haftadan önceki fikstür açıklandı. <strong>Son güncelleme: 10.12.2026 17:04</strong>
         </div>
 
-        {/* 🔄 ORTALI MOBİL GEÇİŞ KÖPRÜSÜ */}
         <div className="flex lg:hidden justify-center gap-2 mb-4">
           <Link href="/fikstur-ilk-yari" style={{
             fontSize: '11px',
@@ -428,32 +423,40 @@ export default function FiksturIkinciYariSayfasi() {
             2. Yarı
           </Link>
         </div>
-        
-        {/* 📅 HAFTALIK GRID YAPISI - İLK GRUP (18-26. HAFTALAR) */}
+
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: '20px' }}>
           {hIsimleri.slice(0, 9).map((h) => renderHalta(h))}
         </div>
-        
-        {/* 📅 HAFTALIK GRID YAPISI - İKİNCİ GRUP (27-34. HAFTALAR) */}
+
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: '20px', marginTop: '20px' }}>
           {hIsimleri.slice(9).map((h) => renderHalta(h))}
         </div>
 
-        {/* 🚀 GOOGLE BOT DOSTU ZENGİN SEO AÇIKLAMA METNİ */}
-        <div style={{ 
-          marginTop: '30px', 
-          marginBottom: '10px', 
-          padding: '15px', 
-          backgroundColor: '#f8fafc', 
-          borderRadius: '8px', 
+        <div style={{
+          marginTop: '30px',
+          marginBottom: '10px',
+          padding: '15px',
+          backgroundColor: '#f8fafc',
+          borderRadius: '8px',
           border: '1px solid #e2e8f0',
           fontFamily: ICERIK_FONTU
         }}>
-          <h2 style={{ fontSize: '13px', fontWeight: 'bold', color: '#0f172a', margin: '0 0 8px 0' }}>
-            Süper Lig 2. Yarı Fikstürü ve Sezon Sonu Maç Programı Analizi
+          {HAFTALIK_DEGERLENDIRMELER.map((degerlendirme) => (
+            <div key={degerlendirme.hafta} style={{ marginBottom: '18px' }}>
+              <h2 style={{ fontSize: '15px', fontWeight: 'bold', color: '#0f172a', margin: '0 0 8px 0' }}>
+                {degerlendirme.hafta} Maçlarından Öne Çıkanlar
+              </h2>
+              <p style={{ fontSize: '14px', color: '#475569', lineHeight: '1.6', margin: 0 }}>
+                {degerlendirme.metin}
+              </p>
+            </div>
+          ))}
+
+          <h2 style={{ fontSize: '15px', fontWeight: 'bold', color: '#0f172a', margin: '0 0 8px 0' }}>
+            Süper Lig 2. Yarı Fikstürü Nasıl Değerlendirilmeli?
           </h2>
-          <p style={{ fontSize: '11px', color: '#475569', lineHeight: '1.6', margin: 0 }}>
-            FanteFut 2. yarı fikstür sayfasında, 18. hafta ile 34. hafta arasındaki tüm eşleşmeleri, maç programlarını ve yaklaşık takvim tarihlerini bulabilirsiniz. Şampiyonluk yarışı, Avrupa kotaları ve küme düşme potasındaki kritik virajları incelerken, takımların iç saha ve deplasman fikstür dengesini göz önünde bulundurmak fantezi futbol kadrolarınızda nokta atışı oyuncu tercihleri yapmanızı kolaylaştırır. İkinci yarı takvimi, ilk devrede oynanan karşılaşmaların tam tersi saha avantajıyla kurgulandığı için, ilk maçlardaki taktik eşleşmeleri ve skor hafızasını rövanş haftalarına taşımak oyunculara büyük öngörü kazandırır. Sezonun ikinci yarısına girerken yapılan kış transfer dönemi takviyeleri ve yeni teknik direktör dokunuşları, takımların fikstür zorluk algısını kökten değiştirebilir. İlk devrede hücum üretkenliği düşük kalan bir ekip, devre arasında yaptığı nokta atışı golcü transferiyle birlikte 18. haftadan itibaren fikstür avantajını çok daha yüksek fantezi puanlarına dönüştürebilir. Bu nedenle ikinci devre fikstürünü okurken sadece kulüplerin sezon başındaki güç dengelerine değil, devre arası kampı sonrası oluşan güncel kadro kalitelerine göre planlama yapmalısınız. Ligin son virajı olan 30. haftadan 34. haftaya kadar uzanan final bölümünde ise fikstür takibi her zamankinden daha belirleyici hale gelir. Zirve yarışındaki takımların birbirleriyle oynayacağı doğrudan şampiyonluk düğümü maçları ile ligde kalma mücadelesi veren ekiplerin son kozlarını oynayacağı karşılaşmalar yüksek tempolu ve gollü geçmeye adaydır. Sezonun son haftalarında genellikle aynı gün ve saatte oynanan toplu maç programlarını buradan takip ederek, hem kaptanlık tercihlerinizi hem de son hafta transfer hamlelerinizi en doğru zamanlamayla gerçekleştirebilirsiniz. Şu anda bu fikstüre Galatasaray zirvede avantajlı gelirken Eyüpspor'un durumu merak konusu.
+          <p style={{ fontSize: '14px', color: '#475569', lineHeight: '1.6', margin: 0 }}>
+            İkinci yarı fikstürünü incelerken takımların yalnızca sıradaki rakiplerine değil, art arda oynayacakları maçlara da bakmak faydalıdır. İç saha ve deplasman karşılaşmalarının dağılımı, rakiplerin savunma performansı ve takımların güncel formu oyuncu seçimlerinde dikkate alınabilecek unsurlardır. Fantezi futbol kadrosu oluştururken birkaç haftalık fikstür akışını birlikte değerlendirmek, transfer ve kaptanlık kararlarını planlamaya yardımcı olabilir. Devre arasında kadrolarda yaşanan değişiklikler de takımların sezonun kalan bölümündeki performansını etkileyebileceğinden, fikstür bilgilerini güncel takım ve oyuncu durumlarıyla birlikte takip etmek önemlidir. Karşılaşmaların tarih ve saatleri açıklandıkça bu sayfadaki programı kontrol edebilirsiniz.
           </p>
         </div>
 

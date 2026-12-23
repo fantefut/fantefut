@@ -223,27 +223,38 @@ const TAKIM_RENKLERI = {
   "Rizespor": { ust: "#00A550", alt: "#00529B" },
   "Samsunspor": { ust: "#E30613", alt: "#FFFFFF" }
 };
+
+const HAFTALIK_DEGERLENDIRMELER = [
+  {
+    hafta: "16. Hafta",
+    metin: "16. haftada Amed SF, Göztepe karşısında aldığı farklı galibiyetle zirve takibini sürdürdü. Konyaspor, ligin son sırasındaki Eyüpspor'u tek golle geçerken Başakşehir, sahasında Erzurumspor ile berabere kaldı. Lider Galatasaray da evinde Alanyaspor karşısında puan kaybetti. Gençlerbirliği, Çorum FK'yi mağlup ederek sıralamada rakibinin önüne geçti. Samsunspor ile Gaziantep FK ise karşılıklı gollerle haftayı beraberlikle tamamladı."
+  },
+  {
+    hafta: "15. Hafta",
+    metin: "15. haftanın açılış maçında Amed SF, Çorum FK deplasmanından üç puanla ayrılarak zirve takibini sürdürdü. Kasımpaşa, soğuk deplasmanda Erzurumspor'u mağlup etti. Samsunspor'un galibiyetiyle düşme hattındaki rakibiyle arasındaki puan farkı kapandı. Galatasaray, Eyüpspor deplasmanında zorlanmadan kazandı. Kocaelispor, bir kez daha penaltıdan gol yiyerek savunmasına güvenen fantezi lig oyuncularını üzdü. Rizespor ve Göztepe sahalarında rahat galibiyetler aldı. Haftanın kritik maçında Fenerbahçe, evinde Trabzonspor'u 3-1 mağlup ederken Beşiktaş da son maçta Gaziantep FK karşısında aynı skorla kazandı."
+  },
+  {
+    hafta: "14. Hafta",
+    metin: "14. haftada Rizespor, çok sayıda gol fırsatı yakaladığı maçta lider Galatasaray'a mağlup oldu. Gaziantep FK, kritik Konyaspor deplasmanında yakaladığı fırsatları değerlendiremedi ve sahadan 2-0'lık yenilgiyle ayrıldı. Amed SF, gol beklentisinin oldukça altında kaldığı karşılaşmada Alanyaspor ile berabere kaldı. Haftanın en hareketli maçlarından Başakşehir-Fenerbahçe mücadelesi, büyük heyecan ve aksiyonun ardından 2-2 sona erdi. Gol yemeyeceğini düşündüğümüz Kocaelispor, Erzurumspor deplasmanında maçın son bölümünde penaltıdan ve korner organizasyonunun devamında yediği gollerle 2-2 berabere kaldı. Beşiktaş, 10 kişi kalan Samsunspor karşısında farklı galibiyet elde etti. Eyüpspor, Gençlerbirliği deplasmanından sürpriz sayılabilecek bir beraberlikle döndü. Trabzonspor ise Çorum FK karşısında aldığı 3-0'lık net galibiyetle zirve takibini sürdürdü."
+  }
+];
+
 export default function FiksturIlkYariSayfasi() {
   const [formVerileri] = useState(DATA);
   const hIsimleri = Object.keys(formVerileri);
 
-  // 🛠️ Yenilenen Metin Bölücü: Hem skorları hem de '|' sonrasındaki gün/saat bilgisini ayıklar
   const macSatiriniAyristir = (macString) => {
     if (!macString) return { evSahibi: '', evSkor: '-', depSkor: '-', deplasman: '', tarihBilgisi: '' };
 
-    // Önce dizede tarih ayracı (|) var mı kontrol et
     const parcalarTarih = macString.split('|');
     const macKismi = parcalarTarih[0] ? parcalarTarih[0].trim() : '';
     const tarihBilgisi = parcalarTarih[1] ? parcalarTarih[1].trim() : '';
-
-    // Skor ayracı var mı kontrol et (Örn: " 2-2 ")
     const skorBulucu = macKismi.match(/\s+(\d+)-(\d+)\s+/);
 
     if (skorBulucu) {
       const tamSkorMetni = skorBulucu[0];
       const evSkor = skorBulucu[1];
       const depSkor = skorBulucu[2];
-      
       const takimlar = macKismi.split(tamSkorMetni);
       return {
         evSahibi: takimlar[0] ? takimlar[0].trim() : '',
@@ -254,7 +265,6 @@ export default function FiksturIlkYariSayfasi() {
       };
     }
 
-    // Gelecek skorsuz maçlar için kontrol (Örn: "Samsunspor-Amed SF")
     const tireParcalari = macKismi.split('-');
     if (tireParcalari.length === 2) {
       return {
@@ -272,8 +282,8 @@ export default function FiksturIlkYariSayfasi() {
   const renderHalta = (h) => (
     <div key={h} style={{ backgroundColor: '#ffffff', borderRadius: '8px', padding: '14px', border: '1px solid #e2e8f0', boxShadow: '0 1px 2px rgba(0,0,0,0.03)' }}>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '2px solid #cbd5e1', paddingBottom: '6px', marginBottom: '12px' }}>
-        <h3 style={{ margin: '0', color: '#132444', fontSize: '1.1rem', fontWeight: 'bold', fontFamily: ICERIK_FONTU }}>{h}</h3>
-        <span style={{ fontSize: '0.78rem', color: '#64748b', fontWeight: 'bold', fontFamily: ICERIK_FONTU, backgroundColor: '#f1f5f9', padding: '2px 6px', borderRadius: '4px' }}>
+        <h3 style={{ margin: '0', color: '#132444', fontSize: '15px', fontWeight: 'bold', fontFamily: ICERIK_FONTU }}>{h}</h3>
+        <span style={{ fontSize: '12px', color: '#64748b', fontWeight: 'bold', fontFamily: ICERIK_FONTU, backgroundColor: '#f1f5f9', padding: '2px 6px', borderRadius: '4px' }}>
           🗓️ {HAFTA_TARIHLERI[h] || ""}
         </span>
       </div>
@@ -281,82 +291,35 @@ export default function FiksturIlkYariSayfasi() {
       <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
         {formVerileri[h].map((m, i) => {
           const { evSahibi, evSkor, depSkor, deplasman, tarihBilgisi } = macSatiriniAyristir(m);
-          
           const evRenk = TAKIM_RENKLERI[evSahibi] || { ust: '#cbd5e1', alt: '#cbd5e1' };
           const depRenk = TAKIM_RENKLERI[deplasman] || { ust: '#cbd5e1', alt: '#cbd5e1' };
-          
           const evGecis = `linear-gradient(to bottom, ${evRenk.ust} 50%, ${evRenk.alt} 50%)`;
           const depGecis = `linear-gradient(to bottom, ${depRenk.ust} 50%, ${depRenk.alt} 50%)`;
 
           return (
-            <div 
-              key={i} 
-              style={{ 
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'space-between',
-                fontSize: '0.84rem', 
-                fontWeight: '600', 
-                color: '#1e293b', 
-                padding: '8px 4px 6px 4px', 
-                borderBottom: i !== 8 ? '1px dashed #f1f5f9' : 'none', 
-                fontFamily: ICERIK_FONTU,
-                backgroundColor: '#f8fafc',
-                borderRadius: '4px',
-                gap: '4px',
-                position: 'relative'
-              }}
-            >
-              {/* 🏠 Ev Sahibi */}
-              <div style={{ 
-                flex: '1', textAlign: 'left', paddingLeft: '6px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap',
-                borderLeft: '4px solid transparent', borderImage: `${evGecis} 1`
-              }}>
+            <div key={i} style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', fontSize: '13px', fontWeight: '600', color: '#1e293b', padding: '8px 4px 6px 4px', borderBottom: i !== 8 ? '1px dashed #f1f5f9' : 'none', fontFamily: ICERIK_FONTU, backgroundColor: '#f8fafc', borderRadius: '4px', gap: '4px', position: 'relative' }}>
+              <div style={{ flex: '1', textAlign: 'left', paddingLeft: '6px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', borderLeft: '4px solid transparent', borderImage: `${evGecis} 1` }}>
                 {evSahibi}
               </div>
 
-              {/* 🔴 Tarih/Saat ve Skor Orta Alanı */}
               <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', flexShrink: '0', minWidth: '70px', position: 'relative' }}>
                 {tarihBilgisi && (
-                  <span style={{ 
-                    fontSize: '9px', 
-                    color: '#64748b', 
-                    fontWeight: '700', 
-                    marginBottom: '3px',
-                    lineHeight: '1',
-                    textAlign: 'center',
-                    whiteSpace: 'nowrap'
-                  }}>
+                  <span style={{ fontSize: '10px', color: '#64748b', fontWeight: '700', marginBottom: '3px', lineHeight: '1', textAlign: 'center', whiteSpace: 'nowrap' }}>
                     {tarihBilgisi}
                   </span>
                 )}
-                
                 <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
-                  <div style={{
-                    width: '28px', height: '24px',
-                    backgroundColor: '#E31837', color: '#FFFFFF',
-                    display: 'flex', alignItems: 'center', justifyContent: 'center',
-                    fontWeight: 'bold', borderRadius: '4px', fontSize: '0.85rem'
-                  }}>
+                  <div style={{ width: '28px', height: '24px', backgroundColor: '#E31837', color: '#FFFFFF', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 'bold', borderRadius: '4px', fontSize: '13px' }}>
                     {evSkor}
                   </div>
-                  <span style={{ color: '#64748b', fontSize: '0.75rem', fontWeight: 'bold' }}>-</span>
-                  <div style={{
-                    width: '28px', height: '24px',
-                    backgroundColor: '#E31837', color: '#FFFFFF',
-                    display: 'flex', alignItems: 'center', justifyContent: 'center',
-                    fontWeight: 'bold', borderRadius: '4px', fontSize: '0.85rem'
-                  }}>
+                  <span style={{ color: '#64748b', fontSize: '12px', fontWeight: 'bold' }}>-</span>
+                  <div style={{ width: '28px', height: '24px', backgroundColor: '#E31837', color: '#FFFFFF', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 'bold', borderRadius: '4px', fontSize: '13px' }}>
                     {depSkor}
                   </div>
                 </div>
               </div>
 
-              {/* 🚀 Deplasman */}
-              <div style={{ 
-                flex: '1', textAlign: 'right', paddingRight: '6px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap',
-                borderRight: '4px solid transparent', borderImage: `${depGecis} 1`
-              }}>
+              <div style={{ flex: '1', textAlign: 'right', paddingRight: '6px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', borderRight: '4px solid transparent', borderImage: `${depGecis} 1` }}>
                 {deplasman}
               </div>
             </div>
@@ -365,94 +328,58 @@ export default function FiksturIlkYariSayfasi() {
       </div>
     </div>
   );
+
   return (
     <div style={{ padding: '10px', backgroundColor: '#ffffff', minHeight: '100vh', fontFamily: ICERIK_FONTU }}>
       <Header altBaslik="" />
-
       <div className="w-full mx-auto max-w-[650px] lg:max-w-[1024px]" style={{ fontFamily: ICERIK_FONTU }}>
         <Navbar aktifSayfa="fikstur1" />
-        
-        {/* 🎯 SEO & ADSENSE DOSTU ORTAK H1 ANA BAŞLIK */}
+
         <div style={{ textAlign: 'center', marginTop: '20px', marginBottom: '16px' }}>
-          <h1 style={{ fontSize: '1.0rem', color: '#1e293b', fontWeight: 'bold', fontFamily: BAŞLIK_FONTU, margin: 0 }}>
+          <h1 style={{ fontSize: '16px', color: '#1e293b', fontWeight: 'bold', fontFamily: BAŞLIK_FONTU, margin: 0 }}>
             Süper Lig 1. Yarı Fikstür ve Maç Sonuçları
           </h1>
         </div>
 
-        {/* GÖRSEL TUTARLILIK İÇİN GÜNCELLENEN STANDART YEŞİL KUTU */}
-        <div style={{
-          padding: '12px 14px',
-          backgroundColor: '#f0fdf4',
-          borderRadius: '8px',
-          border: '1px solid #bbf7d0',
-          marginBottom: '20px',
-          fontSize: '13px',
-          lineHeight: '1.5',
-          color: '#166534',
-          fontFamily: ICERIK_FONTU,
-          width: '100%'
-        }}>
-          Süper Lig'in ilk yarısında oynanan maçların sonuçlarını ve kalan haftaların fikstürünü inceleyin. Takımların karşılaşma tarihlerini, maç saatlerini ve geçmiş skorlarını takip ederek sezonun ilk devresindeki fikstür akışını görüntüleyin. <strong>Son güncelleme: 21.12.2026 21:54</strong>
+        <div style={{ padding: '12px 14px', backgroundColor: '#f0fdf4', borderRadius: '8px', border: '1px solid #bbf7d0', marginBottom: '20px', fontSize: '14px', lineHeight: '1.5', color: '#166534', fontFamily: ICERIK_FONTU, width: '100%' }}>
+          Süper Lig'in ilk yarısında oynanan maçların sonuçlarını ve kalan haftaların fikstürünü bu sayfadan takip edebilirsiniz. Tamamlanan karşılaşmaların skorları ile oynanacak maçların tarih ve saat bilgileri haftalara göre sıralanmıştır. Böylece geçmiş maç sonuçlarını inceleyebilir, ilk devrenin kalan maç takvimini takip edebilirsiniz. <strong>Son güncelleme: 21.12.2026 21:54</strong>
         </div>
 
-        {/* 🔄 ORTALI MOBİL GEÇİŞ KÖPRÜSÜ */}
         <div className="flex lg:hidden justify-center gap-2 mb-4">
-          <Link href="/fikstur-ilk-yari" style={{
-            fontSize: '11px',
-            fontFamily: ICERIK_FONTU,
-            padding: '4px 14px',
-            borderRadius: '12px',
-            backgroundColor: '#22c55e',
-            color: '#ffffff',
-            fontWeight: 'bold',
-            textDecoration: 'none',
-            border: '1px solid #166534',
-            WebkitTapHighlightColor: 'transparent'
-          }}>
+          <Link href="/fikstur-ilk-yari" style={{ fontSize: '12px', fontFamily: ICERIK_FONTU, padding: '4px 14px', borderRadius: '12px', backgroundColor: '#22c55e', color: '#ffffff', fontWeight: 'bold', textDecoration: 'none', border: '1px solid #166534', WebkitTapHighlightColor: 'transparent' }}>
             1. Yarı
           </Link>
-          <Link href="/fikstur-ikinci-yari" style={{
-            fontSize: '11px',
-            fontFamily: ICERIK_FONTU,
-            padding: '4px 14px',
-            borderRadius: '12px',
-            backgroundColor: '#f8fafc',
-            color: '#db2777',
-            fontWeight: 'bold',
-            textDecoration: 'none',
-            border: '1px solid #fce7f3',
-            WebkitTapHighlightColor: 'transparent'
-          }}>
+          <Link href="/fikstur-ikinci-yari" style={{ fontSize: '12px', fontFamily: ICERIK_FONTU, padding: '4px 14px', borderRadius: '12px', backgroundColor: '#f8fafc', color: '#db2777', fontWeight: 'bold', textDecoration: 'none', border: '1px solid #fce7f3', WebkitTapHighlightColor: 'transparent' }}>
             2. Yarı
           </Link>
         </div>
-        
-        {/* 📅 HAFTALIK GRID YAPISI - İLK GRUP (1-9. HAFTALAR) */}
+
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: '20px' }}>
           {hIsimleri.slice(0, 9).map((h) => renderHalta(h))}
         </div>
-        
-        {/* 📅 HAFTALIK GRID YAPISI - İKİNCİ GRUP (10-17. HAFTALAR) */}
+
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: '20px', marginTop: '20px' }}>
           {hIsimleri.slice(9).map((h) => renderHalta(h))}
         </div>
 
-        {/* 🚀 GOOGLE BOT DOSTU ZENGİN SEO AÇIKLAMA METNİ */}
-        <div style={{ 
-          marginTop: '30px', 
-          marginBottom: '10px', 
-          padding: '15px', 
-          backgroundColor: '#f8fafc', 
-          borderRadius: '8px', 
-          border: '1px solid #e2e8f0',
-          fontFamily: ICERIK_FONTU
-        }}>
-          <h2 style={{ fontSize: '13px', fontWeight: 'bold', color: '#0f172a', margin: '0 0 8px 0' }}>
-            Süper Lig 1. Yarı Fikstürü ve Haftalık Maç Sonuçları Analizi
+        <div style={{ marginTop: '30px', marginBottom: '10px', padding: '15px', backgroundColor: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', fontFamily: ICERIK_FONTU }}>
+          <h2 style={{ fontSize: '15px', fontWeight: 'bold', color: '#0f172a', margin: '0 0 8px 0' }}>
+            Süper Lig 1. Yarı Fikstürü Kadro Planlamasında Nasıl Kullanılır?
           </h2>
-          <p style={{ fontSize: '11px', color: '#475569', lineHeight: '1.6', margin: 0 }}>
-            Fantezi futbol oyuncuları için ligin ilk 17 haftasındaki takımların maç yoğunluklarını, geçmiş skorlarını ve fikstür avantajlarını analiz etmek gelecekteki haftaların kadro planlamasında önem taşır. Tek bir maç haftasına odaklanmak yerine önümüzdeki üç veya dört haftalık fikstür koridorunu birlikte okumak, transfer haklarınızı çok daha verimli kullanmanızı sağlar. Takvimi incelerken rakiplerin zorluk derecesinin yanı sıra maçların oynanacağı gün ve saat dağılımlarına da dikkat etmelisiniz. Haftanın açılış maçı olan Cuma karşılaşmalarında oynayan takımların resmi ilk 11 listeleri kadro kilidi kapanmadan hemen önce açıklandığı için, sürpriz yedek kalma durumlarına anında müdahale etme şansınız doğar. Geçmiş haftaların tamamlanan skorları ise hangi takımların derbi veya zorlu eşleşmelerden nasıl çıktığını görerek kadro istikrarını ölçmenize yardımcı olur. Sezonun ikinci yarı fikstür takvimi ve rövanş eşleşmeleri için menüdeki ilgili bağlantıyı kullanabilirsiniz. İlk devrenin son gelişmelerine baktığımızda, <strong>16. hafta</strong> ilk gün maçlarında Amed SF rahat kazanıp zirve takibini sürdürürken Fenerbahçe berabere kalarak puan farkının zirveyle daha da açılmasına sebebiyet verdi. Konya son sıradaki rakibini tek golle geçerken Başakşehir evinde Erzurumspor'la berabere kaldı. Lider Galatasaray evinde sürpriz puan kaybı yaşadı. Gençlerbirliği, Çorum FK'yi yenerek sıralamada geride bıraktı rakibini. Samsunspor ve Gaziantep FK berabere kalarak haftayı kapattılar. <strong>15. haftanın</strong> açılış maçında Amed SF, Çorum FK deplasmanından üç puanla ayrılarak zirve takibini sürdürdü. Kasımpaşa, soğuk deplasmanda Erzurumspor'u mağlup etti. Samsunpor kazanarak düşme potası rakibiyle puanını eşitlerken; Galatasaray, Eyüpspor deplasmanında zorlanmadı. Kocaelispor yine penaltıdan gol yiyerek fantezi ligde kendisine savunma anlamında güvenenleri üzdü. Rizespor ve Göztepe evlerinde rahat kazandı. Kritik maçta ise Fenerbahçe evinde Trabzonspor'u 3-1 yenerken haftanın son maçında Beşiktaş aynı skorla Gaziantep FK'yi mağlup etti. <strong>14. hafta</strong> ilk gün Rizespor çok gol kaçırdığı maçta lidere mağlup oldu. Gaziantep FK, kritik Konyaspor deplasmanında fırsatlardan yararlanamadı ve 2-0 yenildi. Amed SF gol beklentisinin çok altında kaldığı maçta beraberlikle yetindi. Haftanın en hareketli maçlarından Başakşehir - Fenerbahçe karşılaşması büyük heyecan ve aksiyonlar sonrası 2-2 berabere bitti. Gol yemez diye düşündüğümüz Kocaelispor maçın son bölümünde bir penaltıdan bir de korner devamından goller yedi ve Erzurumspor ile 2-2 berabere kaldı. Beşiktaş, 10 kişilik Samsunspor'u dağıttı, Eyüpspor sürpriz sayılabilecek beraberlik çıkardı Gençlerbirliği deplasmanından. Trabzonspor net skorla zirve takibini sürdürdü, 3-0.
+          <p style={{ fontSize: '14px', color: '#475569', lineHeight: '1.6', margin: '0 0 14px 0' }}>
+            Fantezi futbol kadrosu oluştururken yalnızca bir sonraki maç haftasına değil, önümüzdeki üç veya dört haftalık fikstür akışına da bakmak faydalı olabilir. Takımların rakiplerinin yanı sıra maçların oynanacağı gün ve saatleri incelemek, transfer ve kadro tercihlerini planlamaya yardımcı olur. Özellikle Cuma günü oynanan karşılaşmalarda ilk 11 açıklamalarının takip edilmesi, kadro kilidi öncesinde oyuncuların durumunu değerlendirmek açısından önemlidir. Geçmiş haftaların sonuçları ise takımların zorlu eşleşmelerdeki performansını karşılaştırmak için kullanılabilir. Sezonun ikinci yarı fikstürü ve rövanş eşleşmeleri için menüdeki ilgili bağlantıyı kullanabilirsiniz.
           </p>
+
+          {HAFTALIK_DEGERLENDIRMELER.map((degerlendirme) => (
+            <div key={degerlendirme.hafta}>
+              <h2 style={{ fontSize: '15px', fontWeight: 'bold', color: '#0f172a', margin: '0 0 8px 0' }}>
+                {degerlendirme.hafta} Maçlarından Öne Çıkanlar
+              </h2>
+              <p style={{ fontSize: '14px', color: '#475569', lineHeight: '1.6', margin: degerlendirme.hafta === "14. Hafta" ? 0 : '0 0 14px 0' }}>
+                {degerlendirme.metin}
+              </p>
+            </div>
+          ))}
         </div>
 
         <Footer />
