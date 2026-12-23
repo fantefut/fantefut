@@ -146,7 +146,7 @@ export default function KadronuDenePage() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          <strong>Fantezi Lig Kadro Simülatörü</strong> ile 100 milyon bütçenizi kullanarak kendi 15 kişilik kadronuzu oluşturun. Takım ve pozisyon filtreleriyle futbolcuları inceleyin, oyuncuları kadronuza ekleyip çıkarın ve farklı kadro kombinasyonlarını deneyin. Sakat, cezalı ve kadro dışı oyuncuları kontrol etmeyi unutmayın. Bunun için ana sayfadaki eksik listesini inceleyebilirsiniz, sayfa değiştirince kadronuz silinmez. Takım seçiminde yatay, oyuncu seçiminde dikey kaydırma yapabilirsiniz. Ayrıca yeşil saha içindeki pozisyonlara tıklayarak oyuncu çağırabilirsiniz. <strong>17. haftanın, FanteFut erken değerlendirmelerine göre favori 5 takımı sırasıyla: Galatasaray, Trabzonspor, Fenerbahçe, Beşiktaş, Rizespor</strong> Bol şanslar. Son güncelleme: 20.12.2026 11:32
+          <strong>Fantezi Lig Kadro Simülatörü</strong> ile 100 milyon bütçenizi kullanarak kendi 15 kişilik kadronuzu oluşturun. Takım ve pozisyon filtreleriyle futbolcuları inceleyin, oyuncuları kadronuza ekleyip çıkarın ve farklı kadro kombinasyonlarını deneyin. Sakat, cezalı ve kadro dışı oyuncuları kontrol etmeyi unutmayın. Bunun için ana sayfadaki eksik listesini inceleyebilirsiniz, sayfa değiştirince kadronuz silinmez. Takım seçiminde yatay, oyuncu seçiminde dikey kaydırma yapabilirsiniz. Ayrıca yeşil saha içindeki pozisyonlara tıklayarak oyuncu çağırabilirsiniz. <strong>17. haftanın, FanteFut erken değerlendirmelerine göre favori 5 takımı sırasıyla: Galatasaray, Fenerbahçe, Samsunspor, Trabzonspor, Rizespor</strong> Bol şanslar. Son güncelleme: 23.12.2026 23:02
         </div>
 
         {/* FİLTRELEME ALANI */}
