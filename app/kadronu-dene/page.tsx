@@ -146,7 +146,7 @@ export default function KadronuDenePage() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          <strong>Fantezi Lig Kadro Simülatörü</strong> ile 100 milyon bütçenizi kullanarak kendi 15 kişilik kadronuzu oluşturun. Takım ve pozisyon filtreleriyle futbolcuları inceleyin, oyuncuları kadronuza ekleyip çıkarın ve farklı kadro kombinasyonlarını deneyin. Sakat, cezalı ve kadro dışı oyuncuları kontrol etmeyi unutmayın. Bunun için ana sayfadaki eksik listesini inceleyebilirsiniz, sayfa değiştirince kadronuz silinmez. Takım seçiminde yatay, oyuncu seçiminde dikey kaydırma yapabilirsiniz. Ayrıca yeşil saha içindeki pozisyonlara tıklayarak oyuncu çağırabilirsiniz. <strong>17. haftanın, yapay zeka erken tahminine göre favori 5 takımı sırasıyla: Galatasaray, Trabzonspor, Fenerbahçe, Beşiktaş, Rizespor</strong> Bol şanslar. Son güncelleme: 20.12.2026 11:32
+          <strong>Fantezi Lig Kadro Simülatörü</strong> ile 100 milyon bütçenizi kullanarak kendi 15 kişilik kadronuzu oluşturun. Takım ve pozisyon filtreleriyle futbolcuları inceleyin, oyuncuları kadronuza ekleyip çıkarın ve farklı kadro kombinasyonlarını deneyin. Sakat, cezalı ve kadro dışı oyuncuları kontrol etmeyi unutmayın. Bunun için ana sayfadaki eksik listesini inceleyebilirsiniz, sayfa değiştirince kadronuz silinmez. Takım seçiminde yatay, oyuncu seçiminde dikey kaydırma yapabilirsiniz. Ayrıca yeşil saha içindeki pozisyonlara tıklayarak oyuncu çağırabilirsiniz. <strong>17. haftanın, FanteFut erken değerlendirmelerine göre favori 5 takımı sırasıyla: Galatasaray, Trabzonspor, Fenerbahçe, Beşiktaş, Rizespor</strong> Bol şanslar. Son güncelleme: 20.12.2026 11:32
         </div>
 
         {/* FİLTRELEME ALANI */}
@@ -406,7 +406,7 @@ export default function KadronuDenePage() {
 
         </div> {/* ANA PANEL KAPANIŞI */}
 
-        {/* 🤖 YAPAY ZEKA HAFTALIK ÖZET VE BLOG YÖNLENDİRME */}
+        {/* FF-VİA VE BLOG YÖNLENDİRME */}
         <div style={{
           padding: '16px',
           backgroundColor: '#f8fafc',
@@ -416,10 +416,10 @@ export default function KadronuDenePage() {
           fontFamily: ICERIK_FONTU
         }}>
           <h3 style={{ fontSize: '0.95rem', color: '#132444', fontWeight: 'bold', margin: '0 0 8px 0' }}>
-            🤖 Yapay Zeka: Haftanın En Yüksek Gol & Asist Beklentileri
+            FF-VİA'nın Hafta Öncesi xG & xA Tahminleri
           </h3>
           <p style={{ fontSize: '0.85rem', color: '#475569', margin: '0 0 14px 0', lineHeight: '1.6' }}>
-            (Süper Kupa maçlarından sonra 17. hafta için güncellenecektir.) Yapay zekanın veri modellerine göre 16. hafta için en yüksek gol beklentisine (xG) sahip ilk 5 oyuncu <strong>Dusan Vlahovic (1.02), Vedat Muriqi (0.73), Paul Onuachu (0.68), Eldor Shomurodov (0.65) ve Mason Greenwood (0.60)</strong> olarak öne çıkıyor. Asist beklentisinde (xA) ise ilk 5 sırayı <strong>Aleksey Batrakov (0.48), Deniz Türüç (0.47), Orkun Kökçü (0.44), Gabriel Sara (0.41) ve tedavisi süren Mohamed Salah (0.39)</strong> paylaşıyor. Kadronuzu kurarken yüksek skor potansiyeli taşıyan bu isimleri değerlendirebilirsiniz. Bu değerler kesin sonuç değil, olasılık göstergesidir. Oyuncuların gol ve asist beklentileri, haftalık performans verileri ve istatistiksel değerlendirmeleri doğrultusunda sunulmaktadır. 17. hafta fikstürü: GFK-GS, ÇRS-GB, ÇRM-KNY, FB-AMD, ALY-BFK, GÖZ-BJK, ERZ-TS, KS-KSP, EYP-SAM
+            (Süper Kupa maçlarından sonra 17. hafta için eklenecektir.) FF-VİA (FanteFut Veri ve İstatistik Analiz Sistemi) kapsamında hazırlanan haftalık beklenen gol (xG) ve beklenen asist (xA) beklentileri bu bölümde paylaşılacaktır. Haftanın öne çıkan oyuncularını buradan inceleyebilir, 30 oyuncunun tamamına ulaşmak için blog yazımızdaki beklentiler listesine göz atabilirsiniz. Bu değerler oyuncuların gol ve asist üretme olasılıklarına ilişkin istatistiksel göstergelerdir; kesin sonuçları ifade etmez. <strong>17. hafta fikstürü: GFK-GS, ÇRS-GB, ÇRM-KNY, FB-AMD, ALY-BFK, GÖZ-BJK, ERZ-TS, KS-KSP, EYP-SAM</strong>
           </p>
 
           {/* BLOG YÖNLENDİRME ÇUBUĞU (Sitenin Mevcut Stiliyle Birebir Uyumlu) */}
@@ -450,10 +450,40 @@ export default function KadronuDenePage() {
                 whiteSpace: 'nowrap'
               }}
             >
-              YZ Tam Liste
+              Beklentiler Tam Liste
             </Link>
           </div>
         </div>
+
+
+{/* FF-VİA TANITIMI */}
+<div style={{
+  padding: '14px 16px',
+  backgroundColor: '#f0fdf4',
+  borderRadius: '10px',
+  border: '1px solid #bbf7d0',
+  marginBottom: '20px',
+  fontSize: '0.85rem',
+  lineHeight: '1.6',
+  color: '#166534',
+  fontFamily: ICERIK_FONTU
+}}>
+  <strong>FF-VİA ile Veri ve İstatistik Analizi</strong>
+  <p style={{ margin: '6px 0 10px 0' }}>
+    FanteFut Veri ve İstatistik Analiz Sistemi (FF-VİA), futbolcuların performanslarını ve haftalık istatistiklerini değerlendirmeye yönelik analiz çalışmalarını kapsar. Kadro oluştururken oyuncu tercihlerinizi bu değerlendirmelerle birlikte ele alabilirsiniz.
+  </p>
+  <Link
+    href="/site-hakkinda"
+    style={{
+      color: '#166534',
+      fontWeight: 'bold',
+      textDecoration: 'underline'
+    }}
+  >
+    FF-VİA analiz yöntemi ve veri kaynakları hakkında bilgi alın →
+  </Link>
+</div>
+
 
 
         {/* REHBER VE SEO METNİ BLOKU */}
