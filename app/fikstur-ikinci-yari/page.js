@@ -274,8 +274,8 @@ export default function FiksturIkinciYariSayfasi() {
   const renderHalta = (h) => (
     <div key={h} style={{ backgroundColor: '#ffffff', borderRadius: '8px', padding: '14px', border: '1px solid #e2e8f0', boxShadow: '0 1px 2px rgba(0,0,0,0.03)' }}>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '2px solid #cbd5e1', paddingBottom: '6px', marginBottom: '12px' }}>
-        <h3 style={{ margin: '0', color: '#132444', fontSize: '1.1rem', fontWeight: 'bold', fontFamily: ICERIK_FONTU }}>{h}</h3>
-        <span style={{ fontSize: '0.78rem', color: '#64748b', fontWeight: 'bold', fontFamily: ICERIK_FONTU, backgroundColor: '#f1f5f9', padding: '2px 6px', borderRadius: '4px' }}>
+        <h3 style={{ margin: '0', color: '#132444', fontSize: '15px', fontWeight: 'bold', fontFamily: ICERIK_FONTU }}>{h}</h3>
+        <span style={{ fontSize: '12px', color: '#64748b', fontWeight: 'bold', fontFamily: ICERIK_FONTU, backgroundColor: '#f1f5f9', padding: '2px 6px', borderRadius: '4px' }}>
           🗓️ {HAFTA_TARIHLERI[h] || ""}
         </span>
       </div>
@@ -291,71 +291,30 @@ export default function FiksturIkinciYariSayfasi() {
           const depGecis = `linear-gradient(to bottom, ${depRenk.ust} 50%, ${depRenk.alt} 50%)`;
 
           return (
-            <div
-              key={i}
-              style={{
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'space-between',
-                fontSize: '0.84rem',
-                fontWeight: '600',
-                color: '#1e293b',
-                padding: '8px 4px 6px 4px',
-                borderBottom: i !== 8 ? '1px dashed #f1f5f9' : 'none',
-                fontFamily: ICERIK_FONTU,
-                backgroundColor: '#f8fafc',
-                borderRadius: '4px',
-                gap: '4px',
-                position: 'relative'
-              }}
-            >
-              <div style={{
-                flex: '1', textAlign: 'left', paddingLeft: '6px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap',
-                borderLeft: '4px solid transparent', borderImage: `${evGecis} 1`
-              }}>
+            <div key={i} style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', fontSize: '13px', fontWeight: '600', color: '#1e293b', padding: '8px 4px 6px 4px', borderBottom: i !== 8 ? '1px dashed #f1f5f9' : 'none', fontFamily: ICERIK_FONTU, backgroundColor: '#f8fafc', borderRadius: '4px', gap: '4px', position: 'relative' }}>
+              <div style={{ flex: '1', textAlign: 'left', paddingLeft: '6px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', borderLeft: '4px solid transparent', borderImage: `${evGecis} 1` }}>
                 {evSahibi}
               </div>
 
               <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', flexShrink: '0', minWidth: '70px', position: 'relative' }}>
                 {tarihBilgisi && (
-                  <span style={{
-                    fontSize: '9px',
-                    color: '#64748b',
-                    fontWeight: '700',
-                    marginBottom: '3px',
-                    lineHeight: '1',
-                    textAlign: 'center',
-                    whiteSpace: 'nowrap'
-                  }}>
+                  <span style={{ fontSize: '10px', color: '#64748b', fontWeight: '700', marginBottom: '3px', lineHeight: '1', textAlign: 'center', whiteSpace: 'nowrap' }}>
                     {tarihBilgisi}
                   </span>
                 )}
 
                 <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
-                  <div style={{
-                    width: '28px', height: '24px',
-                    backgroundColor: '#E31837', color: '#FFFFFF',
-                    display: 'flex', alignItems: 'center', justifyContent: 'center',
-                    fontWeight: 'bold', borderRadius: '4px', fontSize: '0.85rem'
-                  }}>
+                  <div style={{ width: '28px', height: '24px', backgroundColor: '#E31837', color: '#FFFFFF', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 'bold', borderRadius: '4px', fontSize: '13px' }}>
                     {evSkor}
                   </div>
-                  <span style={{ color: '#64748b', fontSize: '0.75rem', fontWeight: 'bold' }}>-</span>
-                  <div style={{
-                    width: '28px', height: '24px',
-                    backgroundColor: '#E31837', color: '#FFFFFF',
-                    display: 'flex', alignItems: 'center', justifyContent: 'center',
-                    fontWeight: 'bold', borderRadius: '4px', fontSize: '0.85rem'
-                  }}>
+                  <span style={{ color: '#64748b', fontSize: '12px', fontWeight: 'bold' }}>-</span>
+                  <div style={{ width: '28px', height: '24px', backgroundColor: '#E31837', color: '#FFFFFF', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 'bold', borderRadius: '4px', fontSize: '13px' }}>
                     {depSkor}
                   </div>
                 </div>
               </div>
 
-              <div style={{
-                flex: '1', textAlign: 'right', paddingRight: '6px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap',
-                borderRight: '4px solid transparent', borderImage: `${depGecis} 1`
-              }}>
+              <div style={{ flex: '1', textAlign: 'right', paddingRight: '6px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', borderRight: '4px solid transparent', borderImage: `${depGecis} 1` }}>
                 {deplasman}
               </div>
             </div>
@@ -373,53 +332,20 @@ export default function FiksturIkinciYariSayfasi() {
         <Navbar aktifSayfa="fikstur2" />
 
         <div style={{ textAlign: 'center', marginTop: '20px', marginBottom: '16px' }}>
-          <h1 style={{ fontSize: '1.0rem', color: '#1e293b', fontWeight: 'bold', fontFamily: BAŞLIK_FONTU, margin: 0 }}>
+          <h1 style={{ fontSize: '16px', color: '#1e293b', fontWeight: 'bold', fontFamily: BAŞLIK_FONTU, margin: 0 }}>
             Süper Lig 2. Yarı Fikstür ve Maç Sonuçları
           </h1>
         </div>
 
-        <div style={{
-          padding: '12px 14px',
-          backgroundColor: '#f0fdf4',
-          borderRadius: '8px',
-          border: '1px solid #bbf7d0',
-          marginBottom: '20px',
-          fontSize: '13px',
-          lineHeight: '1.5',
-          color: '#166534',
-          fontFamily: ICERIK_FONTU,
-          width: '100%'
-        }}>
-          Süper Lig'in ikinci yarısında oynanacak karşılaşmaların haftalık fikstürünü inceleyin. Takımların maç tarihlerini, başlama saatlerini ve karşılaşma sonuçlarını takip ederek sezonun kalan bölümündeki maç programına göz atın. 20. haftadan önceki fikstür açıklandı. <strong>Son güncelleme: 10.12.2026 17:04</strong>
+        <div style={{ padding: '12px 14px', backgroundColor: '#f0fdf4', borderRadius: '8px', border: '1px solid #bbf7d0', marginBottom: '20px', fontSize: '14px', lineHeight: '1.5', color: '#166534', fontFamily: ICERIK_FONTU, width: '100%' }}>
+          Süper Lig'in ikinci yarısında oynanacak karşılaşmaların haftalık fikstürünü inceleyin. Takımların maç tarihlerini, başlama saatlerini ve karşılaşma sonuçlarını takip ederek sezonun kalan bölümündeki maç programına göz atın. 20. haftadan önceki fikstür açıklandı. <strong>Son güncelleme: 24.12.2026 01:37</strong>
         </div>
 
         <div className="flex lg:hidden justify-center gap-2 mb-4">
-          <Link href="/fikstur-ilk-yari" style={{
-            fontSize: '11px',
-            fontFamily: ICERIK_FONTU,
-            padding: '4px 14px',
-            borderRadius: '12px',
-            backgroundColor: '#f8fafc',
-            color: '#16a34a',
-            fontWeight: 'bold',
-            textDecoration: 'none',
-            border: '1px solid #f1f5f9',
-            WebkitTapHighlightColor: 'transparent'
-          }}>
+          <Link href="/fikstur-ilk-yari" style={{ fontSize: '12px', fontFamily: ICERIK_FONTU, padding: '4px 14px', borderRadius: '12px', backgroundColor: '#f8fafc', color: '#16a34a', fontWeight: 'bold', textDecoration: 'none', border: '1px solid #f1f5f9', WebkitTapHighlightColor: 'transparent' }}>
             1. Yarı
           </Link>
-          <Link href="/fikstur-ikinci-yari" style={{
-            fontSize: '11px',
-            fontFamily: ICERIK_FONTU,
-            padding: '4px 14px',
-            borderRadius: '12px',
-            backgroundColor: '#22c55e',
-            color: '#ffffff',
-            fontWeight: 'bold',
-            textDecoration: 'none',
-            border: '1px solid #166534',
-            WebkitTapHighlightColor: 'transparent'
-          }}>
+          <Link href="/fikstur-ikinci-yari" style={{ fontSize: '12px', fontFamily: ICERIK_FONTU, padding: '4px 14px', borderRadius: '12px', backgroundColor: '#22c55e', color: '#ffffff', fontWeight: 'bold', textDecoration: 'none', border: '1px solid #166534', WebkitTapHighlightColor: 'transparent' }}>
             2. Yarı
           </Link>
         </div>
@@ -432,15 +358,7 @@ export default function FiksturIkinciYariSayfasi() {
           {hIsimleri.slice(9).map((h) => renderHalta(h))}
         </div>
 
-        <div style={{
-          marginTop: '30px',
-          marginBottom: '10px',
-          padding: '15px',
-          backgroundColor: '#f8fafc',
-          borderRadius: '8px',
-          border: '1px solid #e2e8f0',
-          fontFamily: ICERIK_FONTU
-        }}>
+        <div style={{ marginTop: '30px', marginBottom: '10px', padding: '15px', backgroundColor: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', fontFamily: ICERIK_FONTU }}>
           {HAFTALIK_DEGERLENDIRMELER.map((degerlendirme) => (
             <div key={degerlendirme.hafta} style={{ marginBottom: '18px' }}>
               <h2 style={{ fontSize: '15px', fontWeight: 'bold', color: '#0f172a', margin: '0 0 8px 0' }}>
