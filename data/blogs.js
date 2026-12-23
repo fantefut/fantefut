@@ -6,6 +6,18 @@ export const blogsData = [
     yazilar: [
 {
   "tip": "gundem",
+  "dugmeAdi": "2026-2027 Süper Lig İlk Yarı Değerlendirmesi / En İyi 11",
+  "slug": "2026-2027-super-lig-ilk-yari-degerlendirmesi-en-iyi-11",
+  "title": "2026-2027 Süper Lig İlk Yarı Değerlendirmesi: Fantezi Lig En İyi 11 (İlk 16 Hafta)",
+  "description": "TFF Fantezi Lig'de 16 haftalık ilk yarının en yüksek puanlı oyuncuları, 3-4-3 dizilişindeki en iyi 11 ve Süper Lig takım istatistikleri.",
+  "content": [
+    "Süper Lig'de 16 haftalık ilk yarı geride kalırken TFF Fantezi Lig'de de öne çıkan oyuncular belli oldu. İlk yarının puanlarına göre oluşturduğumuz 3-4-3 dizilişindeki en iyi 11 şöyle: Kaleci: Onana (104). Defans: Pina (91), Skriniar (91), Winck (85). Orta saha: Salah (127), Greenwood (112), Berkan (97), Dia Saba (96). Forvet: Orban (125), Vlahovic (108), Benedyczak (91). Yedeklerde ise kalecide Ederson (82), defansta Nwaiwu (71), orta sahada Oğuz Aydın (79) ve forvette Shomurodov (85) yer aldı.",
+    "Takım istatistiklerinde penaltısız gol ve asist üretiminde Fenerbahçe (4,31), Beşiktaş (3,94) ve Galatasaray (3,69) öne çıktı. Penaltısız gol yeme ortalamasında en düşük değerlere sahip Kocaelispor (0,56) ve Trabzonspor (0,62) dikkat çekti. Karşılıklı gol istatistiğinde ise Alanyaspor, Başakşehir, Galatasaray, Göztepe, Kasımpaşa ve Samsunspor 16 maçın 10'unda iki takımın da gol bulmasıyla yüzde 63 oranında ilk sırayı paylaştı.",
+    "İkinci yarı öncesinde 17. hafta kadrolarını oluştururken ilk yarının en iyi 11'indeki oyuncuların aynı şekilde sahaya çıkacağını varsaymayın. Transfer gelişmelerini, sakatlık ve ceza durumlarını, ayrıca teknik direktörlerin rotasyon tercihlerini takip ederek kadrolarınızı güncelleyin."
+  ]
+},
+{
+  "tip": "gundem",
   "dugmeAdi": "16. Hafta Fantezi Lig Puanları / FanteFut Önerileri / Maç ve Eksik Raporu",
   "slug": "16-hafta-fantezi-lig-puanlari-fantefut-onerileri",
   "title": "16. Hafta Fantezi Lig Puanları ve FanteFut Önerilerinin Performansı",

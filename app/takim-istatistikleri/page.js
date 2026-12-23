@@ -35,7 +35,7 @@ const TAKIM_ISTATISTIK_DATA = {
     { takim: "Göztepe", deger: "%63", ekBilgi: "ev Beşiktaş" },
     { takim: "Başakşehir", deger: "%63", ekBilgi: "dep Alanyaspor" },
     { takim: "Galatasaray", deger: "%63", ekBilgi: "dep Gaziantep FK" },
-    { takim: "Amed SF", deger: "%56", ekBilgi: "dep Fenerbahçe" }
+    { takim: "Alanyaspor", deger: "%63", ekBilgi: "ev Başakşehir" }
   ]
 };
 
@@ -178,7 +178,7 @@ export default function TakimlarIstatistikSayfasi() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Fantezi ligde başarılı kadro kurmak için yalnızca oyuncuların bireysel performanslarına değil, takımların genel oyun yapısına da bakmak gerekir. Bir takımın hücum üretkenliği, rakiplerine verdiği gol fırsatları ve topa sahip olma oranı; o takımda forma giyen oyuncuların haftalık performans beklentisini değerlendirmeye yardımcı olabilir. Bu sayfada Süper Lig takımlarının farklı istatistiklerini bir araya getirerek kadro tercihlerinde kullanabileceğiniz verileri sunuyoruz. Her istatistiğin farklı bir anlamı vardır; bu nedenle tabloları oyuncuların form durumu, rakip analizi ve maçın oynanacağı saha ile birlikte değerlendirmenizi öneriyoruz. Tablolardaki lig sırası, takımların Süper Lig puan durumundaki yerini; KG tablosundaki 'dep' ve 'ev' ifadeleri ise sıradaki maçın oynanacağı yeri gösterir. Oyuncu bazlı veriler için Oyuncu İstatistikleri sayfasını da inceleyebilirsiniz. <strong>Son güncelleme: 22.12.2026</strong>
+          Fantezi ligde başarılı kadro kurmak için yalnızca oyuncuların bireysel performanslarına değil, takımların genel oyun yapısına da bakmak gerekir. Bir takımın hücum üretkenliği, rakiplerine verdiği gol fırsatları ve topa sahip olma oranı; o takımda forma giyen oyuncuların haftalık performans beklentisini değerlendirmeye yardımcı olabilir. Bu sayfada Süper Lig takımlarının farklı istatistiklerini bir araya getirerek kadro tercihlerinde kullanabileceğiniz verileri sunuyoruz. Her istatistiğin farklı bir anlamı vardır; bu nedenle tabloları oyuncuların form durumu, rakip analizi ve maçın oynanacağı saha ile birlikte değerlendirmenizi öneriyoruz. Tablolardaki lig sırası, takımların Süper Lig puan durumundaki yerini; KG tablosundaki 'dep' ve 'ev' ifadeleri ise sıradaki maçın oynanacağı yeri gösterir. Oyuncu bazlı veriler için Oyuncu İstatistikleri sayfasını da inceleyebilirsiniz. <strong>Son güncelleme: 23.12.2026</strong>
         </div>
 
         {/* SAYFA GEÇİŞ DÜĞMELERİ */}
@@ -254,7 +254,7 @@ export default function TakimlarIstatistikSayfasi() {
           "🤝",
           "ist-takimkg",
           "Gelecek maç",
-          "Karşılıklı gol oranı, takımların lig maçlarında hem gol attığı hem de kalesinde gol gördüğü karşılaşmaların oranını gösterir. Bu veri, takımların maçlarının gol açısından nasıl bir eğilim taşıdığını değerlendirmek için kullanılabilir. Fantezi ligde bu takımların hücum oyuncuları gol katkısı ihtimali açısından incelenebilir. Ancak aynı takımların savunma oyuncuları için gol yeme riski de göz önünde bulundurulmalıdır. Sıradaki rakip ve maçın iç saha veya deplasmanda oynanması bu değerlendirmeyi daha anlamlı hale getirir. Tablodaki gelecek maç bilgileri, takımların bir sonraki karşılaşmalarını incelemenize yardımcı olur."
+          "Karşılıklı gol oranı, takımların lig maçlarında hem gol attığı hem de kalesinde gol gördüğü karşılaşmaların oranını gösterir. Bu veri, takımların maçlarının gol açısından nasıl bir eğilim taşıdığını değerlendirmek için kullanılabilir. Fantezi ligde bu takımların hücum oyuncuları gol katkısı ihtimali açısından incelenebilir. Ancak aynı takımların savunma oyuncuları için gol yeme riski de göz önünde bulundurulmalıdır. Sıradaki rakip ve maçın iç saha veya deplasmanda oynanması bu değerlendirmeyi daha anlamlı hale getirir. Tablodaki gelecek maç bilgileri, takımların bir sonraki karşılaşmalarını incelemenize yardımcı olur. 17. hafta öncesi tabloya bakınca Alanyaspor - Başakşehir maçı dikkat çekiyor."
         )}
 
         {/* GENEL DEĞERLENDİRME VE VERİ KAYNAĞI */}
