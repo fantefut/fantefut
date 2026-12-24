@@ -30,7 +30,7 @@ export default function BlogListPage() {
           borderRadius: '8px',
           border: '1px solid #bbf7d0',
           marginBottom: '16px',
-          fontSize: '13px',
+          fontSize: '14px',
           lineHeight: '1.5',
           color: '#166534',
           fontFamily: ICERIK_FONTU,
@@ -120,7 +120,7 @@ export default function BlogListPage() {
                     <h3 style={{ fontSize: '1.0rem', color: '#1e293b', fontWeight: 'bold', margin: '0 0 8px 0', lineHeight: '1.4' }}>
                       {yazi.title}
                     </h3>
-                    <p style={{ fontSize: '12.5px', color: '#64748b', lineHeight: '1.5', margin: '0 0 16px 0' }}>
+                    <p style={{ fontSize: '14px', color: '#64748b', lineHeight: '1.5', margin: '0 0 16px 0' }}>
                       {yazi.description}
                     </p>
                   </div>
@@ -149,15 +149,16 @@ export default function BlogListPage() {
             </div>
           </div>
         </div>
+
         {/* HAFTALIK ANALİZLER ALANI */}
         <div style={{ display: aktifSekme === 'haftalik' ? 'flex' : 'none', flexDirection: 'column', gap: '24px', marginTop: '10px' }}>
           {tumBloglar.map((grup, grupIndex) => (
-            <div 
-              key={grupIndex} 
-              style={{ 
-                border: '1px solid #e2e8f0', 
-                borderRadius: '10px', 
-                overflow: 'hidden', 
+            <div
+              key={grupIndex}
+              style={{
+                border: '1px solid #e2e8f0',
+                borderRadius: '10px',
+                overflow: 'hidden',
                 boxShadow: '0 2px 4px rgba(0,0,0,0.02)',
                 backgroundColor: '#ffffff',
                 padding: '16px'
@@ -178,17 +179,17 @@ export default function BlogListPage() {
 
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(290px, 1fr))', gap: '16px' }}>
                 {grup.yazilar && grup.yazilar.map((yazi, yaziIndex) => (
-                  <article 
-                    key={yaziIndex} 
-                    style={{ 
-                      backgroundColor: '#ffffff', 
-                      borderRadius: '8px', 
-                      border: '1px solid #e2e8f0', 
-                      padding: '16px', 
-                      display: 'flex', 
-                      flexDirection: 'column', 
-                      justifyContent: 'space-between', 
-                      boxShadow: '0 1px 2px rgba(0,0,0,0.03)' 
+                  <article
+                    key={yaziIndex}
+                    style={{
+                      backgroundColor: '#ffffff',
+                      borderRadius: '8px',
+                      border: '1px solid #e2e8f0',
+                      padding: '16px',
+                      display: 'flex',
+                      flexDirection: 'column',
+                      justifyContent: 'space-between',
+                      boxShadow: '0 1px 2px rgba(0,0,0,0.03)'
                     }}
                   >
                     <div>
@@ -198,17 +199,17 @@ export default function BlogListPage() {
                       <h3 style={{ fontSize: '1.0rem', color: '#1e293b', fontWeight: 'bold', margin: '0 0 8px 0', lineHeight: '1.4' }}>
                         {yazi.title}
                       </h3>
-                      <p style={{ fontSize: '12.5px', color: '#64748b', lineHeight: '1.5', margin: '0 0 16px 0' }}>
+                      <p style={{ fontSize: '14px', color: '#64748b', lineHeight: '1.5', margin: '0 0 16px 0' }}>
                         {yazi.description}
                       </p>
                     </div>
                     <div style={{ marginTop: 'auto', paddingTop: '16px', borderTop: '1px dashed #f1f5f9' }}>
-                      <Link 
+                      <Link
                         href={`/blog/${yazi.slug}`}
-                        style={{ 
-                          fontSize: '13px', 
-                          fontWeight: 'bold', 
-                          color: '#2563eb', 
+                        style={{
+                          fontSize: '13px',
+                          fontWeight: 'bold',
+                          color: '#2563eb',
                           textDecoration: 'none',
                           display: 'inline-flex',
                           alignItems: 'center',
@@ -241,7 +242,7 @@ export default function BlogListPage() {
           color: '#475569',
           fontFamily: ICERIK_FONTU
         }}>
-          <strong>FanteFut blog arşivinde</strong> geçmiş haftaların maç değerlendirmelerine, oyuncu performanslarına ve fantezi lig önerilerinin sonuçlarına ulaşabilirsiniz. Yazılar, ilgili haftanın gelişmelerini ve değerlendirmelerini içerir. Ayrıca rehberler sekmesinde TFF Fantezi Lig oyuncularının hakim olması gereken bilgilendirmeler mevcuttur.
+          <strong>FanteFut blog arşivinde</strong> geçmiş haftaların maç değerlendirmelerine, oyuncu performanslarına ve fantezi lig önerilerinin sonuçlarına ulaşabilirsiniz. Yazılar, ilgili haftanın gelişmelerini ve değerlendirmelerini içerir. Rehberler sekmesinde ise TFF Fantezi Lig kuralları, oyuncu tercihleri ve kadro oluşturma stratejileri hakkında kalıcı içerikler bulabilirsiniz.
         </div>
 
         <Footer />

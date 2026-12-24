@@ -4,7 +4,6 @@ import Link from 'next/link';
 import { Navbar, Header, Footer, BAŞLIK_FONTU, ICERIK_FONTU } from '../utils';
 import ScrollToTop from '../ScrollToTop';
 
-
 // 📊 GÜNCELLENMİŞ EN SON VERİ HAVUZU (Kocaelispor 1-0 Trabzonspor Eklendi)
 const PUAN_DATA = [
   { sira: 1, takim: "Galatasaray", o: 16, g: 12, b: 3, m: 1, ag: 38, yg: 20, av: 18, p: 39 },
@@ -27,19 +26,15 @@ const PUAN_DATA = [
   { sira: 18, takim: "Eyüpspor", o: 16, g: 1, b: 1, m: 14, ag: 4, yg: 41, av: -37, p: 4 }
 ];
 
-
-
-
-
 export default function PuanDurumuSayfasi() {
   const [puanVerileri] = useState(PUAN_DATA);
 
   const getSatirStili = (s) => {
-    if (s === 1) return { backgroundColor: '#e0e7ff', color: '#010056' }; // 🌌 Şampiyonlar Ligi (Grup) - Maç Gecesi Mavisi Tonları
-    if (s === 2) return { backgroundColor: '#e0f2fe', color: '#0369a1' }; // 💎 Şampiyonlar Ligi (Eleme) - Açık Gökyüzü Mavisi Tonları
-    if (s === 3) return { backgroundColor: '#ffedd5', color: '#c2410c' }; // 🍊 Avrupa Ligi - UEFA Amber / Turuncu Tonları
-    if (s === 4) return { backgroundColor: '#f0fdf4', color: '#166534' }; // 🟢 Konferans Ligi - UEFA Yeşil Tonları
-    if (s >= 16) return { backgroundColor: '#fee2e2', color: '#991b1b' }; // 🔴 Küme Düşme Hattı (Dokunulmadı)
+    if (s === 1) return { backgroundColor: '#e0e7ff', color: '#010056' }; // 🌌 Şampiyonlar Ligi Lig Aşaması
+    if (s === 2) return { backgroundColor: '#e0f2fe', color: '#0369a1' }; // 💎 Şampiyonlar Ligi Eleme
+    if (s === 3) return { backgroundColor: '#ffedd5', color: '#c2410c' }; // 🍊 Avrupa Ligi
+    if (s === 4) return { backgroundColor: '#f0fdf4', color: '#166534' }; // 🟢 Konferans Ligi
+    if (s >= 16) return { backgroundColor: '#fee2e2', color: '#991b1b' }; // 🔴 Küme Düşme Hattı
     return { backgroundColor: '#ffffff', color: '#334155' };
   };
 
@@ -63,7 +58,7 @@ export default function PuanDurumuSayfasi() {
           borderRadius: '8px',
           border: '1px solid #bbf7d0',
           marginBottom: '20px',
-          fontSize: '13px',
+          fontSize: '14px',
           lineHeight: '1.5',
           color: '#166534',
           fontFamily: ICERIK_FONTU,
@@ -71,11 +66,12 @@ export default function PuanDurumuSayfasi() {
         }}>
           Süper Lig güncel puan durumunu, takımların galibiyet, beraberlik, mağlubiyet, attığı ve yediği gol sayılarını inceleyin. Şampiyonluk yarışı, Avrupa kupaları sıralaması ve küme düşme hattını takip ederek fantezi lig kadronuz için takım değerlendirmeleri yapın. <strong>Son güncelleme: 21.12.2026 22:00</strong>
         </div>
-{/* 📱 GÜNCEL PUAN CETVELİ TABLOSU */}
+
+        {/* 📱 GÜNCEL PUAN CETVELİ TABLOSU */}
         <div style={{ width: '100%', boxShadow: '0 1px 3px rgba(0,0,0,0.05)', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
           <table style={{ width: '100%', borderCollapse: 'collapse', backgroundColor: '#ffffff', textAlign: 'center', fontSize: '12px' }}>
             <thead>
-              <tr style={{ backgroundColor: '#f8fafc', color: '#64748b', borderBottom: '2px solid #e2e8f0', fontSize: '11px' }}>
+              <tr style={{ backgroundColor: '#f8fafc', color: '#64748b', borderBottom: '2px solid #e2e8f0', fontSize: '12px' }}>
                 <th style={{ padding: '10px 4px', width: '30px' }}>#</th>
                 <th style={{ padding: '10px 6px', textAlign: 'left' }}>Takım</th>
                 <th style={{ padding: '10px 4px', width: '35px' }}>O</th>
@@ -91,7 +87,7 @@ export default function PuanDurumuSayfasi() {
             <tbody>
               {puanVerileri.map((v) => {
                 const st = getSatirStili(v.sira);
-                const puanRengi = v.sira <= 4 || v.sira >= 16 ? st.color : '#132444'; // Yeni renklerin kendi metin rengiyle uyumlu olması için güncellendi
+                const puanRengi = v.sira <= 4 || v.sira >= 16 ? st.color : '#132444';
 
                 return (
                   <tr key={v.sira} style={{ borderBottom: '1px solid #f1f5f9', backgroundColor: st.backgroundColor, color: st.color }}>
@@ -111,22 +107,23 @@ export default function PuanDurumuSayfasi() {
             </tbody>
           </table>
         </div>
-{/* ℹ Notlar & Kısaltmalar */}
-        <div style={{ width: '100%', margin: '15px auto 0 auto', padding: '12px', backgroundColor: '#f8fafc', borderRadius: '6px', border: '1px solid #e2e8f0', fontSize: '11px', color: '#64748b', display: 'flex', flexDirection: 'column', gap: '8px', lineHeight: '1.4' }}>
+
+        {/* ℹ Notlar & Kısaltmalar */}
+        <div style={{ width: '100%', margin: '15px auto 0 auto', padding: '12px', backgroundColor: '#f8fafc', borderRadius: '6px', border: '1px solid #e2e8f0', fontSize: '12px', color: '#64748b', display: 'flex', flexDirection: 'column', gap: '8px', lineHeight: '1.4' }}>
           <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap', borderBottom: '1px solid #e2e8f0', paddingBottom: '6px' }}>
-            <span style={{ display: 'flex', alignItems: 'center', gap: '4px' }}><span style={{ width: '8px', height: '8px', borderRadius: '50%', backgroundColor: '#e0e7ff', border: '1px solid #010056' }}></span> Şampiyonlar Ligi</span>
+            <span style={{ display: 'flex', alignItems: 'center', gap: '4px' }}><span style={{ width: '8px', height: '8px', borderRadius: '50%', backgroundColor: '#e0e7ff', border: '1px solid #010056' }}></span> Şampiyonlar Ligi Lig Aşaması</span>
             <span style={{ display: 'flex', alignItems: 'center', gap: '4px' }}><span style={{ width: '8px', height: '8px', borderRadius: '50%', backgroundColor: '#e0f2fe', border: '1px solid #0369a1' }}></span> Şampiyonlar Ligi Eleme</span>
             <span style={{ display: 'flex', alignItems: 'center', gap: '4px' }}><span style={{ width: '8px', height: '8px', borderRadius: '50%', backgroundColor: '#ffedd5', border: '1px solid #c2410c' }}></span> Avrupa Ligi Eleme</span>
             <span style={{ display: 'flex', alignItems: 'center', gap: '4px' }}><span style={{ width: '8px', height: '8px', borderRadius: '50%', backgroundColor: '#f0fdf4', border: '1px solid #166534' }}></span> Konferans Ligi Eleme</span>
             <span style={{ display: 'flex', alignItems: 'center', gap: '4px' }}><span style={{ width: '8px', height: '8px', borderRadius: '50%', backgroundColor: '#fee2e2', border: '1px solid #991b1b' }}></span> Küme Düşme Hattı</span>
           </div>
-          
-<div style={{ fontSize: '10px', color: '#64748b', lineHeight: '1.5' }}>
-  Avrupa kupaları renkleri, lig sıralamasına göre öngörülen katılım haklarını gösterir. Türkiye Kupası şampiyonunun ligdeki sıralamasına bağlı olarak Avrupa kupalarına katılım dağılımı değişebilir.
-</div>
 
-          <div style={{ fontSize: '10px', color: '#94a3b8', fontFamily: ICERIK_FONTU }}>
-            <strong>Puan Cetveli Kısaltmaları:</strong> 
+          <div style={{ fontSize: '12px', color: '#64748b', lineHeight: '1.5' }}>
+            Avrupa kupaları renkleri, lig sıralamasına göre öngörülen katılım haklarını gösterir. Türkiye Kupası şampiyonunun ligdeki sıralamasına bağlı olarak Avrupa kupalarına katılım dağılımı değişebilir.
+          </div>
+
+          <div style={{ fontSize: '12px', color: '#94a3b8', fontFamily: ICERIK_FONTU }}>
+            <strong>Puan Cetveli Kısaltmaları:</strong>
             <span style={{ marginLeft: '4px' }}><strong>O:</strong> Oynadığı Maç Sayısı |</span>
             <span style={{ marginLeft: '4px' }}><strong>G:</strong> Galibiyet |</span>
             <span style={{ marginLeft: '4px' }}><strong>B:</strong> Beraberlik |</span>
@@ -152,25 +149,24 @@ export default function PuanDurumuSayfasi() {
           fontFamily: ICERIK_FONTU
         }}>
           <strong>Puan Durumu ve Fantezi Lig Değerlendirmesi:</strong>
-  {' '}Takımların ligdeki konumları, maç motivasyonları ve sezon hedefleri fantezi lig tercihlerini etkileyebilir. Şampiyonluk ve Avrupa mücadelesi veren ekiplerin yanı sıra küme düşme hattındaki takımların performanslarını da takip etmek önemlidir. Puan durumunu takım formu, iç saha ve deplasman istatistikleriyle birlikte değerlendirerek haftalık kadronuz için daha bilinçli tercihler yapabilirsiniz.
-</div>
+          {' '}Takımların ligdeki konumları, maç motivasyonları ve sezon hedefleri fantezi lig tercihlerini etkileyebilir. Şampiyonluk ve Avrupa mücadelesi veren ekiplerin yanı sıra küme düşme hattındaki takımların performanslarını da takip etmek önemlidir. Puan durumunu takım formu, iç saha ve deplasman istatistikleriyle birlikte değerlendirerek haftalık kadronuz için daha bilinçli tercihler yapabilirsiniz.
+        </div>
 
-{/* SON HAFTA KISA ÖZETİ */}
-<div style={{
-  padding: '12px 14px',
-  backgroundColor: '#f8fafc',
-  borderRadius: '6px',
-  border: '1px solid #e2e8f0',
-  marginBottom: '20px',
-  fontSize: '0.85rem',
-  lineHeight: '1.6',
-  color: '#475569',
-  fontFamily: ICERIK_FONTU
-}}>
-  <strong>16. Hafta Puan Durumu ve Maç Özeti:</strong>
-  {' '}Haftanın açılış gününde Amed SF, Göztepe'yi 3-0 mağlup ederken Kasımpaşa - Fenerbahçe maçından gol sesi çıkmadı. Haftanın sürprizinde lider Galatasaray evinde Alanyaspor'a puan kaptırdı. Gençlerbirliği, Çorum FK'yi 2-1 yendi ve puan durumunda üstüne çıktı. Samsunspor son dakikalarda Gaziantep FK golüne engel olamayınca düşme hattında kaldı. Rizespor'u yenen Beşiktaş, Trabzonspor'un puan kaybetmesiyle ikinciliğe yükseldi. 16. hafta sonunda Galatasaray, Beşiktaş, Trabzonspor ve Amed SF lig sıralamasına göre Avrupa kupaları hattında bulunuyor. Düşme hattında ise Samsunspor, Gaziantep FK ve Eyüpspor yer alıyor.
-</div>
-
+        {/* SON HAFTA KISA ÖZETİ */}
+        <div style={{
+          padding: '12px 14px',
+          backgroundColor: '#f8fafc',
+          borderRadius: '6px',
+          border: '1px solid #e2e8f0',
+          marginBottom: '20px',
+          fontSize: '0.85rem',
+          lineHeight: '1.6',
+          color: '#475569',
+          fontFamily: ICERIK_FONTU
+        }}>
+          <strong>16. Hafta Maç Sonuçları ve Lig Değerlendirmesi:</strong>
+          {' '}Haftanın açılış gününde Amed SF, Göztepe'yi 3-0 mağlup ederken Kasımpaşa - Fenerbahçe maçından gol sesi çıkmadı. Haftanın sürprizinde lider Galatasaray evinde Alanyaspor'a puan kaptırdı. Gençlerbirliği, Çorum FK'yi 2-1 yendi ve puan durumunda üstüne çıktı. Samsunspor son dakikalarda Gaziantep FK golüne engel olamayınca düşme hattında kaldı. Rizespor'u yenen Beşiktaş, Trabzonspor'un puan kaybetmesiyle ikinciliğe yükseldi. 16. hafta sonunda Galatasaray, Beşiktaş, Trabzonspor ve Amed SF lig sıralamasına göre Avrupa kupaları hattında bulunuyor. Düşme hattında ise Samsunspor, Gaziantep FK ve Eyüpspor yer alıyor.
+        </div>
 
         <Footer />
         <ScrollToTop />

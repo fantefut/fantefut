@@ -7,7 +7,7 @@ import ScrollToTop from '../ScrollToTop';
 
 // FBref verileri ve oyuncu istatistikleri
 const OYUNCU_DATA = {
-  "Kurtarma Yüzdesi": [
+  "Kurtarış Yüzdesi": [
     { oyuncu: "Andre Onana", takim: "Trabzonspor", deger: "%84,4" },
     { oyuncu: "Ederson Moraes", takim: "Fenerbahçe", deger: "%81,7" },
     { oyuncu: "Serhat Öztaşdelen", takim: "Kocaelispor", deger: "%77,8" },
@@ -15,7 +15,7 @@ const OYUNCU_DATA = {
     { oyuncu: "Andreas Gianniotis", takim: "Kasımpaşa", deger: "%75,0" }
   ],
 
-  "90 Dakikada Yenilen Gol": [
+  "Yenilen Gol / 90": [
     { oyuncu: "Emre", takim: "Eyüpspor", deger: "2,59" },
     { oyuncu: "Okan", takim: "Samsunspor", deger: "2,10" },
     { oyuncu: "Felipe", takim: "Çorum FK", deger: "2,07" },
@@ -60,7 +60,7 @@ export default function OyuncularIstatistikSayfasi() {
           fontWeight: 'bold',
           color: '#132444',
           borderBottom: '2px solid #e2e8f0',
-          fontSize: '0.95rem'
+          fontSize: '15px'
         }}
       >
         {emoji} {baslik}
@@ -88,7 +88,7 @@ export default function OyuncularIstatistikSayfasi() {
                   color: '#64748b',
                   width: '25px',
                   textAlign: 'center',
-                  fontSize: '13px'
+                  fontSize: '12px'
                 }}
               >
                 {i + 1}
@@ -108,7 +108,7 @@ export default function OyuncularIstatistikSayfasi() {
 
                 <div
                   style={{
-                    fontSize: '11px',
+                    fontSize: '12px',
                     color: '#64748b',
                     fontWeight: '500',
                     marginTop: '2px'
@@ -124,8 +124,9 @@ export default function OyuncularIstatistikSayfasi() {
                   textAlign: 'right',
                   fontWeight: '850',
                   color: '#132444',
-                  fontSize: '1.05rem',
-                  paddingRight: '20px'
+                  fontSize: '16px',
+                  paddingRight: '20px',
+                  whiteSpace: 'nowrap'
                 }}
               >
                 {v.deger}
@@ -140,10 +141,10 @@ export default function OyuncularIstatistikSayfasi() {
           padding: '10px 12px',
           backgroundColor: '#f8fafc',
           borderTop: '1px solid #e2e8f0',
-          fontSize: '11px',
+          fontSize: '14px',
           lineHeight: '1.5',
           color: '#475569',
-          fontFamily: 'Verdana, sans-serif'
+          fontFamily: ICERIK_FONTU
         }}
       >
         {aciklama}
@@ -178,7 +179,7 @@ export default function OyuncularIstatistikSayfasi() {
         >
           <h1
             style={{
-              fontSize: '1.0rem',
+              fontSize: '16px',
               color: '#1e293b',
               fontWeight: 'bold',
               fontFamily: BAŞLIK_FONTU,
@@ -197,7 +198,7 @@ export default function OyuncularIstatistikSayfasi() {
             borderRadius: '8px',
             border: '1px solid #bbf7d0',
             marginBottom: '12px',
-            fontSize: '13px',
+            fontSize: '14px',
             lineHeight: '1.5',
             color: '#166534',
             fontFamily: ICERIK_FONTU,
@@ -218,11 +219,11 @@ export default function OyuncularIstatistikSayfasi() {
             border: '1px solid #e2e8f0',
             borderRadius: '7px',
             color: '#475569',
-            fontSize: '11px',
+            fontSize: '14px',
             lineHeight: '1.5'
           }}
         >
-          Oyuncu karşılaştırmalarında daha anlamlı bir örneklem oluşturmak için en az 500 dakika süre almış futbolcular dikkate alınmıştır. Sıralamalar ilgili istatistik değerlerine göre hazırlanmıştır.
+          Oyuncu karşılaştırmalarında daha anlamlı bir değerlendirme oluşturmak için en az 500 dakika süre almış futbolcular dikkate alınmıştır. Sıralamalar ilgili istatistik değerlerine göre hazırlanmıştır.
         </div>
 
         {/* İSTATİSTİK SAYFALARI ARASI GEÇİŞ */}
@@ -230,7 +231,7 @@ export default function OyuncularIstatistikSayfasi() {
           <Link
             href="/oyuncular"
             style={{
-              fontSize: '11.5px',
+              fontSize: '12px',
               fontFamily: ICERIK_FONTU,
               padding: '6px 16px',
               borderRadius: '14px',
@@ -250,7 +251,7 @@ export default function OyuncularIstatistikSayfasi() {
           <Link
             href="/takim-istatistikleri"
             style={{
-              fontSize: '11.5px',
+              fontSize: '12px',
               fontFamily: ICERIK_FONTU,
               padding: '6px 16px',
               borderRadius: '14px',
@@ -269,19 +270,19 @@ export default function OyuncularIstatistikSayfasi() {
 
         {/* KALECİ İSTATİSTİKLERİ */}
         {renderTablo(
-          "Kurtarma Yüzdesi En Yüksek Kaleciler",
-          OYUNCU_DATA["Kurtarma Yüzdesi"],
+          "Kurtarış Yüzdesi En Yüksek Kaleciler",
+          OYUNCU_DATA["Kurtarış Yüzdesi"],
           "🧤",
           "ist-kurtarma",
-          "Kurtarma yüzdesi, kalecinin karşılaştığı isabetli şutların ne kadarını kurtardığını gösterir. Bu oran, kalecinin şutları önleme başarısını değerlendirirken kullanılabilir. İlk beşin ardından Ertuğrul Taşkıran %74,1 ile altıncı, Alban Lafont ise %71,6 ile yedinci sıradadır. Fantezi lig açısından bu veri, kaleci tercihinde savunma performansını değerlendirirken dikkate alınabilecek göstergelerden biridir."
+          "Kurtarış yüzdesi, kalecinin karşılaştığı isabetli şutların ne kadarını kurtardığını gösterir. Bu oran, kalecinin şutları önleme başarısını değerlendirirken kullanılabilir. İlk beşin ardından Ertuğrul Taşkıran %74,1 ile altıncı, Alban Lafont ise %71,6 ile yedinci sıradadır. Fantezi lig açısından bu veri, kaleci tercihinde savunma performansını değerlendirirken dikkate alınabilecek göstergelerden biridir."
         )}
 
         {renderTablo(
-          "90 Dakikada Yenilen Gol",
-          OYUNCU_DATA["90 Dakikada Yenilen Gol"],
+          "Yenilen Gol / 90",
+          OYUNCU_DATA["Yenilen Gol / 90"],
           "🥅",
           "ist-yenilentop",
-          "90 dakika başına yenilen gol ortalaması, kalecinin görev yaptığı süreye oranla kalesinde kaç gol gördüğünü gösterir. Bu ölçüm, farklı sayıda maçta görev alan kalecilerin karşılaştırılmasını kolaylaştırır. Fantezi lig kadrosunda kaleci seçerken yalnızca kurtarış oranına değil, takımın savunma performansına ve yenilen gol ortalamasına da birlikte bakmak daha sağlıklı bir değerlendirme sağlar."
+          "90 dakika başına yenilen gol ortalaması, kalecinin görev yaptığı süreye oranla kalesinde kaç gol gördüğünü gösterir. Bu ölçüm, farklı sayıda maçta görev alan kalecilerin karşılaştırılmasını kolaylaştırır. Fantezi lig kadrosunda kaleci seçerken yalnızca kurtarış oranına değil, takımın savunma performansına ve yenilen gol ortalamasına da birlikte bakmak daha sağlıklı bir değerlendirme sağlar. Listede güncel kadro durumu ve son maçlardaki ilk 11 tercihleri dikkate alınarak her takımdan en fazla bir kaleciye yer verilmiştir. İlk beşin ardından Paulo Victor 1,62 ile altıncı, Ertuğrul Taşkıran ise 1,25 ile yedinci sıradadır."
         )}
 
         {/* HÜCUM İSTATİSTİKLERİ */}
@@ -318,7 +319,7 @@ export default function OyuncularIstatistikSayfasi() {
         >
           <span
             style={{
-              fontSize: '13px',
+              fontSize: '14px',
               color: '#334155',
               fontWeight: 500
             }}
@@ -335,7 +336,7 @@ export default function OyuncularIstatistikSayfasi() {
               border: '1px solid #f59e0b',
               borderRadius: '6px',
               textDecoration: 'none',
-              fontSize: '13px',
+              fontSize: '14px',
               fontWeight: 600,
               whiteSpace: 'nowrap'
             }}
@@ -353,7 +354,7 @@ export default function OyuncularIstatistikSayfasi() {
             border: '1px solid #e2e8f0',
             marginTop: '24px',
             marginBottom: '24px',
-            fontSize: '0.85rem',
+            fontSize: '14px',
             lineHeight: '1.6',
             color: '#475569',
             fontFamily: ICERIK_FONTU
@@ -362,7 +363,7 @@ export default function OyuncularIstatistikSayfasi() {
           <strong>Oyuncu istatistikleri kadro seçiminde nasıl değerlendirilir?</strong>
 
           <p style={{ marginTop: '8px' }}>
-            Bir oyuncunun toplam gol veya asist sayısı, performansını anlamak için tek başına yeterli olmayabilir. Sahada geçirdiği süreye göre ürettiği hücum katkısı, benzer pozisyondaki futbolcuları karşılaştırırken daha farklı bir bakış açısı sunar. Kalecilerde ise kurtarma yüzdesi ve 90 dakika başına yenilen gol ortalaması, savunma performansını iki ayrı yönden incelemeyi sağlar.
+            Bir oyuncunun toplam gol veya asist sayısı, performansını anlamak için tek başına yeterli olmayabilir. Sahada geçirdiği süreye göre ürettiği hücum katkısı, benzer pozisyondaki futbolcuları karşılaştırırken daha farklı bir bakış açısı sunar. Kalecilerde ise kurtarış yüzdesi ve 90 dakika başına yenilen gol ortalaması, savunma performansını iki ayrı yönden incelemeyi sağlar.
           </p>
 
           <p style={{ marginTop: '8px' }}>
@@ -382,7 +383,11 @@ export default function OyuncularIstatistikSayfasi() {
             >
               FBref
             </a>
-            . İstatistikler ilgili lig ve oyuncu performans tablolarından derlenmiştir.
+            . İstatistikler ilgili lig ve oyuncu performans tablolarından elle derlenmiştir.
+          </p>
+
+          <p style={{ marginTop: '8px' }}>
+            <strong>Veri ve sıralama yöntemi:</strong> Kurtarış yüzdesi, penaltısız gol ve asist / 90 ile asist / 90 tablolarında yüksek değerler üst sıralarda yer alır. Yenilen Gol / 90 tablosu ise en çok gol yiyen kalecileri göstermek amacıyla yüksekten düşüğe sıralanmıştır; bu istatistikte düşük değer daha olumlu bir sonucu ifade eder. 90 dakika başına gösterilen değerler, oyuncuların sahada geçirdikleri süre dikkate alınarak karşılaştırma yapılmasını sağlar.
           </p>
         </div>
 

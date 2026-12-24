@@ -1,3 +1,4 @@
+
 'use client';
 import { useState } from 'react';
 import Link from 'next/link';
@@ -14,12 +15,12 @@ const SUPER_LIG_TAKIMLARI = [
 
 const ILK_OYUNCULAR = {
   "Alanyaspor": "Aliti - Cezalı - Sarı kart - 18. hafta\nMaestro - Cezalı - Sarı kart - 18. hafta\nHwang - Sakat - İç yan bağ - Belli değil\nYusuf - Sakat - Adale - Ocak ayı\nİbrahim - Sakat - Adale - Ocak ayı", "Amed Sportif Faaliyetler": "Bates - Şüpheli - Sağlık prob. - Belli değil\nAli Turap - Sakat - Adale - Belli değil\nBerk - Şüpheli - Uyluk - Belli değil", "Başakşehir": "Umut - Cezalı - Sarı kart - 18. hafta\nBrnic - Şüpheli - Belli değil - Belli değil\nEmin - Sakat - Ameliyat - Sezon sonu\nOperi - Sakat - Ameliyat - Mart ayı\nYusuf - Sakat - Menisküs - Aralık sonu\nFayzullayev - Şüpheli - Belli değil - Belli değil", "Beşiktaş": "Trossard - Şüpheli - Uyluk - Belli değil\nTaylan - Şüpheli - Belli değil - Belli değil\nAgbadou - Sakat - Bilek - Mart ayı", "Çorum FK": "Moukoko - Şüpheli - Ayak b. - Belli değil\nRamirez - Cezalı - Kırmızı kart - 18. hafta\nCengiz - Şüpheli - Belli değil - Belli değil\nBerat - Sakat - Adale - Ocak ayı\nEmircan - Sakat - Rehab. - Nisan ayı", 
-  "Erzurumspor FK": "Cardoso - Cezalı - Sarı kart - 18. hafta\nMustafa - Cezalı - Kırmızı kart - 18. hafta\nAkhundzada - Şüpheli - Belli değil - Beli değil\nMujakic - Şüpheli - Belli değil - Beli değil\nEbosele - Sakat - Hamstring - Ocak ayı", "Eyüpspor": "Sadia - Şüpheli - Omuz - Belli değil\nMoldovan - Kadro dışı - Yönetim - Transfer\nEl Yamiq - Kadro dışı - Yönetim - Transfer\nSabiri - Kadro dışı - Yönetim - Transfer\nBoutobba - Kadro dışı - Yönetim - Transfer\nMichalak - Şüpheli - Belli değil - Belli değil", 
-  "Fenerbahçe": "Oppong - Şüpheli - Belli deil - Belli değil\nGreenwood - Cezalı - Sarı kart - 18. hafta\nSemedo - Hasta - Belli değil - Belli değil\nMert Hakan - Şüpheli - Adale - Belli değil\nAsensio - Sakat - Diz - Ocak sonu",
+  "Erzurumspor FK": "Cardoso - Cezalı - Sarı kart - 18. hafta\nMustafa - Cezalı - Kırmızı kart - 18. hafta\nAkhundzada - Şüpheli - Belli değil - Belli değil\nMujakic - Şüpheli - Belli değil - Belli değil\nEbosele - Sakat - Hamstring - Ocak ayı", "Eyüpspor": "Sadia - Şüpheli - Omuz - Belli değil\nMoldovan - Kadro dışı - Yönetim - Transfer\nEl Yamiq - Kadro dışı - Yönetim - Transfer\nSabiri - Kadro dışı - Yönetim - Transfer\nBoutobba - Kadro dışı - Yönetim - Transfer\nMichalak - Şüpheli - Belli değil - Belli değil", 
+  "Fenerbahçe": "Oppong - Şüpheli - Belli değil - Belli değil\nGreenwood - Cezalı - Sarı kart - 18. hafta\nSemedo - Hasta - Belli değil - Belli değil\nMert Hakan - Şüpheli - Adale - Belli değil\nAsensio - Sakat - Diz - Ocak sonu",
   "Galatasaray": "Sallai - Cezalı - Sarı kart - 18. hafta\nOsimhen - Sakat - Rehab. - Ocak ayı\nLeao - Sakat - Adale - Aralık sonu", "Gaziantep FK": "Tobiasz - Şüpheli - Belli değil - Belli değil\nFuat Bavuk - Şüpheli - Maç ritmi - Belli değil\nStewart - Şüpheli - Belli değil - Belli değil\nPerez - Şüpheli - Belli değil - Belli değil\nKozlowski - Şüpheli - Darbe - Belli değil\nSorescu - Şüpheli - Darbe - Belli değil", 
-  "Gençlerbirliği": "Traore - Cezalı - Sarı kart - 18.hafta\nOğulcan - Cezalı - Hakaret - 18. hafta\nGoutas - Sakat - Çapraz bağ - Sezon sonu", 
+  "Gençlerbirliği": "Traore - Cezalı - Sarı kart - 18. hafta\nOğulcan - Cezalı - Hakaret - 18. hafta\nGoutas - Sakat - Çapraz bağ - Sezon sonu", 
   "Göztepe": "Antunes - Cezalı - Sarı kart - 18. hafta\nAnjorin - Şüpheli - Belli değil - Belli değil\nMiroshi - Sakat - Adale - Şubat ayı\nLuka - Kadro dışı - Soruşturma - Belli değil\nFurkan B. - Sakat - Belli değil - Belli değil\nEfkan - Şüpheli - Belli değil - Belli değil\nGökdeniz - Şüpheli - Belli değil - Belli değil\nAndre - Şüpheli - Belli değil - Belli değil", 
-  "Kasımpaşa": "Rak Sakyi - Sakat - Belli değil - Belli değil\nKamil Ahmet - Sakat - Aşil - Sezon sonu\nMouanga - Şüpheli - Belli değil - Belli değil", "Kocaelispor": "Jovanovic - Ayrıldı - Belli değil - Fesih\nAgyei - Sakat - Uyluk - Ocak ayı\nMaglica - Şüpheli - Bilek - Belli değil\nShow - Şüpheli - Adale - Belli değil\nHaidara - Sakat - Tendon - Ocak ayı", "Konyaspor": "Colley - Sakat - Diz - Ocak ayı\nAdil - Sakat - Çapraz bağ - Sezon sonu\nAwaziem - Sakat - Hamstring - Ocak ayı", "Rizespor": "Laci - Şüpheli - Belli değil - Belli değil\nSagnan - Sakat - Belli değil - Belli değil\nMocsi - Şüpheli - Belli değil - Belli değil\nCan - Sakat - Fbf - Ocak ayı\nMihaila - Şüpheli - Belli değil - Belli değil\nTaha - Şüpheli - Belli değil - Belli değil", "Samsunspor": "Celil - Şüpheli - Uyluk - Belli değil\nYunus Emre - Şüpheli - Adale - Belli değil", "Trabzonspor": "Muçi - Şüpheli - Hasta - Belli değil\nOkay - Sakat - Bireysel - 2027"
+  "Kasımpaşa": "Rak Sakyi - Sakat - Belli değil - Belli değil\nKamil Ahmet - Sakat - Aşil - Sezon sonu\nMouanga - Şüpheli - Belli değil - Belli değil", "Kocaelispor": "Jovanovic - Ayrıldı - Belli değil - Fesih\nAgyei - Sakat - Uyluk - Ocak ayı\nMaglica - Şüpheli - Bilek - Belli değil\nShow - Şüpheli - Adale - Belli değil\nHaidara - Sakat - Tendon - Ocak ayı", "Konyaspor": "Colley - Sakat - Diz - Ocak ayı\nAdil - Sakat - Çapraz bağ - Sezon sonu\nAwaziem - Sakat - Hamstring - Ocak ayı", "Rizespor": "Laci - Şüpheli - Belli değil - Belli değil\nSagnan - Sakat - Belli değil - Belli değil\nMocsi - Şüpheli - Belli değil - Belli değil\nCan - Sakat - Belli değil - Ocak ayı\nMihaila - Şüpheli - Belli değil - Belli değil\nTaha - Şüpheli - Belli değil - Belli değil", "Samsunspor": "Celil - Şüpheli - Uyluk - Belli değil\nYunus Emre - Şüpheli - Adale - Belli değil", "Trabzonspor": "Muçi - Şüpheli - Hasta - Belli değil\nOkay - Sakat - Bireysel - 2027"
 };
 
 export default function Home() {
@@ -47,12 +48,12 @@ export default function Home() {
     const oyuncuListesi = satirlariParcala(oyuncuVerileri[takimAdi] || "");
     return (
       <div key={takimAdi} style={{ marginBottom: '20px' }}>
-        <h2 style={{ fontSize: '1.0rem', color: '#1e293b', borderBottom: '2px solid #cbd5e1', paddingBottom: '4px', marginBottom: '6px', fontFamily: ICERIK_FONTU, fontWeight: 'bold' }}>{takimAdi}</h2>
+        <h2 style={{ fontSize: '15px', color: '#1e293b', borderBottom: '2px solid #cbd5e1', paddingBottom: '4px', marginBottom: '6px', fontFamily: ICERIK_FONTU, fontWeight: 'bold' }}>{takimAdi}</h2>
         {oyuncuListesi.length > 0 ? (
           <div style={{ overflowX: 'hidden', boxShadow: '0 1px 2px rgba(0,0,0,0.05)', borderRadius: '6px', border: '1px solid #e2e8f0' }}>
             <table style={{ width: '100%', borderCollapse: 'collapse', backgroundColor: '#ffffff', textAlign: 'left', fontFamily: ICERIK_FONTU, tableLayout: 'fixed' }}>
               <thead>
-                <tr style={{ backgroundColor: '#f8fafc', color: '#64748b', fontSize: '11px' }}>
+                <tr style={{ backgroundColor: '#f8fafc', color: '#64748b', fontSize: '12px' }}>
                   <th style={{ padding: '8px 6px', borderBottom: '1px solid #e2e8f0', width: '35%', fontWeight: 'bold' }}>Oyuncu</th>
                   <th style={{ padding: '8px 6px', borderBottom: '1px solid #e2e8f0', width: '22%', fontWeight: 'bold' }}>Durum</th>
                   <th style={{ padding: '8px 6px', borderBottom: '1px solid #e2e8f0', width: '25%', fontWeight: 'bold' }}>Neden</th>
@@ -98,7 +99,7 @@ export default function Home() {
   borderRadius: '8px',
   border: '1px solid #bbf7d0',
   marginBottom: '20px',
-  fontSize: '13px',
+  fontSize: '14px',
   lineHeight: '1.5',
   color: '#166534',
   fontFamily: ICERIK_FONTU,
@@ -122,7 +123,7 @@ export default function Home() {
   fontFamily: ICERIK_FONTU
 }}>
   <h2 style={{
-    fontSize: '1.0rem',
+    fontSize: '15px',
     fontFamily: BAŞLIK_FONTU,
     color: '#1e293b',
     borderBottom: '2px solid #cbd5e1',
@@ -135,7 +136,7 @@ export default function Home() {
 
   <p style={{
     margin: '0 0 14px 0',
-    fontSize: '0.82rem',
+    fontSize: '14px',
     lineHeight: '1.5',
     color: '#64748b'
   }}>
@@ -147,7 +148,7 @@ export default function Home() {
   <ul style={{
     margin: 0,
     paddingLeft: '2px',
-    fontSize: '0.85rem',
+    fontSize: '14px',
     lineHeight: '1.45',
     color: '#475569',
     fontFamily: ICERIK_FONTU,
@@ -191,7 +192,7 @@ export default function Home() {
   gap: '10px',
   fontFamily: ICERIK_FONTU
 }}>
-  <span style={{ fontSize: '13px', color: '#334155', fontWeight: 500 }}>
+  <span style={{ fontSize: '14px', color: '#334155', fontWeight: 500 }}>
     Eksiklere Göre Kadronu Dene →
   </span>
   <Link
@@ -203,7 +204,7 @@ export default function Home() {
       border: '1px solid #f59e0b',
       borderRadius: '6px',
       textDecoration: 'none',
-      fontSize: '13px',
+      fontSize: '14px',
       fontWeight: 600,
       whiteSpace: 'nowrap'
     }}
@@ -223,13 +224,13 @@ export default function Home() {
   border: '1px solid #e2e8f0',
   marginTop: '24px',
   marginBottom: '24px',
-  fontSize: '0.85rem',
+  fontSize: '14px',
   lineHeight: '1.6',
   color: '#475569',
   fontFamily: ICERIK_FONTU
 }}>
   <h3 style={{
-    fontSize: '0.95rem',
+    fontSize: '15px',
     color: '#1e293b',
     fontWeight: 'bold',
     margin: '0 0 8px 0'
@@ -246,7 +247,7 @@ export default function Home() {
     futbolcuları bir arada takip edebilirsiniz.
   </p>
 
-  <h4 style={{ margin: '14px 0 6px 0', fontSize: '1.05em' }}>
+  <h4 style={{ margin: '14px 0 6px 0', fontSize: '15px' }}>
     <strong>Yeni Hafta Öncesi Öne Çıkan Sakat ve Cezalı Oyuncular</strong>
   </h4>
 
@@ -254,7 +255,7 @@ export default function Home() {
     <strong>16. hafta ve öncesi önemli gelişmeler:</strong> Rizespor'da Borrelli, Kocaelispor'da Sousa üç sarı kartlı oyunculara katıldılar. Maglica ayak bileğinden sakatlandı. Gençlerbirliği'nde sarı kart gören Thalisson üçe ulaştı, Traore cezalı duruma düştü. Moukoko ayak bileğinden sakatlanıp Thiam ile değişti. Galatasaray - Alanyaspor maçında Sallai, Aliti ve Maestro 4. sarı kartlarını gördüler. Torreira arka adale sakatlığı yaşayıp oyundan çıktı. Başakşehir - Erzurumspor maçında Umut ve Cardozo cezalı duruma düşerken Eren sınıra geldi. Konyaspor - Eyüpspor maçında Sadia omzundan sakatlandı. Göztepe'de Andre Henrique sakatlığı nedeniyle kadroya alınmazken Amed SF, Bates'in sağlık sorunları nedeniyle bu hafta olmadığını açıkladı. Maçta ise sarı kart gören oyunculardan Akonnor sınıra gelirken, Antunes 17. hafta için cezalı. Kasımpaşa'da Rak-Sakyi sakatlığı, Fenerbahçe'de Semedo ise hastalığı nedeniyle maç kadrosunda yer almadı. Greenwood 27. dakikada sarı kart görerek 17. haftada cezası nedeniyle olamayacak. Konyaspor'da Dompe ve Baniya, Perşembe günü takımla antrenmanın bir bölümünde çalıştı. Salah, tedavisi için İngiltere'ye gitti. NTV Spor'un haberine göre Kocaelispor maçını kaçıracak, yine de son kontrollerin neticesini beklemek lazım.
   </p>
 
-  <h4 style={{ margin: '14px 0 6px 0', fontSize: '1.05em' }}>
+  <h4 style={{ margin: '14px 0 6px 0', fontSize: '15px' }}>
     <strong>Eksik Listesi Fantezi Kadro Planlamasında Nasıl Kullanılır?</strong>
   </h4>
 
@@ -268,7 +269,7 @@ export default function Home() {
     oyuncunun performansı, rakibi ve maç koşulları da değerlendirilmelidir.
   </p>
 
-  <h4 style={{ margin: '14px 0 6px 0', fontSize: '1.05em' }}>
+  <h4 style={{ margin: '14px 0 6px 0', fontSize: '15px' }}>
     Rotasyon Riski ve Maç Takvimi Takibi
   </h4>
 

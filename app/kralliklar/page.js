@@ -1,4 +1,3 @@
-
 'use client';
 import { useState } from 'react';
 import { Navbar, Header, Footer, BAŞLIK_FONTU, ICERIK_FONTU } from '../utils';
@@ -80,7 +79,7 @@ export default function KralliklarSayfasi() {
           borderRadius: '8px',
           border: '1px solid #bbf7d0',
           marginBottom: '20px',
-          fontSize: '13px',
+          fontSize: '14px',
           lineHeight: '1.6',
           color: '#166534',
           fontFamily: ICERIK_FONTU,
@@ -155,7 +154,7 @@ export default function KralliklarSayfasi() {
                       {veri.oyuncu}
                     </div>
                     <div style={{
-                      fontSize: '11px',
+                      fontSize: '12px',
                       color: '#94a3b8',
                       marginTop: '1px'
                     }}>
@@ -167,7 +166,7 @@ export default function KralliklarSayfasi() {
                     textAlign: 'right',
                     fontWeight: '800',
                     color: '#132444',
-                    fontSize: veri.sira <= 3 ? '1.4rem' : '1.1rem',
+                    fontSize: veri.sira <= 3 ? '20px' : '18px',
                     paddingRight: '20px'
                   }}>
                     {veri.istatistik}
@@ -241,7 +240,7 @@ export default function KralliklarSayfasi() {
                       {veri.oyuncu}
                     </div>
                     <div style={{
-                      fontSize: '11px',
+                      fontSize: '12px',
                       color: '#94a3b8',
                       marginTop: '1px'
                     }}>
@@ -253,7 +252,7 @@ export default function KralliklarSayfasi() {
                     textAlign: 'right',
                     fontWeight: '800',
                     color: '#132444',
-                    fontSize: veri.sira <= 3 ? '1.4rem' : '1.1rem',
+                    fontSize: veri.sira <= 3 ? '20px' : '18px',
                     paddingRight: '20px'
                   }}>
                     {veri.istatistik}
@@ -302,6 +301,45 @@ export default function KralliklarSayfasi() {
           </Link>
         </div>
 
+<div
+  style={{
+    marginTop: '16px',
+    padding: '12px 14px',
+    backgroundColor: '#f0fdf4',
+    border: '1px solid #bbf7d0',
+    borderRadius: '10px',
+    fontFamily: ICERIK_FONTU
+  }}
+>
+  <h2
+    style={{
+      fontSize: '15px',
+      fontWeight: 'bold',
+      marginBottom: '8px',
+      color: '#166534'
+    }}
+  >
+    Veri Takip Yöntemi
+  </h2>
+
+  <p
+    style={{
+      fontSize: '14px',
+      lineHeight: '1.6',
+      margin: 0,
+      color: '#374151'
+    }}
+  >
+    FanteFut gol ve asist istatistikleri, Süper Lig karşılaşmalarının
+    izlenmesi ve oyuncuların maç içindeki katkılarının takip edilmesiyle
+    hazırlanır. Kaydedilen veriler farklı istatistik kaynaklarıyla
+    karşılaştırılarak kontrol edilir ve güncel sıralamalar bu doğrultuda
+    oluşturulur. Özellikle asistlerde farklı kaynakların değerlendirme
+    ölçütleri değişebildiğinden, verilerin tutarlı bir yaklaşımla takip
+    edilmesine özen gösterilir.
+  </p>
+</div>
+
         {/* GENEL DEĞERLENDİRME */}
         <div style={{
           marginTop: '24px',
@@ -313,7 +351,7 @@ export default function KralliklarSayfasi() {
           fontFamily: ICERIK_FONTU
         }}>
           <h2 style={{
-            fontSize: '14px',
+            fontSize: '15px',
             fontWeight: 'bold',
             color: '#0f172a',
             margin: '0 0 8px 0'
@@ -321,12 +359,12 @@ export default function KralliklarSayfasi() {
             Gol ve Asist Krallığı Nasıl Değerlendirilir?
           </h2>
           <p style={{
-            fontSize: '12px',
+            fontSize: '14px',
             color: '#475569',
             lineHeight: '1.7',
             margin: 0
           }}>
-            Gol ve asist sıralamaları, oyuncuların sezon boyunca skor üretme performansını karşılaştırmaya yardımcı olur. Ancak fantezi lig kadrosu oluştururken yalnızca toplam gol ve asist sayılarına bakmak yeterli değildir. Oyuncuların son haftalardaki performansları, fikstürleri ve takımlarındaki görevleri de değerlendirilmelidir. Duran top ve penaltı sorumlulukları, oyuncuların skor katkısı potansiyelini anlamaya yardımcı olan diğer göstergelerdir.
+            Gol ve asist sıralamaları, oyuncuların sezon boyunca skor üretme performansını karşılaştırmaya yardımcı olur. Bu haftanın listesinde Orban gol krallığında 16 golle zirvede yer alırken, Sara 7 asistle asist sıralamasının lideri. Ancak fantezi lig kadrosu oluştururken yalnızca toplam gol ve asist sayılarına bakmak yeterli değildir. Oyuncuların son haftalardaki performansları, fikstürleri ve takımlarındaki görevleri de değerlendirilmelidir. Duran top ve penaltı sorumlulukları, oyuncuların skor katkısı potansiyelini anlamaya yardımcı olan diğer göstergelerdir.
           </p>
         </div>
 
@@ -341,7 +379,7 @@ export default function KralliklarSayfasi() {
           fontFamily: ICERIK_FONTU
         }}>
           <h2 style={{
-            fontSize: '14px',
+            fontSize: '15px',
             fontWeight: 'bold',
             color: '#0f172a',
             margin: '0 0 12px 0'
@@ -350,12 +388,12 @@ export default function KralliklarSayfasi() {
           </h2>
 
           <div style={{
-            fontSize: '12px',
+            fontSize: '14px',
             color: '#475569',
             lineHeight: '1.7'
           }}>
             <p style={{ margin: '0 0 12px 0' }}>
-              <strong>16. hafta:</strong> Haftanın açılış maçında duble yapan Orban, Vlahovic'le eşitliği bozdu ve krallıkta zirvenin 16 golle tek sahibi konumunda. Dia Saba ise 7 gol 4 asiste ulaştı. Orkun yaptığı asistle listeye girdi.
+              <strong>16. hafta:</strong> Haftanın açılış maçında iki gol atan Orban, Vlahovic'i geride bırakarak 16 golle krallıkta tek başına zirveye çıktı. Dia Saba ise 7 gol 4 asiste ulaştı. Orkun yaptığı asistle listeye girdi.
             </p>
 
             <p style={{ margin: '0 0 12px 0' }}>

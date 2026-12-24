@@ -1,3 +1,4 @@
+
 'use client';
 import { useState } from 'react';
 import { Navbar, Header, Footer, BAŞLIK_FONTU, ICERIK_FONTU } from '../utils';
@@ -103,7 +104,7 @@ export default function HaftaninYildizlariSayfasi() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          <strong>Veri Güncelleme Notu:</strong> Haftalık ve toplam oyuncu puanları, resmi fantezi lig puanları kesinleştikçe güncellenmektedir. Son güncelleme: 21.12.2026 22:34
+          <strong>Veri Güncelleme Notu:</strong> Haftalık ve toplam oyuncu puanları, resmi fantezi lig puanları kesinleştikçe güncellenmektedir. Son güncelleme: 19.12.2026
         </div>
 
         {/* 🏆 1. SET: GEÇEN HAFTANIN EN İYİLERİ */}
@@ -129,7 +130,7 @@ export default function HaftaninYildizlariSayfasi() {
           color: '#334155',
           fontFamily: ICERIK_FONTU
         }}>
-          16. haftanın en çok puan toplayan üç oyuncusunun ikisi Amed SF'den Dia Saba (14) ve Orban (12) oldu, Vlahovic de bir gol bir asist ile 12 puan aldı. En çok puan kazananlar şu şekilde: Melih, Sousa, Torreira ve Abena 11'er puan alırken, onları Serhat, Ederson, Olaitan, Cerny, Gianniotis, Salih ve Kzyridis 10'ar puanla takip etti. FanteFut önerilerinin aldığı puanlar şöyle: <strong>Orban 12, Kzyridis 10 alırken Bahadır, Archie, Masuaku, Emir ve Coulibaly 8'er puan topladılar. 7 puanlı isimler ise Barış ve Sallai. Onana, Batrakov, Deniz ve Sor 3 puanda kalırken Uğurcan, Pina ve Muleka 2'şer puan aldılar.</strong>
+          16. haftanın en yüksek puanını Dia Saba (14) aldı. Orban ve Vlahovic ise 12'şer puan topladı. Melih, Sousa, Torreira ve Abena 11'er puan alırken, onları Serhat, Ederson, Olaitan, Cerny, Gianniotis, Salih ve Kzyridis 10'ar puanla takip etti. FanteFut önerilerinin aldığı puanlar şöyle: <strong>Orban 12, Kzyridis 10 alırken Bahadır, Archie, Masuaku, Emir ve Coulibaly 8'er puan topladılar. 7 puanlı isimler ise Barış ve Sallai. Onana, Batrakov, Deniz ve Sor 3 puanda kalırken Uğurcan, Pina ve Muleka 2'şer puan aldılar.</strong>
         </div>
 
         {/* 📊 2. SET: TOPLAM OYUNCU PUANLARI */}

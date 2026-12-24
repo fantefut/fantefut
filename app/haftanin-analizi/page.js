@@ -8,13 +8,13 @@ import ScrollToTop from '../ScrollToTop';
 // 📊 OYUNCU ÖNERİLERİ
 const REHBER_DATA = {
   "Kaleci": [
-    { isim: "Onana Ⓚ", takim: "Trabzonspor", fiyat: "5M" },
+    { isim: "Onana", takim: "Trabzonspor", fiyat: "5M" },
     { isim: "Zafer", takim: "Rizespor", fiyat: "4M" },
     { isim: "Okan", takim: "Samsunspor", fiyat: "4.5M" },
     { isim: "Uğurcan", takim: "Galatasaray", fiyat: "5.5M" }
   ],
   "Defans": [
-    { isim: "Tomasson Ⓚ", takim: "Samsunspor", fiyat: "4.5M" },
+    { isim: "Tomasson", takim: "Samsunspor", fiyat: "4.5M" },
     { isim: "Pina", takim: "Trabzonspor", fiyat: "5M" },
     { isim: "Mithat", takim: "Rizespor", fiyat: "4.5M" },
     { isim: "Davinson", takim: "Galatasaray", fiyat: "5.5M" },
@@ -24,20 +24,20 @@ const REHBER_DATA = {
     { isim: "Saba", takim: "Başakşehir", fiyat: "4M" }
   ],
   "Orta Saha": [
-    { isim: "Coulibaly Ⓚ", takim: "Samsunspor", fiyat: "4.5M" },
+    { isim: "Coulibaly", rozet: "Y", takim: "Samsunspor", fiyat: "4.5M" },
     { isim: "Sekongo", takim: "Samsunspor", fiyat: "5.5M" },
     { isim: "Salah", takim: "Trabzonspor", fiyat: "12M" },
     { isim: "Orkun", takim: "Beşiktaş", fiyat: "9M" },
     { isim: "Muçi", takim: "Trabzonspor", fiyat: "8M" },
     { isim: "Kzyridis", takim: "Çorum FK", fiyat: "5.5M" },
-    { isim: "Laci", takim: "Rizespor", fiyat: "6M" },
+    { isim: "Laçi", takim: "Rizespor", fiyat: "6M" },
     { isim: "Barış", takim: "Galatasaray", fiyat: "8.5M" }
   ],
   "Forvet": [
     { isim: "Bayo", takim: "Samsunspor", fiyat: "6.5M" },
-    { isim: "Borrelli Ⓚ", takim: "Rizespor", fiyat: "5M" },
+    { isim: "Borrelli", takim: "Rizespor", fiyat: "5M" },
     { isim: "Dju", takim: "Trabzonspor", fiyat: "9.5M" },
-    { isim: "Osimhen", takim: "Galatasaray", fiyat: "12M" },
+    { isim: "Osimhen", rozet: "K", takim: "Galatasaray", fiyat: "12M" },
     { isim: "Shomurodov", takim: "Başakşehir", fiyat: "7.5M" }
   ]
 };
@@ -57,7 +57,7 @@ const REHBER_ANALIZLERI = {
 const HAFTALIK_DEGERLENDIRMELER = [
   {
     hafta: "17. Hafta",
-    metin: <>Başkanı istifa eden Gaziantep FK karşısında lider Galatasaray, topla oynama yüzdesi yüksek olup bu maçta da Gençlerbirliği'ne karşı oyunu kontrol etmesini beklediğimiz Rizespor ve deplasmanda olmalarına rağmen ligin hücum istatistikleri düşük takımlarıyla karşılaşacak Samsunspor, Trabzonspor ve Başakşehir önde gördüğümüz takımlar. Transfer sezonu dikkatle takip edilmeli, Süper Kupa maçları ve olası rotasyonlar da belirleyici olabilir.</>
+    metin: <>Gaziantep FK'da başkan Memik Yılmaz'ın istifasının ardından olağanüstü seçimli genel kurul kararı alındı. Kulübün açıklamasına göre ilk toplantı 7 Ocak'ta, yeterli çoğunluk sağlanamaması halinde ikinci toplantı 14 Ocak'ta yapılacak. İkinci toplantının Galatasaray maçından bir gün önceye denk gelme ihtimali, bu sürecin takımın hazırlıklarına nasıl yansıyacağı konusunda belirsizlik oluşturuyor. Lider Galatasaray bu karşılaşmada favori olarak öne çıkıyor. Topla oynama yüzdesi yüksek olup bu maçta da Gençlerbirliği'ne karşı oyunu kontrol etmesini beklediğimiz Rizespor ve deplasmanda olmalarına rağmen ligin hücum istatistikleri düşük takımlarıyla karşılaşacak Samsunspor, Trabzonspor ve Başakşehir de önde gördüğümüz takımlar. Transfer sezonu dikkatle takip edilmeli, Süper Kupa maçları ve olası rotasyonlar da belirleyici olabilir.</>
   },
   {
     hafta: "16. Hafta",
@@ -79,19 +79,22 @@ export default function HaftaninAnaliziSayfasi() {
   const renderMevkiTablosu = (mName, liste, emoji, uniqueKey) => (
     <div key={uniqueKey} style={{ marginBottom: '25px' }}>
       <div style={{ boxShadow: '0 1px 2px rgba(0,0,0,0.05)', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
-        <div style={{ backgroundColor: '#f8fafc', padding: '8px 12px', fontWeight: 'bold', color: '#132444', borderBottom: '2px solid #e2e8f0', fontSize: '0.95rem' }}>
+        <div style={{ backgroundColor: '#f8fafc', padding: '8px 12px', fontWeight: 'bold', color: '#132444', borderBottom: '2px solid #e2e8f0', fontSize: '15px' }}>
           {emoji} {mName} Önerileri
         </div>
         <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', fontSize: '12px', backgroundColor: '#ffffff' }}>
           <tbody>
             {liste.map((v, i) => (
               <tr key={i} style={{ borderBottom: '1px solid #f1f5f9' }}>
-                <td style={{ padding: '10px 12px', fontWeight: 'bold', color: '#64748b', width: '25px', textAlign: 'center', fontSize: '13px' }}>{i + 1}</td>
+                <td style={{ padding: '10px 12px', fontWeight: 'bold', color: '#64748b', width: '25px', textAlign: 'center', fontSize: '12px' }}>{i + 1}</td>
                 <td style={{ padding: '10px 12px' }}>
-                  <div style={{ fontWeight: '700', color: '#334155', fontSize: '14px', letterSpacing: '-0.2px' }}>{v.isim}</div>
-                  <div style={{ fontSize: '11px', color: '#94a3b8', marginTop: '1px' }}>{v.takim}</div>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '4px', fontWeight: '700', color: '#334155', fontSize: '14px', letterSpacing: '-0.2px' }}>
+                    {v.isim}
+                    {v.rozet && <span title={v.rozet === "K" ? "Kaptan tercihi" : "Yardımcı kaptan tercihi"} style={{ width: '17px', height: '17px', minWidth: '17px', borderRadius: '50%', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '10px', fontWeight: 'bold', color: '#ffffff', backgroundColor: v.rozet === "K" ? '#D6A62B' : v.rozet === "Y" ? '#64748B' : '#278765' }}>{v.rozet}</span>}
+                  </div>
+                  <div style={{ fontSize: '12px', color: '#94a3b8', marginTop: '1px' }}>{v.takim}</div>
                 </td>
-                <td style={{ padding: '10px 12px', textAlign: 'right', fontWeight: '800', color: '#132444', fontSize: '1.05rem', paddingRight: '20px' }}>{v.fiyat}</td>
+                <td style={{ padding: '10px 12px', textAlign: 'right', fontWeight: '800', color: '#132444', fontSize: '16px', paddingRight: '20px' }}>{v.fiyat}</td>
               </tr>
             ))}
           </tbody>
@@ -105,7 +108,7 @@ export default function HaftaninAnaliziSayfasi() {
           borderRadius: '8px',
           padding: '12px 14px',
           marginTop: '10px',
-          fontSize: '12px',
+          fontSize: '14px',
           color: '#475569',
           lineHeight: '1.6',
           textAlign: 'left'
@@ -137,18 +140,18 @@ export default function HaftaninAnaliziSayfasi() {
           borderRadius: '8px',
           border: '1px solid #bbf7d0',
           marginBottom: '20px',
-          fontSize: '13px',
+          fontSize: '14px',
           lineHeight: '1.5',
           color: '#166534',
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          <strong>Kadro Strateji Notu:</strong> Haftalık oyuncu önerileri, kaptan seçenekleri ve farklı bütçelere uygun alternatifler oyun içi futbolcu fiyatları dikkate alınarak mevkilerine göre sunulmaktadır. Oyuncuların yanındaki Ⓚ işareti, o mevkiden kaptan seçmeyi düşünenler için tavsiye niteliğindedir. Son güncelleme: 19.12.2026 21:55
+          Kadro Strateji Notu: Haftalık oyuncu önerileri; maç eşleşmeleri, takım ve oyuncu performansları ile oyun içi futbolcu fiyatları dikkate alınarak mevkilerine göre sunulmaktadır. Oyuncuların yanındaki K simgesi kaptan tercihini, Y simgesi yardımcı kaptan tercihini, F simgesi ise FF-VİA'nın veri odaklı kaptan tercihini belirtir. Kaptan seçimlerinin gerekçeleri haftalık kaptan tercihleri bölümünde açıklanmaktadır. Son güncelleme: 24.12.2026 22:00
         </div>
 
         {/* GÜNCEL HAFTANIN OYUNCU ÖNERİLERİ */}
         <h2 style={{
-          fontSize: '0.85rem',
+          fontSize: '15px',
           color: '#64748b',
           marginBottom: '12px',
           marginTop: '14px',
@@ -158,13 +161,51 @@ export default function HaftaninAnaliziSayfasi() {
           textAlign: 'left',
           width: '100%'
         }}>
-          Fantezi Lig On Yedinci Hafta Kadronuz İçin Oyuncu Önerileri ve Kaptan Seçimi
+          Fantezi Lig 17. Hafta Oyuncu Önerileri ve Kaptan Tercihleri
         </h2>
 
         {renderMevkiTablosu("Kaleci", onerilenOyuncular["Kaleci"], "🧤", "t_k")}
         {renderMevkiTablosu("Defans", onerilenOyuncular["Defans"], "🛡️", "t_d")}
         {renderMevkiTablosu("Orta Saha", onerilenOyuncular["Orta Saha"], "🎯", "t_o")}
         {renderMevkiTablosu("Forvet", onerilenOyuncular["Forvet"], "⚽", "t_f")}
+
+        {/* HAFTALIK KAPTAN TERCİHLERİ */}
+        <div style={{
+          backgroundColor: '#f8fafc',
+          border: '1px solid #e2e8f0',
+          borderRadius: '8px',
+          padding: '14px',
+          marginTop: '8px',
+          marginBottom: '18px',
+          fontSize: '14px',
+          color: '#475569',
+          lineHeight: '1.6'
+        }}>
+          <h3 style={{ fontSize: '15px', color: '#132444', fontWeight: 'bold', marginTop: 0, marginBottom: '10px' }}>
+            Haftalık Kaptan Tercihleri
+          </h3>
+
+          <div style={{ marginBottom: '12px' }}>
+            <h4 style={{ fontSize: '14px', color: '#132444', fontWeight: 'bold', margin: '0 0 4px 0' }}>
+              Kaptan Tercihi – Victor Osimhen
+            </h4>
+            Gaziantep FK'da maçtan bir gün önce olağanüstü seçimli genel kurulun ikinci toplantısının yapılma ihtimali, takımın hazırlık sürecine ilişkin belirsizlik oluşturuyor. Osimhen ise uzun süren sakatlığının ardından kendini yeniden göstermek isteyebilir. Takımlar arasındaki güç dengelerini ve oyuncunun skor üretme potansiyelini de göz önünde bulundurarak ilk kaptan tercihimiz Victor Osimhen.
+          </div>
+
+          <div style={{ marginBottom: '12px' }}>
+            <h4 style={{ fontSize: '14px', color: '#132444', fontWeight: 'bold', margin: '0 0 4px 0' }}>
+              Yardımcı Kaptan Tercihi – Coulibaly
+            </h4>
+            Büyük bir değişim sürecinden geçen Eyüpspor ile karşılaşacak Samsunspor'un skor katkısı yüksek kanat oyuncusu Coulibaly, yardımcı kaptan tercihimiz. Hücumdaki katkısı ve oyun içi fiyatıyla farklı bütçelere uygun bir alternatif olarak değerlendirilebilir.
+          </div>
+
+          <div>
+            <h4 style={{ fontSize: '14px', color: '#132444', fontWeight: 'bold', margin: '0 0 4px 0' }}>
+              FF-VİA Kaptan Tercihi
+            </h4>
+            FF-VİA'nın haftalık kaptan tercihi değerlendirmesi, Süper Kupa maçlarının ardından bu bölümde yer alacaktır. Beklenen gol (xG), beklenen asist (xA) ve diğer analiz verileri karşılaştırılarak sistemin öne çıkardığı oyuncu, diğer iki kaptan tercihimizle birlikte değerlendirilecektir.
+          </div>
+        </div>
 
         {/* 17. HAFTA DEĞERLENDİRMESİ */}
         <div style={{
@@ -174,11 +215,11 @@ export default function HaftaninAnaliziSayfasi() {
           padding: '14px',
           marginTop: '8px',
           marginBottom: '18px',
-          fontSize: '13px',
+          fontSize: '14px',
           color: '#475569',
           lineHeight: '1.6'
         }}>
-          <h3 style={{ fontSize: '0.95rem', color: '#132444', fontWeight: 'bold', marginTop: 0, marginBottom: '8px' }}>
+          <h3 style={{ fontSize: '15px', color: '#132444', fontWeight: 'bold', marginTop: 0, marginBottom: '8px' }}>
             17. Hafta Değerlendirmesi
           </h3>
           {HAFTALIK_DEGERLENDIRMELER[0].metin}
@@ -197,7 +238,7 @@ export default function HaftaninAnaliziSayfasi() {
           gap: '10px',
           fontFamily: ICERIK_FONTU
         }}>
-          <span style={{ fontSize: '13px', color: '#334155', fontWeight: 500 }}>
+          <span style={{ fontSize: '14px', color: '#334155', fontWeight: 500 }}>
             Tüyolara Göre Kadronu Kur →
           </span>
           <Link href="/kadronu-dene" style={{
@@ -207,7 +248,7 @@ export default function HaftaninAnaliziSayfasi() {
             border: '1px solid #f59e0b',
             borderRadius: '6px',
             textDecoration: 'none',
-            fontSize: '13px',
+            fontSize: '14px',
             fontWeight: 600,
             whiteSpace: 'nowrap'
           }}>
@@ -222,18 +263,18 @@ export default function HaftaninAnaliziSayfasi() {
           borderRadius: '8px',
           padding: '18px',
           color: '#1e293b',
-          fontSize: '13.5px',
+          fontSize: '14px',
           fontWeight: '500',
           lineHeight: '1.65',
           marginTop: '24px',
           marginBottom: '20px'
         }}>
-          <h3 style={{ fontSize: '1.05rem', color: '#132444', fontWeight: 'bold', marginBottom: '12px', marginTop: 0 }}>
+          <h3 style={{ fontSize: '15px', color: '#132444', fontWeight: 'bold', marginBottom: '12px', marginTop: 0 }}>
             Fantezi Lig Tüyo ve Eksik Analiz Rehberi
           </h3>
 
           <p style={{ margin: '0 0 12px 0' }}>
-            Haftalık oyuncu önerilerimizi hazırlarken takımların fikstürünü, iç saha ve deplasman performanslarını, oyuncuların son maçlardaki performanslarını ve sakatlık - ceza durumlarını birlikte değerlendiriyoruz. Yoğun fikstürlerde Avrupa maçlarını ve olası rotasyonları da göz önünde bulunduruyoruz.
+            Haftalık oyuncu önerilerimizi hazırlarken takımların fikstürünü, iç saha ve deplasman performanslarını, oyuncuların son maçlardaki performanslarını ve sakatlık-ceza durumlarını birlikte değerlendiriyoruz. Kaptan tercihlerimizi belirlerken maç eşleşmelerini ve oyuncuların skor katkısı potansiyelini de dikkate alıyoruz. Yoğun fikstürlerde Avrupa maçlarını ve olası rotasyonları göz önünde bulunduruyoruz.
           </p>
 
           <p style={{ margin: '0 0 12px 0' }}>
@@ -241,7 +282,7 @@ export default function HaftaninAnaliziSayfasi() {
           </p>
 
           <p style={{ margin: 0 }}>
-            Kadro tercihinizi kesinleştirmeden önce maç öncesi kadro haberlerini ve son güncellemeleri kontrol etmenizi öneririz.
+            Kaptan seçiminizi ve kadro tercihlerinizi kesinleştirmeden önce maç öncesi kadro haberlerini ve son güncellemeleri kontrol etmenizi öneririz.
           </p>
         </div>
 
@@ -253,11 +294,11 @@ export default function HaftaninAnaliziSayfasi() {
           padding: '16px',
           marginBottom: '24px',
           color: '#475569',
-          fontSize: '13px',
+          fontSize: '14px',
           lineHeight: '1.65'
         }}>
           <h3 style={{
-            fontSize: '1rem',
+            fontSize: '15px',
             color: '#132444',
             fontWeight: 'bold',
             marginTop: 0,
@@ -269,7 +310,7 @@ export default function HaftaninAnaliziSayfasi() {
           {HAFTALIK_DEGERLENDIRMELER.slice(1).map((item) => (
             <div key={item.hafta} style={{ marginBottom: '14px' }}>
               <h4 style={{
-                fontSize: '0.9rem',
+                fontSize: '15px',
                 color: '#334155',
                 fontWeight: 'bold',
                 margin: '0 0 5px 0'

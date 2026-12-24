@@ -1,4 +1,3 @@
-
 'use client';
 import Link from 'next/link';
 import { Navbar, Header, Footer, ICERIK_FONTU } from '../utils';
@@ -26,12 +25,12 @@ export default function IletisimSayfasi() {
           </div>
 
           <div className="bg-slate-50 p-6 rounded-xl border border-slate-200 shadow-2xs">
-            <h2 className="text-xl text-[#132444] font-bold mb-3">✉️ Bize Ulaşın</h2>
-            <p className="text-slate-600 text-[14.5px] leading-relaxed mb-4">
+            <h2 className="text-[15px] text-[#132444] font-bold mb-3">✉️ Bize Ulaşın</h2>
+            <p className="text-slate-600 text-[14px] leading-relaxed mb-4">
               FanteFut hakkındaki görüş, öneri ve geri bildirimlerinizi bizimle paylaşabilirsiniz. Sitede yer alan bilgilerle ilgili düzeltme talepleri, içerik önerileri ve iş birliği konularında aşağıdaki e-posta adresinden bize ulaşabilirsiniz.
             </p>
             <div className="bg-white p-4 rounded-lg border border-slate-100 flex flex-col gap-2">
-              <p className="m-0 text-slate-700 text-[14.5px]">
+              <p className="m-0 text-slate-700 text-[14px]">
                 <strong className="text-slate-900 font-bold">E-posta:</strong> info.fantefut@gmail.com
               </p>
               <p className="m-0 text-slate-500 text-[13px] italic">

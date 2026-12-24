@@ -1,4 +1,4 @@
-// app/kadronu-dene/page.tsx - PARÇA 1
+// app/kadronu-dene/page.tsx
 "use client";
 
 import { useState, useEffect } from 'react';
@@ -63,7 +63,6 @@ export default function KadronuDenePage() {
     if (normalized === "FV") return "Forvet";
     return pos;
   };
-// app/kadronu-dene/page.tsx - PARÇA 2
 
   const filtrelenmisVeSiraliPlayers = (players || [])
     .map(p => ({ ...p, normalizedPos: normalizePosition(p.position) }))
@@ -116,9 +115,6 @@ export default function KadronuDenePage() {
     return myTeam.filter((p) => p.position === pos);
   };
 
-  
-// app/kadronu-dene/page.tsx - PARÇA 3
-
   return (
     <div style={{ padding: '10px', backgroundColor: '#ffffff', minHeight: '100vh', fontFamily: ICERIK_FONTU }}>
       <Header altBaslik="" />
@@ -140,17 +136,17 @@ export default function KadronuDenePage() {
           borderRadius: '8px',
           border: '1px solid #bbf7d0',
           marginBottom: '20px',
-          fontSize: '13px',
+          fontSize: '14px',
           lineHeight: '1.5',
           color: '#166534',
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          <strong>Fantezi Lig Kadro Simülatörü</strong> ile 100 milyon bütçenizi kullanarak kendi 15 kişilik kadronuzu oluşturun. Takım ve pozisyon filtreleriyle futbolcuları inceleyin, oyuncuları kadronuza ekleyip çıkarın ve farklı kadro kombinasyonlarını deneyin. Sakat, cezalı ve kadro dışı oyuncuları kontrol etmeyi unutmayın. Bunun için ana sayfadaki eksik listesini inceleyebilirsiniz, sayfa değiştirince kadronuz silinmez. Takım seçiminde yatay, oyuncu seçiminde dikey kaydırma yapabilirsiniz. Ayrıca yeşil saha içindeki pozisyonlara tıklayarak oyuncu çağırabilirsiniz. <strong>17. haftanın, FanteFut erken değerlendirmelerine göre favori 5 takımı sırasıyla: Galatasaray, Fenerbahçe, Samsunspor, Trabzonspor, Rizespor</strong> Bol şanslar. Son güncelleme: 23.12.2026 23:02
+          100 milyon bütçenizi kullanarak 15 kişilik kendi kadronuzu oluşturabilirsiniz. Takım ve pozisyon filtreleriyle futbolcuları inceleyebilir, oyuncuları kadronuza ekleyip çıkarabilir ve farklı kadro kombinasyonlarını deneyebilirsiniz. Sakat, cezalı ve kadro dışı oyuncuları kontrol etmek için <Link href="/" style={{ color: '#166534', fontWeight: 'bold', textDecoration: 'underline' }}>ana sayfadaki eksik listesini</Link> inceleyebilirsiniz. Sayfa değiştirseniz de kadronuz kaybolmaz. Takım seçiminde yatay, oyuncu seçiminde dikey kaydırma yapabilirsiniz. Yeşil saha içindeki pozisyonlara tıklayarak da ilgili oyuncu listesini açabilirsiniz. <strong>17. hafta için FanteFut'un erken değerlendirmelerine göre öne çıkan 5 takım: Galatasaray, Fenerbahçe, Samsunspor, Trabzonspor ve Rizespor.</strong> Bol şanslar. Son güncelleme: 23.12.2026 23:02
         </div>
 
         {/* FİLTRELEME ALANI */}
-        <div style={{ backgroundColor: '#ffffff', border: '1px solid #e2e8f0', borderRadius: '12px', padding: '16px', marginBottom: '24px', boxShadow: '0 4px 6px -1px rgba(0,0,0,0.05)' }}>
+        <div style={{ backgroundColor: '#ffffff', border: '1px solid #e2e8f0', borderRadius: '12px', padding: '16px', marginBottom: '24px', boxShadow: '0 4px 6px -1px rgba(0, 0, 0, 0.05)' }}>
           {/* Takım Filtre Satırı */}
           <div style={{ marginBottom: '14px' }}>
             <span style={{ fontSize: '11px', fontWeight: '800', color: '#132444', display: 'block', marginBottom: '8px', letterSpacing: '0.5px' }}>TAKIM SEÇİMİ</span>
@@ -217,19 +213,19 @@ export default function KadronuDenePage() {
               flexDirection: 'column'
             }}
           >
-           {/* ÜST BAŞLIK ALANI */}
+            {/* ÜST BAŞLIK ALANI */}
             <div style={{ backgroundColor: '#0b1a30', color: '#ffffff', padding: '12px 16px', fontWeight: 'bold', display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '2px' }}>
               <span style={{ fontSize: '14px' }}>Kadro 2-5-5-3</span>
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', width: '100%', marginTop: '2px' }}>
-                <span style={{ fontSize: '13px', fontWeight: 'bold', color: '#38bdf8' }}>Kalan Bütçe: {budget}M</span> 
-                
+                <span style={{ fontSize: '13px', fontWeight: 'bold', color: '#38bdf8' }}>Kalan Bütçe: {budget}M</span>
+
                 {/* Tümünü Kaldır Butonu */}
-                <button 
+                <button
                   onClick={() => {
-                    if(window.confirm("Tüm kadroyu temizlemek istediğinize emin misiniz?")) {
+                    if (window.confirm("Tüm kadroyu temizlemek istediğinize emin misiniz?")) {
                       setMyTeam([]);
                     }
-                  }} 
+                  }}
                   style={{
                     backgroundColor: '#ef4444',
                     color: '#ffffff',
@@ -246,33 +242,31 @@ export default function KadronuDenePage() {
               </div>
             </div>
 
-            
             {/* YEŞİL SAHA ALANI (380px SABİT BOYUT) */}
-           <div style={{
-  background: 'linear-gradient(to bottom, #15803d, #166534)',
-  padding: '16px 8px',
-  display: 'flex',
-  flexDirection: 'column', /* Sahanın yönünü dikey yaptık, elemanlar aşağıdan yukarı dizilecek */
-  overflowY: 'hidden', /* overflowX yerine dikey taşmaları önlemek için Y yaptık */
-  gap: '12px', /* Satırların arasındaki boşluk */
-  position: 'relative',
-  height: '380px',
-  justifyContent: 'space-between',
-  flexGrow: 1
-}}>
-              
-                                        {/* 1. Satır: Forvet Satırı (FV) */}
+            <div style={{
+              background: 'linear-gradient(to bottom, #15803d, #166534)',
+              padding: '16px 8px',
+              display: 'flex',
+              flexDirection: 'column',
+              overflowY: 'hidden',
+              gap: '12px',
+              position: 'relative',
+              height: '380px',
+              justifyContent: 'space-between',
+              flexGrow: 1
+            }}>
+
+              {/* 1. Satır: Forvet Satırı (FV) */}
               <div style={{ display: 'flex', flexDirection: 'row', justifyContent: 'center', gap: '6px', width: '100%' }}>
                 {getPlayersByPosition("FV").map((p) => (
                   <div key={p.id} style={{ textAlign: 'center', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '4px', flex: '1', maxWidth: '60px' }}>
-                    {/* Açık pembe arka plan üzerine koyu mor yazı rengi uygulandı */}
                     <div style={{ backgroundColor: '#fce7f3', color: '#9d174d', fontSize: '9px', fontWeight: 'bold', padding: '4px 4px', borderRadius: '4px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', width: '100%' }}>{p.name}</div>
                     <div style={{ color: '#fef08a', fontSize: '9px', fontWeight: 'bold', margin: '1px 0' }}>{p.price}M</div>
                     <button onClick={() => removePlayer(p)} style={{ backgroundColor: '#374151', color: '#ffffff', border: 'none', fontSize: '8px', padding: '3px 4px', borderRadius: '3px', cursor: 'pointer', fontWeight: 'bold', width: '100%' }}>Kaldır</button>
                   </div>
                 ))}
                 {Array.from({ length: 3 - getPlayersByPosition("FV").length }).map((_, i) => (
-                  <div key={i} onClick={() => setSeciliPozisyon("FV")} style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'rgba(255,255,255,0.6)', fontSize: '11px', fontWeight: 'bold', cursor: 'pointer', border: '1px dashed rgba(255,255,255,0.4)', borderRadius: '4px', flex: '1', maxWidth: '60px', height: '55px' }}>
+                  <div key={i} onClick={() => setSeciliPozisyon("FV")} style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'rgba(255, 255, 255, 0.6)', fontSize: '11px', fontWeight: 'bold', cursor: 'pointer', border: '1px dashed rgba(255, 255, 255, 0.4)', borderRadius: '4px', flex: '1', maxWidth: '60px', height: '55px' }}>
                     <span>FV</span>
                   </div>
                 ))}
@@ -288,7 +282,7 @@ export default function KadronuDenePage() {
                   </div>
                 ))}
                 {Array.from({ length: 5 - getPlayersByPosition("OS").length }).map((_, i) => (
-                  <div key={i} onClick={() => setSeciliPozisyon("OS")} style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'rgba(255,255,255,0.6)', fontSize: '11px', fontWeight: 'bold', cursor: 'pointer', border: '1px dashed rgba(255,255,255,0.3)', borderRadius: '4px', flex: '1', maxWidth: '60px', height: '55px' }}>
+                  <div key={i} onClick={() => setSeciliPozisyon("OS")} style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'rgba(255, 255, 255, 0.6)', fontSize: '11px', fontWeight: 'bold', cursor: 'pointer', border: '1px dashed rgba(255, 255, 255, 0.3)', borderRadius: '4px', flex: '1', maxWidth: '60px', height: '55px' }}>
                     <span>OS</span>
                   </div>
                 ))}
@@ -304,7 +298,7 @@ export default function KadronuDenePage() {
                   </div>
                 ))}
                 {Array.from({ length: 5 - getPlayersByPosition("DF").length }).map((_, i) => (
-                  <div key={i} onClick={() => setSeciliPozisyon("DF")} style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'rgba(255,255,255,0.6)', fontSize: '11px', fontWeight: 'bold', cursor: 'pointer', border: '1px dashed rgba(255,255,255,0.3)', borderRadius: '4px', flex: '1', maxWidth: '60px', height: '55px' }}>
+                  <div key={i} onClick={() => setSeciliPozisyon("DF")} style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'rgba(255, 255, 255, 0.6)', fontSize: '11px', fontWeight: 'bold', cursor: 'pointer', border: '1px dashed rgba(255, 255, 255, 0.3)', borderRadius: '4px', flex: '1', maxWidth: '60px', height: '55px' }}>
                     <span>DF</span>
                   </div>
                 ))}
@@ -320,27 +314,23 @@ export default function KadronuDenePage() {
                   </div>
                 ))}
                 {Array.from({ length: 2 - getPlayersByPosition("KL").length }).map((_, i) => (
-                  <div key={i} onClick={() => setSeciliPozisyon("KL")} style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'rgba(255,255,255,0.6)', fontSize: '11px', fontWeight: 'bold', cursor: 'pointer', border: '1px dashed rgba(255,255,255,0.3)', borderRadius: '4px', flex: '1', maxWidth: '60px', height: '55px' }}>
+                  <div key={i} onClick={() => setSeciliPozisyon("KL")} style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'rgba(255, 255, 255, 0.6)', fontSize: '11px', fontWeight: 'bold', cursor: 'pointer', border: '1px dashed rgba(255, 255, 255, 0.3)', borderRadius: '4px', flex: '1', maxWidth: '60px', height: '55px' }}>
                     <span>KL</span>
                   </div>
                 ))}
               </div>
-
-
-
-
             </div>
           </div>
 
           {/* SAĞ TARAF: DARALTILMIŞ OYUNCU HAVUZU (%30) */}
-          <div 
-            style={{ 
-              width: '30%', 
-              backgroundColor: '#ffffff', 
-              border: '1px solid #e2e8f0', 
-              borderRadius: '12px', 
-              overflow: 'hidden', 
-              boxShadow: '0 4px 6px -1px rgba(0,0,0,0.05)',
+          <div
+            style={{
+              width: '30%',
+              backgroundColor: '#ffffff',
+              border: '1px solid #e2e8f0',
+              borderRadius: '12px',
+              overflow: 'hidden',
+              boxShadow: '0 4px 6px -1px rgba(0, 0, 0, 0.05)',
               display: 'flex',
               flexDirection: 'column'
             }}
@@ -359,19 +349,15 @@ export default function KadronuDenePage() {
                     return (
                       <tr key={player.id} style={{ borderBottom: '1px solid #f1f5f9', backgroundColor: isAdded ? '#f8fafc' : '#ffffff', transition: 'all 0.2s ease' }}>
                         <td style={{ padding: '8px 6px', display: 'flex', flexDirection: 'column', gap: '4px' }}>
-                          
-                          {/* Üstte Oyuncu İsmi */}
                           <div style={{ fontWeight: '700', color: '#1e293b', fontSize: '12px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                             {player.name}
                           </div>
-                          
-                          {/* Altında Takım - Pozisyon - Fiyat */}
+
                           <div style={{ fontSize: '10px', color: '#64748b', display: 'flex', flexDirection: 'column', gap: '1px' }}>
                             <span>{player.team} - <span style={{ color: '#b45309', fontWeight: '700' }}>{player.position}</span></span>
                             <span style={{ color: '#166534', fontWeight: '800', fontSize: '10px', marginTop: '1px' }}>{player.price}M</span>
                           </div>
-                          
-                          {/* En Altta Yarı Genişlikte Sol Altta Konumlanan Ekle Butonu */}
+
                           <div style={{ display: 'flex', justifyContent: 'flex-start', width: '100%' }}>
                             <button
                               onClick={() => addPlayer(player)}
@@ -385,7 +371,7 @@ export default function KadronuDenePage() {
                                 fontSize: '10px',
                                 fontWeight: 'bold',
                                 cursor: isAdded ? 'not-allowed' : 'pointer',
-                                width: '50%', // Genişlik yarıya indirildi
+                                width: '50%',
                                 textAlign: 'center',
                                 transition: 'all 0.2s ease',
                                 marginTop: '2px'
@@ -394,7 +380,6 @@ export default function KadronuDenePage() {
                               {isAdded ? "Eklendi" : "Ekle"}
                             </button>
                           </div>
-
                         </td>
                       </tr>
                     );
@@ -403,8 +388,7 @@ export default function KadronuDenePage() {
               </table>
             </div>
           </div>
-
-        </div> {/* ANA PANEL KAPANIŞI */}
+        </div>
 
         {/* FF-VİA VE BLOG YÖNLENDİRME */}
         <div style={{
@@ -415,14 +399,22 @@ export default function KadronuDenePage() {
           marginBottom: '20px',
           fontFamily: ICERIK_FONTU
         }}>
-          <h3 style={{ fontSize: '0.95rem', color: '#132444', fontWeight: 'bold', margin: '0 0 8px 0' }}>
-            FF-VİA'nın Hafta Öncesi xG & xA Tahminleri
+          <h3 style={{ fontSize: '15px', color: '#132444', fontWeight: 'bold', margin: '0 0 8px 0' }}>
+            FF-VİA'nın Hafta Öncesi xG ve xA Tahminleri
           </h3>
-          <p style={{ fontSize: '0.85rem', color: '#475569', margin: '0 0 14px 0', lineHeight: '1.6' }}>
-            (Süper Kupa maçlarından sonra 17. hafta için eklenecektir.) FF-VİA (FanteFut Veri ve İstatistik Analiz Sistemi) kapsamında hazırlanan haftalık beklenen gol (xG) ve beklenen asist (xA) beklentileri bu bölümde paylaşılacaktır. Haftanın öne çıkan oyuncularını buradan inceleyebilir, 30 oyuncunun tamamına ulaşmak için blog yazımızdaki beklentiler listesine göz atabilirsiniz. Bu değerler oyuncuların gol ve asist üretme olasılıklarına ilişkin istatistiksel göstergelerdir; kesin sonuçları ifade etmez. <strong>17. hafta fikstürü: GFK-GS, ÇRS-GB, ÇRM-KNY, FB-AMD, ALY-BFK, GÖZ-BJK, ERZ-TS, KS-KSP, EYP-SAM</strong>
+          <p style={{ fontSize: '14px', color: '#475569', margin: '0 0 14px 0', lineHeight: '1.6' }}>
+            (Süper Kupa maçlarından sonra 17. hafta için eklenecektir.) FF-VİA (FanteFut Veri ve İstatistik Analiz Sistemi) kapsamında, futbolcuların önümüzdeki haftaki karşılaşmalarında gol ve asist üretme potansiyellerine yönelik beklenen gol (xG) ve beklenen asist (xA) tahminleri paylaşılacaktır. Haftanın öne çıkan oyuncularını bu bölümden inceleyebilir, 30 oyuncunun tamamına ulaşmak için blog yazımızdaki tahmin listesine göz atabilirsiniz. Bu değerler istatistiksel tahminlerdir; oyuncuların kesin olarak gol veya asist yapacağını göstermez.
           </p>
 
-          {/* BLOG YÖNLENDİRME ÇUBUĞU (Sitenin Mevcut Stiliyle Birebir Uyumlu) */}
+          <p style={{ fontSize: '14px', color: '#475569', margin: '0 0 12px 0', lineHeight: '1.6' }}>
+            <strong>17. hafta fikstürü:</strong> GFK-GS, ÇRS-GB, ÇRM-KNY, FB-AMD, ALY-BFK, GÖZ-BJK, ERZ-TS, KS-KSP, EYP-SAM.
+          </p>
+
+          <p style={{ fontSize: '13px', color: '#64748b', margin: '0 0 12px 0', lineHeight: '1.6' }}>
+            <strong>Takım kısaltmaları:</strong> ALY: Alanyaspor, AMD: Amed SF, BFK: Başakşehir, BJK: Beşiktaş, ÇRM: Çorum FK, ÇRS: Rizespor, EYP: Eyüpspor, ERZ: Erzurumspor FK, FB: Fenerbahçe, GB: Gençlerbirliği, GFK: Gaziantep FK, GS: Galatasaray, GÖZ: Göztepe, KNY: Konyaspor, KS: Kocaelispor, KSP: Kasımpaşa, SAM: Samsunspor, TS: Trabzonspor.
+          </p>
+
+          {/* BLOG VE FİKSTÜR YÖNLENDİRMELERİ */}
           <div style={{
             padding: '10px 14px',
             backgroundColor: '#ffffff',
@@ -431,60 +423,78 @@ export default function KadronuDenePage() {
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'space-between',
+            flexWrap: 'wrap',
             gap: '10px'
           }}>
-            <span style={{ fontSize: '13px', color: '#334155', fontWeight: 500 }}>
-              30 oyuncunun tamamını görmek için →
+            <span style={{ fontSize: '14px', color: '#334155', fontWeight: 500 }}>
+              Haftalık oyuncu tahminlerini ve karşılaşmaları inceleyin.
             </span>
-            <Link
-              href="/blog"
-              style={{
-                padding: '6px 14px',
-                backgroundColor: '#fffbeb',
-                color: '#b45309',
-                border: '1px solid #f59e0b',
-                borderRadius: '6px',
-                textDecoration: 'none',
-                fontSize: '13px',
-                fontWeight: 600,
-                whiteSpace: 'nowrap'
-              }}
-            >
-              Beklentiler Tam Liste
-            </Link>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
+              <Link
+                href="/blog"
+                style={{
+                  padding: '6px 14px',
+                  backgroundColor: '#fffbeb',
+                  color: '#b45309',
+                  border: '1px solid #f59e0b',
+                  borderRadius: '6px',
+                  textDecoration: 'none',
+                  fontSize: '13px',
+                  fontWeight: 600,
+                  whiteSpace: 'nowrap'
+                }}
+              >
+                Beklentiler Tam Liste
+              </Link>
+              <Link
+                href="/fikstur-ilk-yari"
+                style={{
+                  padding: '6px 14px',
+                  backgroundColor: '#eff6ff',
+                  color: '#1e3a8a',
+                  border: '1px solid #bfdbfe',
+                  borderRadius: '6px',
+                  textDecoration: 'none',
+                  fontSize: '13px',
+                  fontWeight: 600,
+                  whiteSpace: 'nowrap'
+                }}
+              >
+                Haftanın Fikstürü
+              </Link>
+            </div>
           </div>
         </div>
 
-
-{/* FF-VİA TANITIMI */}
-<div style={{
-  padding: '14px 16px',
-  backgroundColor: '#f0fdf4',
-  borderRadius: '10px',
-  border: '1px solid #bbf7d0',
-  marginBottom: '20px',
-  fontSize: '0.85rem',
-  lineHeight: '1.6',
-  color: '#166534',
-  fontFamily: ICERIK_FONTU
-}}>
-  <strong>FF-VİA ile Veri ve İstatistik Analizi</strong>
-  <p style={{ margin: '6px 0 10px 0' }}>
-    FanteFut Veri ve İstatistik Analiz Sistemi (FF-VİA), futbolcuların performanslarını ve haftalık istatistiklerini değerlendirmeye yönelik analiz çalışmalarını kapsar. Kadro oluştururken oyuncu tercihlerinizi bu değerlendirmelerle birlikte ele alabilirsiniz.
-  </p>
-  <Link
-    href="/site-hakkinda"
-    style={{
-      color: '#166534',
-      fontWeight: 'bold',
-      textDecoration: 'underline'
-    }}
-  >
-    FF-VİA analiz yöntemi ve veri kaynakları hakkında bilgi alın →
-  </Link>
-</div>
-
-
+        {/* FF-VİA TANITIMI */}
+        <div style={{
+          padding: '14px 16px',
+          backgroundColor: '#f0fdf4',
+          borderRadius: '10px',
+          border: '1px solid #bbf7d0',
+          marginBottom: '20px',
+          fontSize: '14px',
+          lineHeight: '1.6',
+          color: '#166534',
+          fontFamily: ICERIK_FONTU
+        }}>
+          <strong style={{ display: 'block', fontSize: '15px', marginBottom: '6px' }}>
+            FF-VİA ile Veri ve İstatistik Analizi
+          </strong>
+          <p style={{ margin: '0 0 10px 0' }}>
+            FanteFut Veri ve İstatistik Analiz Sistemi (FF-VİA), futbolcuların performanslarını ve haftalık istatistiklerini değerlendirmeye yönelik analiz çalışmalarını kapsar. Kadro oluştururken oyuncu tercihlerinizi bu değerlendirmelerle birlikte ele alabilirsiniz.
+          </p>
+          <Link
+            href="/site-hakkinda"
+            style={{
+              color: '#166534',
+              fontWeight: 'bold',
+              textDecoration: 'underline'
+            }}
+          >
+            FF-VİA analiz yöntemi ve veri kaynakları hakkında bilgi alın →
+          </Link>
+        </div>
 
         {/* REHBER VE SEO METNİ BLOKU */}
         <div style={{
@@ -493,12 +503,12 @@ export default function KadronuDenePage() {
           borderRadius: '12px',
           border: '1px solid #e2e8f0',
           marginBottom: '24px',
-          fontSize: '0.85rem',
+          fontSize: '14px',
           lineHeight: '1.6',
           color: '#475569',
           fontFamily: ICERIK_FONTU
         }}>
-          <h3 style={{ fontSize: '0.95rem', color: '#132444', fontWeight: 'bold', margin: '0 0 8px 0' }}>
+          <h3 style={{ fontSize: '15px', color: '#132444', fontWeight: 'bold', margin: '0 0 8px 0' }}>
             Kadro Kurma ve Bütçe Planlaması
           </h3>
           <p style={{ margin: 0 }}>

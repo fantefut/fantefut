@@ -1,4 +1,3 @@
-
 'use client';
 import { useState } from 'react';
 import Link from 'next/link';
@@ -14,7 +13,7 @@ const TAKIM_ISTATISTIK_DATA = {
     { takim: "Trabzonspor", deger: "3,56", ekBilgi: "3" }
   ],
 
-  "Rakiplere Verilen Penaltısız Gol / 90": [
+  "Rakiplerden Yenilen Penaltısız Gol / 90": [
     { takim: "Kocaelispor", deger: "0,56", ekBilgi: "5" },
     { takim: "Trabzonspor", deger: "0,62", ekBilgi: "3" },
     { takim: "Fenerbahçe", deger: "0,81", ekBilgi: "6" },
@@ -77,7 +76,7 @@ export default function TakimlarIstatistikSayfasi() {
                 color: '#64748b',
                 width: '25px',
                 textAlign: 'center',
-                fontSize: '13px'
+                fontSize: '12px'
               }}>
                 {i + 1}
               </td>
@@ -124,7 +123,7 @@ export default function TakimlarIstatistikSayfasi() {
         padding: '10px 12px',
         backgroundColor: '#f8fafc',
         borderTop: '1px solid #e2e8f0',
-        fontSize: '11px',
+        fontSize: '14px',
         lineHeight: '1.5',
         color: '#475569',
         fontFamily: 'Verdana, sans-serif'
@@ -172,13 +171,13 @@ export default function TakimlarIstatistikSayfasi() {
           borderRadius: '8px',
           border: '1px solid #bbf7d0',
           marginBottom: '16px',
-          fontSize: '13px',
+          fontSize: '14px',
           lineHeight: '1.6',
           color: '#166534',
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Fantezi ligde başarılı kadro kurmak için yalnızca oyuncuların bireysel performanslarına değil, takımların genel oyun yapısına da bakmak gerekir. Bir takımın hücum üretkenliği, rakiplerine verdiği gol fırsatları ve topa sahip olma oranı; o takımda forma giyen oyuncuların haftalık performans beklentisini değerlendirmeye yardımcı olabilir. Bu sayfada Süper Lig takımlarının farklı istatistiklerini bir araya getirerek kadro tercihlerinde kullanabileceğiniz verileri sunuyoruz. Her istatistiğin farklı bir anlamı vardır; bu nedenle tabloları oyuncuların form durumu, rakip analizi ve maçın oynanacağı saha ile birlikte değerlendirmenizi öneriyoruz. Tablolardaki lig sırası, takımların Süper Lig puan durumundaki yerini; KG tablosundaki 'dep' ve 'ev' ifadeleri ise sıradaki maçın oynanacağı yeri gösterir. Oyuncu bazlı veriler için Oyuncu İstatistikleri sayfasını da inceleyebilirsiniz. <strong>Son güncelleme: 23.12.2026</strong>
+          Fantezi ligde başarılı kadro kurmak için yalnızca oyuncuların bireysel performanslarına değil, takımların genel oyun yapısına da bakmak gerekir. Bir takımın hücum üretkenliği, rakiplerine verdiği gol fırsatları ve topa sahip olma oranı; o takımda forma giyen oyuncuların haftalık performans beklentisini değerlendirmeye yardımcı olabilir. Bu sayfada Süper Lig takımlarının ligdeki farklı istatistiklerini bir araya getirerek kadro tercihlerinde kullanabileceğiniz verileri sunuyoruz. Her istatistiğin farklı bir anlamı vardır; bu nedenle tabloları oyuncuların form durumu, rakip analizi ve maçın oynanacağı saha ile birlikte değerlendirmenizi öneriyoruz. Tablolardaki lig sırası, takımların Süper Lig puan durumundaki yerini; KG tablosundaki 'dep' ve 'ev' ifadeleri ise sıradaki maçın oynanacağı yeri gösterir. Oyuncu bazlı veriler için Oyuncu İstatistikleri sayfasını da inceleyebilirsiniz. <strong>Son güncelleme: 23.12.2026</strong>
         </div>
 
         {/* SAYFA GEÇİŞ DÜĞMELERİ */}
@@ -234,7 +233,7 @@ export default function TakimlarIstatistikSayfasi() {
           "🧱",
           "ist-takim-opponent-g-pk",
           "Lig sırası",
-          "Takımların rakiplerine penaltı golleri hariç kaç gol attırdığını 90 dakika başına gösterir. Değerin düşük olması, ilgili takımın rakiplerine daha az penaltısız gol fırsatını gole çevirme imkanı tanıdığını gösterir. Fantezi ligde bu veriden yararlanarak kaleci ve savunma oyuncusu seçimlerinde gol yememe ihtimali daha yüksek olabilecek takımları değerlendirebilirsiniz. Bununla birlikte rakibin hücum gücü, maçın iç sahada veya deplasmanda oynanması ve savunma oyuncularının bireysel performansı da önemlidir. İlk beşin ardından Galatasaray ve Beşiktaş, 1,13 değeriyle bu istatistik sıralamasında 6. ve 7. sırayı paylaşıyor."
+          "Takımların rakiplerinden penaltı golleri hariç 90 dakika başına kaç gol yediğini gösterir. Değerin düşük olması, takımın bu alandaki savunma performansının daha iyi olduğunu ifade eder. Fantezi ligde bu veriden yararlanarak kaleci ve savunma oyuncusu seçimlerinde gol yememe ihtimali daha yüksek olabilecek takımları değerlendirebilirsiniz. Bununla birlikte rakibin hücum gücü, maçın iç sahada veya deplasmanda oynanması ve savunma oyuncularının bireysel performansı da önemlidir. İlk beşin ardından Galatasaray ve Beşiktaş, 1,13 değeriyle bu istatistik sıralamasında 6. ve 7. sırayı paylaşıyor."
         )}
 
         {/* 3. TOPLA OYNAMA */}
@@ -244,7 +243,7 @@ export default function TakimlarIstatistikSayfasi() {
           "👟",
           "ist-toplaoynama",
           "Lig sırası",
-          "Takımların maç başına ortalama topa sahip olma yüzdesini gösterir. Yüksek topa sahip olma oranı, takımın oyunu kontrol etme ve hücum bölgesinde daha fazla süre geçirmesi hakkında fikir verebilir. Fantezi ligde bu veri; özellikle hücum oyuncularının maç içinde daha fazla pozisyona dahil olma ihtimalini değerlendirirken yardımcı olabilir. Ancak topa sahip olmak doğrudan gol veya asist anlamına gelmez. Bu nedenle veriyi hücum üretkenliği, oyuncuların formu ve rakibin oyun anlayışıyla birlikte yorumlamak gerekir. İlk beşin ardından Çorum FK %51,6 ile bu istatistik sıralamasında 6., Rizespor ise %51,2 ile 7. sırada yer alıyor."
+          "Takımların maç başına ortalama topa sahip olma yüzdesini gösterir. Yüksek topa sahip olma oranı, takımın oyunu kontrol etme ve topu daha fazla ayağında tutma anlayışını gösterir. Fantezi ligde bu veri; özellikle hücum oyuncularının maç içinde daha fazla pozisyona dahil olma ihtimalini değerlendirirken yardımcı olabilir. Ancak topa sahip olmak doğrudan gol veya asist anlamına gelmez. Bu nedenle veriyi hücum üretkenliği, oyuncuların formu ve rakibin oyun anlayışıyla birlikte yorumlamak gerekir. İlk beşin ardından Çorum FK %51,6 ile bu istatistik sıralamasında 6., Rizespor ise %51,2 ile 7. sırada yer alıyor."
         )}
 
         {/* 4. KARŞILIKLI GOL */}
