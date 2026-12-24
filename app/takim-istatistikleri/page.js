@@ -228,8 +228,8 @@ export default function TakimlarIstatistikSayfasi() {
 
         {/* 2. SAVUNMA PERFORMANSI */}
         {renderTablo(
-          "Rakiplere Verilen Penaltısız Gol / 90 Dakika",
-          istatistikler["Rakiplere Verilen Penaltısız Gol / 90"],
+          "Rakiplerinden Yenilen Penaltısız Gol / 90 Dakika",
+          istatistikler["Rakiplerinden Yenilen Penaltısız Gol / 90"],
           "🧱",
           "ist-takim-opponent-g-pk",
           "Lig sırası",
