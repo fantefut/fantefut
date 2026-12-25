@@ -146,7 +146,7 @@ export default function HaftaninAnaliziSayfasi() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Kadro Strateji Notu: Haftalık oyuncu önerileri; maç eşleşmeleri, takım ve oyuncu performansları ile oyun içi futbolcu fiyatları dikkate alınarak mevkilerine göre sunulmaktadır. Oyuncuların yanındaki rozet: "K" simgesi kaptan tercihini, rozet: "Y" simgesi yardımcı kaptan tercihini, rozet: "F" simgesi ise FF-VİA'nın veri odaklı kaptan tercihini belirtir. Kaptan seçimlerinin gerekçeleri haftalık kaptan tercihleri bölümünde açıklanmaktadır. Son güncelleme: 24.12.2026 22:00
+          Kadro Strateji Notu: Haftalık oyuncu önerileri; maç eşleşmeleri, takım ve oyuncu performansları ile oyun içi futbolcu fiyatları dikkate alınarak mevkilerine göre sunulmaktadır. Oyuncuların yanındaki K simgesi kaptan tercihini, Y simgesi yardımcı kaptan tercihini, F simgesi ise FF-VİA'nın veri odaklı kaptan tercihini belirtir. Kaptan seçimlerinin gerekçeleri haftalık kaptan tercihleri bölümünde açıklanmaktadır. Son güncelleme: 24.12.2026 22:00
         </div>
 
         {/* GÜNCEL HAFTANIN OYUNCU ÖNERİLERİ */}
@@ -187,21 +187,21 @@ export default function HaftaninAnaliziSayfasi() {
 
           <div style={{ marginBottom: '12px' }}>
             <h4 style={{ fontSize: '14px', color: '#132444', fontWeight: 'bold', margin: '0 0 4px 0' }}>
-              rozet: "K" Kaptan Tercihi – Victor Osimhen
+              Kaptan Tercihi – Victor Osimhen
             </h4>
             Gaziantep FK'da maçtan bir gün önce olağanüstü seçimli genel kurulun ikinci toplantısının yapılma ihtimali, takımın hazırlık sürecine ilişkin belirsizlik oluşturuyor. Osimhen ise uzun süren sakatlığının ardından kendini yeniden göstermek isteyebilir. Takımlar arasındaki güç dengelerini ve oyuncunun skor üretme potansiyelini de göz önünde bulundurarak ilk kaptan tercihimiz Victor Osimhen.
           </div>
 
           <div style={{ marginBottom: '12px' }}>
             <h4 style={{ fontSize: '14px', color: '#132444', fontWeight: 'bold', margin: '0 0 4px 0' }}>
-              rozet: "Y" Yardımcı Kaptan Tercihi – Coulibaly
+              Yardımcı Kaptan Tercihi – Coulibaly
             </h4>
             Büyük bir değişim sürecinden geçen Eyüpspor ile karşılaşacak Samsunspor'un skor katkısı yüksek kanat oyuncusu Coulibaly, yardımcı kaptan tercihimiz. Hücumdaki katkısı ve oyun içi fiyatıyla farklı bütçelere uygun bir alternatif olarak değerlendirilebilir.
           </div>
 
           <div>
             <h4 style={{ fontSize: '14px', color: '#132444', fontWeight: 'bold', margin: '0 0 4px 0' }}>
-              rozet: "F" FF-VİA Kaptan Tercihi
+              FF-VİA Kaptan Tercihi
             </h4>
             FF-VİA'nın haftalık kaptan tercihi değerlendirmesi, kupa maçlarının ardından bu bölümde yer alacaktır. Beklenen gol (xG), beklenen asist (xA) ve diğer analiz verileri karşılaştırılarak sistemin öne çıkardığı oyuncu, diğer iki kaptan tercihimizle birlikte değerlendirilecektir.
           </div>
