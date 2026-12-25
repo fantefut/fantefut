@@ -403,7 +403,7 @@ export default function KadronuDenePage() {
             FF-VİA'nın Hafta Öncesi xG ve xA Tahminleri
           </h3>
           <p style={{ fontSize: '14px', color: '#475569', margin: '0 0 14px 0', lineHeight: '1.6' }}>
-            (Süper Kupa maçlarından sonra 17. hafta için eklenecektir.) FF-VİA (FanteFut Veri ve İstatistik Analiz Sistemi) kapsamında, futbolcuların önümüzdeki haftaki karşılaşmalarında gol ve asist üretme potansiyellerine yönelik beklenen gol (xG) ve beklenen asist (xA) tahminleri paylaşılacaktır. Haftanın öne çıkan oyuncularını bu bölümden inceleyebilir, 30 oyuncunun tamamına ulaşmak için blog yazımızdaki tahmin listesine göz atabilirsiniz. Bu değerler istatistiksel tahminlerdir; oyuncuların kesin olarak gol veya asist yapacağını göstermez.
+            (Kupa maçlarından sonra 17. hafta için eklenecektir.) FF-VİA (FanteFut Veri ve İstatistik Analiz Sistemi) kapsamında, futbolcuların önümüzdeki hafta karşılaşmalarında gol ve asist üretme potansiyellerine yönelik beklenen gol (xG) ve beklenen asist (xA) tahminleri paylaşılacaktır. Haftanın öne çıkan oyuncularını bu bölümden inceleyebilir, 30 oyuncunun tamamına ulaşmak için blog yazımızdaki tahmin listesine göz atabilirsiniz. Bu değerler istatistiksel tahminlerdir; oyuncuların kesin olarak gol veya asist yapacağını göstermez.
           </p>
 
           <p style={{ fontSize: '14px', color: '#475569', margin: '0 0 12px 0', lineHeight: '1.6' }}>
@@ -444,7 +444,7 @@ export default function KadronuDenePage() {
                   whiteSpace: 'nowrap'
                 }}
               >
-                Beklentiler Tam Liste
+                Tahminlerin Tümü
               </Link>
               <Link
                 href="/fikstur-ilk-yari"
@@ -460,7 +460,7 @@ export default function KadronuDenePage() {
                   whiteSpace: 'nowrap'
                 }}
               >
-                Haftanın Fikstürü
+                Fikstür
               </Link>
             </div>
           </div>

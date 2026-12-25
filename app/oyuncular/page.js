@@ -16,11 +16,11 @@ const OYUNCU_DATA = {
   ],
 
   "Yenilen Gol / 90": [
-    { oyuncu: "Emre", takim: "Eyüpspor", deger: "2,59" },
-    { oyuncu: "Okan", takim: "Samsunspor", deger: "2,10" },
-    { oyuncu: "Felipe", takim: "Çorum FK", deger: "2,07" },
-    { oyuncu: "İrfan", takim: "Gençlerbirliği", deger: "1,69" },
-    { oyuncu: "Tobiasz", takim: "Gaziantep FK", deger: "1,64" }
+    { oyuncu: "Emre Bilgin", takim: "Eyüpspor", deger: "2,59" },
+    { oyuncu: "Okan Koçuk", takim: "Samsunspor", deger: "2,10" },
+    { oyuncu: "Marcos Felipe", takim: "Çorum FK", deger: "2,07" },
+    { oyuncu: "İrfan Can Eğribayat", takim: "Gençlerbirliği", deger: "1,69" },
+    { oyuncu: "Kacper Tobiasz", takim: "Gaziantep FK", deger: "1,64" }
   ],
 
   "Penaltısız Gol ve Asist / 90": [
@@ -295,11 +295,11 @@ export default function OyuncularIstatistikSayfasi() {
         )}
 
         {renderTablo(
-          "90 Dakikada Asist Liderleri",
+          "Asist / 90 Liderleri",
           OYUNCU_DATA["Asist / 90"],
           "🎯",
           "ist-asist",
-          "Asist / 90 istatistiği, oyuncunun sahada geçirdiği süreye oranla ne sıklıkta gol pası verdiğini gösterir. Özellikle hücum organizasyonlarında görev alan orta saha oyuncularını ve yaratıcı kanatları karşılaştırmak için yararlı bir ölçümdür. İlk beşin ardından Victor Osimhen 0,49 ile altıncı, Romelu Lukaku ise 0,47 ile yedinci sıradadır. Bu veriyi oyuncunun oynama süresi, takımının hücum gücü ve fikstürüyle birlikte değerlendirmek, asist potansiyeli olan isimleri belirlemeye yardımcı olabilir."
+          "90 dakika başına asist istatistiği, oyuncunun sahada geçirdiği süreye oranla ne sıklıkta gol pası verdiğini gösterir. Özellikle hücum organizasyonlarında görev alan orta saha oyuncularını ve yaratıcı kanatları karşılaştırmak için yararlı bir ölçümdür. İlk beşin ardından Victor Osimhen 0,49 ile altıncı, Romelu Lukaku ise 0,47 ile yedinci sıradadır. Bu veriyi oyuncunun oynama süresi, takımının hücum gücü ve fikstürüyle birlikte değerlendirmek, asist potansiyeli olan isimleri belirlemeye yardımcı olabilir."
         )}
 
         {/* KADRO YÖNLENDİRME */}

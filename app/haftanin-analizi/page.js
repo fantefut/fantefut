@@ -203,7 +203,7 @@ export default function HaftaninAnaliziSayfasi() {
             <h4 style={{ fontSize: '14px', color: '#132444', fontWeight: 'bold', margin: '0 0 4px 0' }}>
               FF-VİA Kaptan Tercihi
             </h4>
-            FF-VİA'nın haftalık kaptan tercihi değerlendirmesi, Süper Kupa maçlarının ardından bu bölümde yer alacaktır. Beklenen gol (xG), beklenen asist (xA) ve diğer analiz verileri karşılaştırılarak sistemin öne çıkardığı oyuncu, diğer iki kaptan tercihimizle birlikte değerlendirilecektir.
+            FF-VİA'nın haftalık kaptan tercihi değerlendirmesi, kupa maçlarının ardından bu bölümde yer alacaktır. Beklenen gol (xG), beklenen asist (xA) ve diğer analiz verileri karşılaştırılarak sistemin öne çıkardığı oyuncu, diğer iki kaptan tercihimizle birlikte değerlendirilecektir.
           </div>
         </div>
 

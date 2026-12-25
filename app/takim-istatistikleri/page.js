@@ -21,7 +21,7 @@ const TAKIM_ISTATISTIK_DATA = {
     { takim: "Amed SF", deger: "1,06", ekBilgi: "4" }
   ],
 
-  "Topla Oynama (Maç Başı Ortalama)": [
+  "Topla Oynama Oranı (Lig Ortalaması)": [
     { takim: "Beşiktaş", deger: "%61,6", ekBilgi: "2" },
     { takim: "Galatasaray", deger: "%59,1", ekBilgi: "1" },
     { takim: "Fenerbahçe", deger: "%58,0", ekBilgi: "6" },
@@ -218,32 +218,32 @@ export default function TakimlarIstatistikSayfasi() {
 
         {/* 1. HÜCUM ÜRETKENLİĞİ */}
         {renderTablo(
-          "Penaltısız Gol + Asist / 90 Dakika",
+          "Penaltısız Gol + Asist / 90",
           istatistikler["Penaltısız Gol + Asist / 90"],
           "⚽",
           "ist-takim-ga-pk",
           "Lig sırası",
-          "Takımların penaltı golleri hariç attıkları goller ile yaptıkları asistlerin toplamını 90 dakika başına gösterir. Bu veri, hücumda daha fazla üretkenlik sağlayan takımları belirlemek için kullanılabilir. Fantezi lig açısından bu takımların gol ve asist katkısı üretebilecek hücum oyuncuları değerlendirilebilir. Ancak takım ortalaması tek başına bir oyuncunun puan getireceği anlamına gelmez; oyuncunun ilk 11 ihtimali, son haftalardaki performansı ve rakibin savunma gücü de dikkate alınmalıdır. İlk beşin ardından Başakşehir 2,94 değeriyle bu istatistik sıralamasında 6., Çorum FK ise 2,56 değeriyle 7. sırada yer alıyor."
+          "Takımların penaltı golleri hariç attıkları ligde goller ile yaptıkları asistlerin toplamını 90 dakika başına gösterir. Bu veri, hücumda daha fazla üretkenlik sağlayan takımları belirlemek için kullanılabilir. Fantezi lig açısından bu takımların gol ve asist katkısı üretebilecek hücum oyuncuları değerlendirilebilir. Ancak takım ortalaması tek başına bir oyuncunun puan getireceği anlamına gelmez; oyuncunun ilk 11 ihtimali, son haftalardaki performansı ve rakibin savunma gücü de dikkate alınmalıdır. İlk beşin ardından Başakşehir 2,94 değeriyle bu istatistik sıralamasında 6., Çorum FK ise 2,56 değeriyle 7. sırada yer alıyor."
         )}
 
         {/* 2. SAVUNMA PERFORMANSI */}
         {renderTablo(
-          "Rakiplerden Yenilen Penaltısız Gol / 90 Dakika",
+          "Rakiplerden Yenilen Penaltısız Gol / 90",
           istatistikler["Rakiplerden Yenilen Penaltısız Gol / 90"],
           "🧱",
           "ist-takim-opponent-g-pk",
           "Lig sırası",
-          "Takımların rakiplerinden penaltı golleri hariç 90 dakika başına kaç gol yediğini gösterir. Değerin düşük olması, takımın bu alandaki savunma performansının daha iyi olduğunu ifade eder. Fantezi ligde bu veriden yararlanarak kaleci ve savunma oyuncusu seçimlerinde gol yememe ihtimali daha yüksek olabilecek takımları değerlendirebilirsiniz. Bununla birlikte rakibin hücum gücü, maçın iç sahada veya deplasmanda oynanması ve savunma oyuncularının bireysel performansı da önemlidir. İlk beşin ardından Galatasaray ve Beşiktaş, 1,13 değeriyle bu istatistik sıralamasında 6. ve 7. sırayı paylaşıyor."
+          "Takımların rakiplerinden penaltı golleri hariç ligde 90 dakika başına kaç gol yediğini gösterir. Değerin düşük olması, takımın bu alandaki savunma performansının daha iyi olduğunu ifade eder. Fantezi ligde bu veriden yararlanarak kaleci ve savunma oyuncusu seçimlerinde gol yememe ihtimali daha yüksek olabilecek takımları değerlendirebilirsiniz. Bununla birlikte rakibin hücum gücü, maçın iç sahada veya deplasmanda oynanması ve savunma oyuncularının bireysel performansı da önemlidir. İlk beşin ardından Galatasaray ve Beşiktaş, 1,13 değeriyle bu istatistik sıralamasında 6. ve 7. sırayı paylaşıyor."
         )}
 
         {/* 3. TOPLA OYNAMA */}
         {renderTablo(
-          "Topla Oynama Yüzdesi En Yüksek Takımlar",
-          istatistikler["Topla Oynama (Maç Başı Ortalama)"],
+          "Topla Oynama Oranı (Lig Ortalaması)",
+          istatistikler["Topla Oynama Oranı (Lig Ortalaması)"],
           "👟",
           "ist-toplaoynama",
           "Lig sırası",
-          "Takımların maç başına ortalama topa sahip olma yüzdesini gösterir. Yüksek topa sahip olma oranı, takımın oyunu kontrol etme ve topu daha fazla ayağında tutma anlayışını gösterir. Fantezi ligde bu veri; özellikle hücum oyuncularının maç içinde daha fazla pozisyona dahil olma ihtimalini değerlendirirken yardımcı olabilir. Ancak topa sahip olmak doğrudan gol veya asist anlamına gelmez. Bu nedenle veriyi hücum üretkenliği, oyuncuların formu ve rakibin oyun anlayışıyla birlikte yorumlamak gerekir. İlk beşin ardından Çorum FK %51,6 ile bu istatistik sıralamasında 6., Rizespor ise %51,2 ile 7. sırada yer alıyor."
+          "Takımların ligde maç başına ortalama topa sahip olma yüzdesini gösterir. Yüksek topa sahip olma oranı, takımın oyunu kontrol etme ve topu daha fazla ayağında tutma anlayışını gösterir. Fantezi ligde bu veri; özellikle hücum oyuncularının maç içinde daha fazla pozisyona dahil olma ihtimalini değerlendirirken yardımcı olabilir. Ancak topa sahip olmak doğrudan gol veya asist anlamına gelmez. Bu nedenle veriyi hücum üretkenliği, oyuncuların formu ve rakibin oyun anlayışıyla birlikte yorumlamak gerekir. İlk beşin ardından Çorum FK %51,6 ile bu istatistik sıralamasında 6., Rizespor ise %51,2 ile 7. sırada yer alıyor."
         )}
 
         {/* 4. KARŞILIKLI GOL */}
