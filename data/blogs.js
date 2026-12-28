@@ -2,6 +2,25 @@
 
 export const blogsData = [
 {
+    grupAdi: "Süper Lig 17. Hafta ve Öncesi Gelişmeler ile Fantezi Lig Analizi",
+    yazilar: [
+{
+  "tip": "gundem",
+  "dugmeAdi": "Türkiye Kupası Son 16 Turu / 17. Hafta Fikstürü ve Dinlenme Süreleri",
+  "slug": "turkiye-kupasi-son-16-turu-super-lig-17-hafta-fiksturu",
+  "title": "Türkiye Kupası Son 16 Turu ile Süper Lig 17. Hafta Fikstürü ve Takımların Dinlenme Süreleri",
+  "description": "Türkiye Kupası Son 16 Turu maç programı, Süper Lig 17. haftasında tarihi değişen karşılaşmalar, takımların maç aralıkları ve ara transfer döneminde yeni oyuncuların maçlarda oynama şartları.",
+  "content": [
+    "Ziraat Türkiye Kupası Son 16 Turu karşılaşmaları 12-14 Ocak 2027 tarihlerinde oynanacak. 12 Ocak Salı günü Konyaspor - Erzurumspor FK saat 15.30'da, Amed Sportif Faaliyetler - Samsunspor saat 18.00'de ve Gaziantep FK - Galatasaray saat 20.30'da karşılaşacak. 13 Ocak Çarşamba günü Gençlerbirliği - Başakşehir saat 15.30'da, Çorum FK - Trabzonspor saat 18.00'de ve Fenerbahçe - Kocaelispor saat 20.30'da oynanacak. 14 Ocak Perşembe günü ise Çaykur Rizespor - Alanyaspor saat 17.00'de, Kasımpaşa - Beşiktaş saat 20.30'da başlayacak.",
+    "Kupa programının ardından Süper Lig 17. hafta fikstüründe dört karşılaşmanın tarihi ve saati değişti. Çaykur Rizespor - Gençlerbirliği maçı 16 Ocak Cumartesi saat 13.30'dan 17 Ocak Pazar saat 13.30'a alındı. Kocaelispor - Kasımpaşa karşılaşması 17 Ocak Pazar saat 13.30 yerine 18 Ocak Pazartesi saat 20.00'de oynanacak. Alanyaspor - Başakşehir maçı 17 Ocak Pazar saat 16.00'dan 18 Ocak Pazartesi saat 20.00'ye taşındı. Eyüpspor - Samsunspor mücadelesi ise 18 Ocak Pazartesi saat 20.00 yerine 17 Ocak Pazar saat 16.00'da oynanacak.",
+    "Kupa maçlarının ardından lig karşılaşmasına kadar geçen süreler incelendiğinde en kısa aralık 68 saat 30 dakika ile Çaykur Rizespor'da bulunuyor. Çorum FK'nin iki maçı arasında 70 saat, Fenerbahçe ve Beşiktaş'ın maçları arasında 70 saat 30 dakika, Gaziantep FK ve Galatasaray'ın karşılaşmaları arasında ise 71 saat 30 dakika var. Gençlerbirliği ve Trabzonspor 94 saatlik arayla lig maçına çıkacak. En uzun süreye sahip iki takım ise 120 saat 30 dakika ile Erzurumspor FK ve 124 saat 30 dakika ile Başakşehir. Bu hesaplamalar maçların başlama saatleri arasındaki farkı gösteriyor; gerçek dinlenme süresi maçların bitiş saatlerine ve seyahat programlarına göre değişebilir. Fantezi Lig kadrolarını oluştururken bu maç aralıklarını da göz önünde bulundurmakta fayda var. Kısa sürede iki karşılaşmaya çıkacak takımlarda rotasyon ihtimali ve oyuncuların süreleri yakından takip edilmeli. Ancak yalnızca dinlenme süresine bakarak oyuncu tercihi yapmak yerine güncel kadro haberleri ve muhtemel 11'ler de değerlendirilmelidir.",
+    "Devre arası hazırlıkları kapsamında Fenerbahçe, 28 Aralık - 3 Ocak tarihleri arasında Antalya'da kamp yapacak. Sarı-lacivertlilerin açıkladığı kamp kadrosunda Marco Asensio, Alaettin Ekici ve Amara Diouf tedavi ve rehabilitasyon süreçleri nedeniyle yer almadı. Üç oyuncu çalışmalarını Samandıra'da sürdürecek. Ognjen Mimovic ise teknik heyetin planlaması doğrultusunda kamp kafilesine dahil edilmedi.",
+    "Ara transfer dönemi 1 Ocak 2027'de başlayacak. Yeni transferlerin Türkiye Kupası'nda oynayabilmesi için normal statü kapsamında A Takım Listesine dahil edilmesi, yabancı oyuncu kontenjanı ve diğer kadro şartlarını karşılaması ve TFF tescil işlemlerinin tamamlanması gerekiyor. 26 Ağustos 2026'da getirilen özel yabancı oyuncu düzenlemesi yalnızca o tarihte kulübün mevcut kadrosunda bulunan futbolcuları kapsıyor; ancak bu durum daha sonra transfer edilen oyuncuların normal liste ve tescil şartlarıyla kupa maçlarında oynayamayacağı anlamına gelmiyor. Süper Lig statüsüne göre A Takım Listesi ikinci transfer döneminin başlamasıyla resmi maçtan 24 saat öncesine kadar güncellenebiliyor. Trabzonspor'un 1 Ocak'ta takıma katılması beklenen Richarlison da bu açıdan dikkat çekiyor. Gerekli liste ve tescil işlemleri zamanında tamamlanır, kontenjan şartları karşılanırsa oyuncunun 13 Ocak'taki Çorum FK kupa maçında forma giymesi mümkün olabilir."
+  ]
+}
+]
+},
+{
     grupAdi: "Süper Lig 16. Hafta ve Fantezi Lig Analizi",
     yazilar: [
 {

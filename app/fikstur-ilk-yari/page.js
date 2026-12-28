@@ -192,14 +192,14 @@ const DATA = {
   ],
   "17. Hafta": [
     "Gaziantep FK-Galatasaray | Cuma 20:00",
-    "Rizespor-Gençlerbirliği | Cumartesi 13:30",
     "Çorum FK-Konyaspor | Cumartesi 16:00",
     "Fenerbahçe-Amed SF | Cumartesi 19:00",
-    "Kocaelispor-Kasımpaşa | Pazar 13:30",
+    "Rizespor-Gençlerbirliği | Pazar 13:30",
     "Erzurumspor-Trabzonspor | Pazar 16:00",
-    "Alanyaspor-Başakşehir | Pazar 16:00",
+    "Eyüpspor-Samsunspor | Pazar 16:00",
     "Göztepe-Beşiktaş | Pazar 19:00",
-    "Eyüpspor-Samsunspor | Pazartesi 20:00"
+    "Kocaelispor-Kasımpaşa | Pazartesi 20:00",  
+    "Alanyaspor-Başakşehir | Pazartesi 20:00",  
   ]
 };
 
@@ -342,7 +342,7 @@ export default function FiksturIlkYariSayfasi() {
         </div>
 
         <div style={{ padding: '12px 14px', backgroundColor: '#f0fdf4', borderRadius: '8px', border: '1px solid #bbf7d0', marginBottom: '20px', fontSize: '14px', lineHeight: '1.5', color: '#166534', fontFamily: ICERIK_FONTU, width: '100%' }}>
-          Süper Lig'in ilk yarısında oynanan maçların sonuçlarını ve kalan haftaların fikstürünü bu sayfadan takip edebilirsiniz. Tamamlanan karşılaşmaların skorları ile oynanacak maçların tarih ve saat bilgileri haftalara göre sıralanmıştır. Böylece geçmiş maç sonuçlarını inceleyebilir, ilk devrenin kalan maç takvimini takip edebilirsiniz. <strong>Son güncelleme: 21.12.2026 21:54</strong>
+          Süper Lig'in ilk yarısında oynanan maçların sonuçlarını ve kalan haftaların fikstürünü bu sayfadan takip edebilirsiniz. Tamamlanan karşılaşmaların skorları ile oynanacak maçların tarih ve saat bilgileri haftalara göre sıralanmıştır. Böylece geçmiş maç sonuçlarını inceleyebilir, ilk devrenin kalan maç takvimini takip edebilirsiniz. <strong>Son güncelleme: 28.12.2026 17:00</strong>
         </div>
 
         <div className="flex lg:hidden justify-center gap-2 mb-4">
