@@ -320,7 +320,7 @@ export default function KadronuDenePage() {
     </div>
   ))}
 </div>
-
+</div>
 
           {/* SAĞ TARAF: DARALTILMIŞ OYUNCU HAVUZU (%30) */}
           <div
