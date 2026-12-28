@@ -203,7 +203,7 @@ export default function KadronuDenePage() {
           {/* SOL TARAF: YEŞİL FUTBOL SAHASI (%70) */}
           <div
             style={{
-              width: '70%',
+              width: '75%',
               backgroundColor: '#ffffff',
               border: '1px solid #e2e8f0',
               borderRadius: '12px',
@@ -247,7 +247,7 @@ export default function KadronuDenePage() {
               background: 'linear-gradient(to bottom, #15803d, #166534)',
               padding: '16px 8px',
               display: 'flex',
-              flexDirection: 'column',
+              flexDirection: 'column-reverse',
               overflowY: 'hidden',
               gap: '12px',
               position: 'relative',
@@ -325,7 +325,7 @@ export default function KadronuDenePage() {
           {/* SAĞ TARAF: DARALTILMIŞ OYUNCU HAVUZU (%30) */}
           <div
             style={{
-              width: '30%',
+              width: '25%',
               backgroundColor: '#ffffff',
               border: '1px solid #e2e8f0',
               borderRadius: '12px',
