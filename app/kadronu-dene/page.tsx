@@ -256,71 +256,71 @@ export default function KadronuDenePage() {
               flexGrow: 1
             }}>
 
-              
-{/* 1. Satır: Forvet Satırı (FV) */}
-<div style={{ display: 'flex', flexDirection: 'row', justifyContent: 'center', gap: '6px', width: '100%' }}>
-  {getPlayersByPosition("FV").map((p) => (
-    <div key={p.id} style={{ textAlign: 'center', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '4px', flex: '1', maxWidth: '60px' }}>
-      <div style={{ backgroundColor: 'rgba(20, 83, 45, 0.9)', color: '#ffffff', fontSize: '9px', fontWeight: 'bold', padding: '4px 2px', border: '1px solid rgba(187, 247, 208, 0.65)', borderRadius: '4px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', width: '100%', boxSizing: 'border-box' }}>{p.name}</div>
-      <div style={{ color: '#fef08a', fontSize: '9px', fontWeight: 'bold', margin: '1px 0' }}>{p.price}M</div>
-      <button onClick={() => removePlayer(p)} aria-label={`${p.name} oyuncusunu kaldır`} title="Oyuncuyu kaldır" style={{ backgroundColor: '#dc2626', color: '#ffffff', border: 'none', width: '19px', height: '19px', borderRadius: '50%', fontSize: '13px', fontWeight: 'bold', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', lineHeight: 1, padding: 0 }}>×</button>
-    </div>
-  ))}
-  {Array.from({ length: 3 - getPlayersByPosition("FV").length }).map((_, i) => (
-    <div key={i} onClick={() => setSeciliPozisyon("FV")} style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'rgba(255, 255, 255, 0.6)', fontSize: '11px', fontWeight: 'bold', cursor: 'pointer', border: '1px dashed rgba(255, 255, 255, 0.4)', borderRadius: '4px', flex: '1', maxWidth: '60px', height: '55px' }}>
-      <span>FV</span>
-    </div>
-  ))}
-</div>
+              {/* 1. Satır: Forvet Satırı (FV) */}
+              <div style={{ display: 'flex', flexDirection: 'row', justifyContent: 'center', gap: '6px', width: '100%' }}>
+                {getPlayersByPosition("FV").map((p) => (
+                  <div key={p.id} style={{ textAlign: 'center', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '4px', flex: '1', maxWidth: '60px' }}>
+                    <div style={{ backgroundColor: 'rgba(20, 83, 45, 0.9)', color: '#ffffff', fontSize: '9px', fontWeight: 'bold', padding: '4px 2px', border: '1px solid rgba(187, 247, 208, 0.65)', borderRadius: '4px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', width: '100%', boxSizing: 'border-box' }}>{p.name}</div>
+                    <div style={{ color: '#fef08a', fontSize: '9px', fontWeight: 'bold', margin: '1px 0' }}>{p.price}M</div>
+                    <button onClick={() => removePlayer(p)} aria-label={`${p.name} oyuncusunu kaldır`} title="Oyuncuyu kaldır" style={{ backgroundColor: '#dc2626', color: '#ffffff', border: 'none', width: '19px', height: '19px', borderRadius: '50%', fontSize: '13px', fontWeight: 'bold', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', lineHeight: 1, padding: 0 }}>×</button>
+                  </div>
+                ))}
+                {Array.from({ length: 3 - getPlayersByPosition("FV").length }).map((_, i) => (
+                  <div key={i} onClick={() => setSeciliPozisyon("FV")} style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'rgba(255, 255, 255, 0.6)', fontSize: '11px', fontWeight: 'bold', cursor: 'pointer', border: '1px dashed rgba(255, 255, 255, 0.4)', borderRadius: '4px', flex: '1', maxWidth: '60px', height: '55px' }}>
+                    <span>FV</span>
+                  </div>
+                ))}
+              </div>
 
-{/* 2. Satır: Orta Saha Satırı (OS) */}
-<div style={{ display: 'flex', flexDirection: 'row', justifyContent: 'center', gap: '6px', width: '100%' }}>
-  {getPlayersByPosition("OS").map((p) => (
-    <div key={p.id} style={{ textAlign: 'center', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '4px', flex: '1', maxWidth: '60px' }}>
-      <div style={{ backgroundColor: 'rgba(20, 83, 45, 0.9)', color: '#ffffff', fontSize: '9px', fontWeight: 'bold', padding: '4px 2px', border: '1px solid rgba(187, 247, 208, 0.65)', borderRadius: '4px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', width: '100%', boxSizing: 'border-box' }}>{p.name}</div>
-      <div style={{ color: '#fef08a', fontSize: '9px', fontWeight: 'bold', margin: '1px 0' }}>{p.price}M</div>
-      <button onClick={() => removePlayer(p)} aria-label={`${p.name} oyuncusunu kaldır`} title="Oyuncuyu kaldır" style={{ backgroundColor: '#dc2626', color: '#ffffff', border: 'none', width: '19px', height: '19px', borderRadius: '50%', fontSize: '13px', fontWeight: 'bold', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', lineHeight: 1, padding: 0 }}>×</button>
-    </div>
-  ))}
-  {Array.from({ length: 5 - getPlayersByPosition("OS").length }).map((_, i) => (
-    <div key={i} onClick={() => setSeciliPozisyon("OS")} style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'rgba(255, 255, 255, 0.6)', fontSize: '11px', fontWeight: 'bold', cursor: 'pointer', border: '1px dashed rgba(255, 255, 255, 0.3)', borderRadius: '4px', flex: '1', maxWidth: '60px', height: '55px' }}>
-      <span>OS</span>
-    </div>
-  ))}
-</div>
+              {/* 2. Satır: Orta Saha Satırı (OS) */}
+              <div style={{ display: 'flex', flexDirection: 'row', justifyContent: 'center', gap: '6px', width: '100%' }}>
+                {getPlayersByPosition("OS").map((p) => (
+                  <div key={p.id} style={{ textAlign: 'center', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '4px', flex: '1', maxWidth: '60px' }}>
+                    <div style={{ backgroundColor: 'rgba(20, 83, 45, 0.9)', color: '#ffffff', fontSize: '9px', fontWeight: 'bold', padding: '4px 2px', border: '1px solid rgba(187, 247, 208, 0.65)', borderRadius: '4px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', width: '100%', boxSizing: 'border-box' }}>{p.name}</div>
+                    <div style={{ color: '#fef08a', fontSize: '9px', fontWeight: 'bold', margin: '1px 0' }}>{p.price}M</div>
+                    <button onClick={() => removePlayer(p)} aria-label={`${p.name} oyuncusunu kaldır`} title="Oyuncuyu kaldır" style={{ backgroundColor: '#dc2626', color: '#ffffff', border: 'none', width: '19px', height: '19px', borderRadius: '50%', fontSize: '13px', fontWeight: 'bold', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', lineHeight: 1, padding: 0 }}>×</button>
+                  </div>
+                ))}
+                {Array.from({ length: 5 - getPlayersByPosition("OS").length }).map((_, i) => (
+                  <div key={i} onClick={() => setSeciliPozisyon("OS")} style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'rgba(255, 255, 255, 0.6)', fontSize: '11px', fontWeight: 'bold', cursor: 'pointer', border: '1px dashed rgba(255, 255, 255, 0.3)', borderRadius: '4px', flex: '1', maxWidth: '60px', height: '55px' }}>
+                    <span>OS</span>
+                  </div>
+                ))}
+              </div>
 
-{/* 3. Satır: Defans Satırı (DF) */}
-<div style={{ display: 'flex', flexDirection: 'row', justifyContent: 'center', gap: '6px', width: '100%' }}>
-  {getPlayersByPosition("DF").map((p) => (
-    <div key={p.id} style={{ textAlign: 'center', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '4px', flex: '1', maxWidth: '60px' }}>
-      <div style={{ backgroundColor: 'rgba(20, 83, 45, 0.9)', color: '#ffffff', fontSize: '9px', fontWeight: 'bold', padding: '4px 2px', border: '1px solid rgba(187, 247, 208, 0.65)', borderRadius: '4px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', width: '100%', boxSizing: 'border-box' }}>{p.name}</div>
-      <div style={{ color: '#fef08a', fontSize: '9px', fontWeight: 'bold', margin: '1px 0' }}>{p.price}M</div>
-      <button onClick={() => removePlayer(p)} aria-label={`${p.name} oyuncusunu kaldır`} title="Oyuncuyu kaldır" style={{ backgroundColor: '#dc2626', color: '#ffffff', border: 'none', width: '19px', height: '19px', borderRadius: '50%', fontSize: '13px', fontWeight: 'bold', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', lineHeight: 1, padding: 0 }}>×</button>
-    </div>
-  ))}
-  {Array.from({ length: 5 - getPlayersByPosition("DF").length }).map((_, i) => (
-    <div key={i} onClick={() => setSeciliPozisyon("DF")} style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'rgba(255, 255, 255, 0.6)', fontSize: '11px', fontWeight: 'bold', cursor: 'pointer', border: '1px dashed rgba(255, 255, 255, 0.3)', borderRadius: '4px', flex: '1', maxWidth: '60px', height: '55px' }}>
-      <span>DF</span>
-    </div>
-  ))}
-</div>
+              {/* 3. Satır: Defans Satırı (DF) */}
+              <div style={{ display: 'flex', flexDirection: 'row', justifyContent: 'center', gap: '6px', width: '100%' }}>
+                {getPlayersByPosition("DF").map((p) => (
+                  <div key={p.id} style={{ textAlign: 'center', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '4px', flex: '1', maxWidth: '60px' }}>
+                    <div style={{ backgroundColor: 'rgba(20, 83, 45, 0.9)', color: '#ffffff', fontSize: '9px', fontWeight: 'bold', padding: '4px 2px', border: '1px solid rgba(187, 247, 208, 0.65)', borderRadius: '4px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', width: '100%', boxSizing: 'border-box' }}>{p.name}</div>
+                    <div style={{ color: '#fef08a', fontSize: '9px', fontWeight: 'bold', margin: '1px 0' }}>{p.price}M</div>
+                    <button onClick={() => removePlayer(p)} aria-label={`${p.name} oyuncusunu kaldır`} title="Oyuncuyu kaldır" style={{ backgroundColor: '#dc2626', color: '#ffffff', border: 'none', width: '19px', height: '19px', borderRadius: '50%', fontSize: '13px', fontWeight: 'bold', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', lineHeight: 1, padding: 0 }}>×</button>
+                  </div>
+                ))}
+                {Array.from({ length: 5 - getPlayersByPosition("DF").length }).map((_, i) => (
+                  <div key={i} onClick={() => setSeciliPozisyon("DF")} style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'rgba(255, 255, 255, 0.6)', fontSize: '11px', fontWeight: 'bold', cursor: 'pointer', border: '1px dashed rgba(255, 255, 255, 0.3)', borderRadius: '4px', flex: '1', maxWidth: '60px', height: '55px' }}>
+                    <span>DF</span>
+                  </div>
+                ))}
+              </div>
 
-{/* 4. Satır: Kaleci Satırı (KL) */}
-<div style={{ display: 'flex', flexDirection: 'row', justifyContent: 'center', gap: '6px', width: '100%' }}>
-  {getPlayersByPosition("KL").map((p) => (
-    <div key={p.id} style={{ textAlign: 'center', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '4px', flex: '1', maxWidth: '60px' }}>
-      <div style={{ backgroundColor: 'rgba(20, 83, 45, 0.9)', color: '#ffffff', fontSize: '9px', fontWeight: 'bold', padding: '4px 2px', border: '1px solid rgba(187, 247, 208, 0.65)', borderRadius: '4px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', width: '100%', boxSizing: 'border-box' }}>{p.name}</div>
-      <div style={{ color: '#fef08a', fontSize: '9px', fontWeight: 'bold', margin: '1px 0' }}>{p.price}M</div>
-      <button onClick={() => removePlayer(p)} aria-label={`${p.name} oyuncusunu kaldır`} title="Oyuncuyu kaldır" style={{ backgroundColor: '#dc2626', color: '#ffffff', border: 'none', width: '19px', height: '19px', borderRadius: '50%', fontSize: '13px', fontWeight: 'bold', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', lineHeight: 1, padding: 0 }}>×</button>
-    </div>
-  ))}
-  {Array.from({ length: 2 - getPlayersByPosition("KL").length }).map((_, i) => (
-    <div key={i} onClick={() => setSeciliPozisyon("KL")} style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'rgba(255, 255, 255, 0.6)', fontSize: '11px', fontWeight: 'bold', cursor: 'pointer', border: '1px dashed rgba(255, 255, 255, 0.3)', borderRadius: '4px', flex: '1', maxWidth: '60px', height: '55px' }}>
-      <span>KL</span>
-    </div>
-  ))}
-</div>
-</div>
+              {/* 4. Satır: Kaleci Satırı (KL) */}
+              <div style={{ display: 'flex', flexDirection: 'row', justifyContent: 'center', gap: '6px', width: '100%' }}>
+                {getPlayersByPosition("KL").map((p) => (
+                  <div key={p.id} style={{ textAlign: 'center', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '4px', flex: '1', maxWidth: '60px' }}>
+                    <div style={{ backgroundColor: 'rgba(20, 83, 45, 0.9)', color: '#ffffff', fontSize: '9px', fontWeight: 'bold', padding: '4px 2px', border: '1px solid rgba(187, 247, 208, 0.65)', borderRadius: '4px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', width: '100%', boxSizing: 'border-box' }}>{p.name}</div>
+                    <div style={{ color: '#fef08a', fontSize: '9px', fontWeight: 'bold', margin: '1px 0' }}>{p.price}M</div>
+                    <button onClick={() => removePlayer(p)} aria-label={`${p.name} oyuncusunu kaldır`} title="Oyuncuyu kaldır" style={{ backgroundColor: '#dc2626', color: '#ffffff', border: 'none', width: '19px', height: '19px', borderRadius: '50%', fontSize: '13px', fontWeight: 'bold', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', lineHeight: 1, padding: 0 }}>×</button>
+                  </div>
+                ))}
+                {Array.from({ length: 2 - getPlayersByPosition("KL").length }).map((_, i) => (
+                  <div key={i} onClick={() => setSeciliPozisyon("KL")} style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'rgba(255, 255, 255, 0.6)', fontSize: '11px', fontWeight: 'bold', cursor: 'pointer', border: '1px dashed rgba(255, 255, 255, 0.3)', borderRadius: '4px', flex: '1', maxWidth: '60px', height: '55px' }}>
+                    <span>KL</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
 
           {/* SAĞ TARAF: DARALTILMIŞ OYUNCU HAVUZU (%30) */}
           <div
