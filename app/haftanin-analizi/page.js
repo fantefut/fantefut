@@ -146,7 +146,7 @@ export default function HaftaninAnaliziSayfasi() {
           fontFamily: ICERIK_FONTU,
           width: '100%'
         }}>
-          Kadro Strateji Notu: Haftalık oyuncu önerileri; maç eşleşmeleri, takım ve oyuncu performansları ile oyun içi futbolcu fiyatları dikkate alınarak mevkilerine göre sunulmaktadır. Oyuncuların yanındaki K simgesi kaptan tercihini, Y simgesi yardımcı kaptan tercihini, F simgesi ise FF-VİA'nın veri odaklı kaptan tercihini belirtir. Kaptan seçimlerinin gerekçeleri haftalık kaptan tercihleri bölümünde açıklanmaktadır. Son güncelleme: 24.12.2026 22:00
+          Kadro Strateji Notu: Haftalık oyuncu önerileri, mevkilerine göre ve farklı bütçelere uygun alternatifler sunacak şekilde hazırlanmaktadır. Oyuncuların yanındaki K simgesi kaptan tercihini, Y simgesi yardımcı kaptan tercihini, F simgesi ise FF-VİA'nın veri odaklı kaptan tercihini belirtir. Oyuncu ve kaptan tercihlerimizin gerekçelerine sayfanın alt bölümünden ulaşabilirsiniz. Son güncelleme: 24.12.2026 22:00
         </div>
 
         {/* GÜNCEL HAFTANIN OYUNCU ÖNERİLERİ */}

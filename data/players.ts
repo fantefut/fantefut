@@ -374,7 +374,7 @@ export const players: Player[] = [
 { id: 335, name: "Ui-Jo", team: "Alanyaspor", position: "FV", price: 5.0 },
 { id: 336, name: "Cedric", team: "Alanyaspor", position: "FV", price: 5.0 },
 { id: 337, name: "Ben Ali", team: "Alanyaspor", position: "FV", price: 5.0 },
-{ id: 338, name: "Elia Lina", team: "Alanyaspor", position: "FV", price: 4.5 },
+{ id: 338, name: "Elia", team: "Alanyaspor", position: "FV", price: 4.5 },
 
 // GENÇLERBİRLİĞİ
 { id: 339, name: "İrfan Can", team: "Gençlerbirliği", position: "KL", price: 4.5 },

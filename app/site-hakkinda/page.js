@@ -39,7 +39,7 @@ export default function SiteHakkindaSayfasi() {
             </p>
 
             <p className="text-slate-600 text-[14px] leading-relaxed mt-3">
-              İçerikler hazırlanırken futbol istatistikleri ve güncel bilgiler ilgili kaynaklardan derlenir, kontrol edilir ve FanteFut'un kendi değerlendirmeleriyle sunulur. İstatistiksel veriler, tahminler ve editoryal yorumlar birbirinden ayrı ele alınır.
+              FanteFut'ta yayımlanan içeriklerde güncel bilgiler, istatistiksel veriler ve editoryal değerlendirmeler birbirinden ayrılarak sunulur. Böylece kullanıcılar sunulan veriler ile FanteFut'un yorum ve analizlerini ayırt edebilir.
             </p>
           </div>
 
@@ -99,12 +99,9 @@ export default function SiteHakkindaSayfasi() {
             <h2 className="text-[15px] text-[#132444] font-bold mb-2">🎯 Vizyonumuz</h2>
 
             <p className="text-slate-600 text-[14px] leading-relaxed">
-              Fantezi lig oyuncularının ihtiyaç duyduğu bilgileri farklı kaynaklarda aramak zorunda kalmadan, anlaşılır ve kullanışlı bir platform üzerinden takip edebilmesini hedefliyoruz. Süper Lig'e yönelik güncel futbol verilerini, istatistiksel karşılaştırmaları ve özgün değerlendirmeleri bir araya getirerek kullanıcıların kadro tercihlerini daha bilinçli yapmalarına katkı sağlamayı amaçlıyoruz.
+              FanteFut'un gelişim hedefi; mevcut istatistik ve analiz içeriklerini daha sistemli hale getirmek, kullanıcı ihtiyaçlarına göre mevcut araçları iyileştirmek ve yeni özellikler geliştirmektir. Bu doğrultuda FF-VİA'nın değerlendirme süreçlerini geliştirmeye ve fantezi lig deneyimine katkı sağlayacak çalışmalar yürütmeye devam etmeyi hedefliyoruz.
             </p>
 
-            <p className="text-slate-600 text-[14px] leading-relaxed mt-3">
-              FanteFut olarak içeriklerimizi ve analiz yöntemlerimizi geliştirmeye, veri değerlendirme süreçlerimizi daha sistemli hale getirmeye ve fantezi lig deneyimine fayda sağlayacak yeni araçlar sunmaya devam edeceğiz.
-            </p>
           </div>
 
           <Footer />
