@@ -7,6 +7,7 @@ export const rehberData = [
     dugmeAdi: "Fantezi Ligde Kaptan Seçimi İçin Farklı Tercihler ve Stratejiler",
     slug: "tff-fantezi-liginde-kaptan-secimi",
     title: "TFF Fantezi Liginde Kaptan Nasıl Seçilir? Farklı Tercihler ve Stratejiler",
+    tarih: "7 Aralık 2026",
     description: "TFF Fantezi Liginde kaptan seçerken hücum oyuncularının yanı sıra kaleci ve savunma oyuncularının puan potansiyelini nasıl değerlendirebileceğinizi öğrenin.",
     content: [
       "TFF Fantezi Liginde kaptan seçimi, haftalık puanınızı doğrudan etkileyebilecek önemli kararlardan biridir. Genellikle gol ve asist potansiyeli yüksek hücum oyuncuları ön plana çıksa da kaptan tercihini yalnızca forvet oyuncularıyla sınırlamak doğru değildir. Oyuncunun formu, rakibin gücü, maçın oynanacağı saha ve beklenen karşılaşma senaryosu birlikte değerlendirilmelidir. Örneğin, gol atma ihtimali yüksek bir hücum oyuncusu bulamadığınız veya öne çıkan yıldızların sakat olduğu haftalarda kaleciler de alternatif bir kaptan tercihi olabilir. Golsüz bitmesini beklediğiniz bir karşılaşmada en az 60 dakika oynayan, üç kurtarış yapan ve kalesini gole kapatan bir kaleci, gerekli bonus puanları da kazandığında 10 puana ulaşabilir. Kaptan seçilmesi halinde bu puan 20'ye çıkar.",
@@ -21,6 +22,7 @@ export const rehberData = [
     dugmeAdi: "Haftalık Takım Kurma Stratejileri",
     slug: "tff-fantezi-liginde-takim-kurma-stratejileri",
     title: "TFF Fantezi Liginde Haftalık Takım Kurma Stratejileri",
+    tarih: "7 Aralık 2026",
     description: "TFF Fantezi Lig'de her hafta doğru oyuncuları seçmek için fikstür, form durumu, maç eşleşmeleri ve puan potansiyeli nasıl değerlendirilir? Haftalık kadro tercihleri için stratejiler.",
     content: [
       "TFF Fantezi Lig'de her hafta başarılı bir kadro oluşturmak için yalnızca sezon boyunca yüksek puan toplamış futbolcuları seçmek yeterli değildir. Her haftanın fikstürü, takımların rakipleri ve iç saha veya deplasman koşulları ayrı ayrı değerlendirilmelidir. Örneğin sezon genelinde yüksek puan toplamış bir futbolcu, güçlü bir rakiple karşılaşacağı haftada daha düşük puan potansiyeli taşıyabilir. Buna karşılık sezon toplamında daha geride olan ancak uygun bir eşleşmede forma giyecek bir oyuncu haftanın dikkat çeken tercihlerinden biri olabilir. Bu nedenle kadro kurarken sezon geneli istatistiklerinin yanında haftalık karşılaşma koşullarına da önem verilmelidir.",
@@ -35,6 +37,7 @@ export const rehberData = [
     dugmeAdi: "Transfer Sistemi ve Oyuncu Değişiklikleri",
     slug: "tff-fantezi-lig-transfer-oyuncu-degisiklikleri",
     title: "TFF Fantezi Lig Transfer Sistemi ve Oyuncu Değişiklikleri",
+    tarih: "7 Aralık 2026",
     description: "TFF Fantezi Lig transfer kuralları, sınırsız oyuncu değişikliği, kadro güncelleme süresi ve otomatik yedek sisteminin nasıl çalıştığını öğrenin.",
     content: [
       "TFF Fantezi Lig'de takımınızı sezon boyunca güncel tutabilmek için kadronuzda transfer yapabilirsiniz. Oyunda haftalık veya sezonluk transfer sınırı bulunmaz; istediğiniz oyuncuyu kadronuzdan çıkararak yerine başka bir futbolcu ekleyebilirsiniz. Ancak transferlerin geçerli olabilmesi için toplam bütçe, pozisyon dağılımı ve aynı takımdan en fazla üç oyuncu bulundurma gibi kadro kurallarına uyulması gerekir.",
@@ -48,6 +51,7 @@ export const rehberData = [
     dugmeAdi: "Menajer Kartları Nelerdir? - Nasıl Kullanılır?",
     slug: "tff-fantezi-lig-menajer-kartlari",
     title: "TFF Fantezi Lig Menajer Kartları Nelerdir? Nasıl Kullanılır?",
+    tarih: "7 Aralık 2026",
     description: "TFF Fantezi Lig menajer kartları ne işe yarar? Kartların özelliklerini, ücretsiz ve ücretli kullanım haklarını ve sezonluk kullanım sınırlarını öğrenin.",
     content: [
       "TFF Fantezi Lig'de menajer kartları, belirli maç haftalarında takımınıza özel avantajlar sağlayan oyun özellikleridir. Bu kartlar sayesinde kaptanınızın puanını artırabilir, yedek oyuncularınızın puanlarını takım toplamına ekleyebilir veya standart bütçe ve formasyon kurallarının dışında kadro oluşturabilirsiniz. Beş farklı menajer kartı bulunur ve aynı maç haftasında yalnızca bir kart etkinleştirilebilir. Kartlardan en iyi şekilde yararlanabilmek için doğru kartı uygun haftada kullanmak önemlidir. Ancak kartların sağladığı avantajlar, daha fazla puan kazanılacağını garanti etmez.",
@@ -61,6 +65,7 @@ export const rehberData = [
     dugmeAdi: "Puanlama Sistemi / Oyuncular Nasıl Puan Kazanır?",
     slug: "tff-fantezi-lig-puanlama-sistemi",
     title: "TFF Fantezi Lig Puanlama Sistemi: Oyuncular Nasıl Puan Kazanır?",
+    tarih: "6 Aralık 2026",
     description: "TFF Fantezi Lig'de gol, asist, kurtarış, maçta oynama süresi ve diğer performans kriterlerinin puanlamasını öğrenin.",
     content: [
       "TFF Fantezi Lig'de futbolcuların kazandığı puanlar, gerçek maçlardaki performanslarına göre hesaplanır. Bir oyuncunun sahada geçirdiği süre, attığı gol, yaptığı asist ve savunma katkıları haftalık puanına doğrudan etki eder. Maçta 1 ile 60 dakika arasında süre alan her futbolcu 1 puan, 60 dakikadan fazla oynayan futbolcu ise 2 puan kazanır. Bu nedenle oyuncuların yalnızca maç kadrosunda bulunması değil, sahada ne kadar süre aldığı da önemlidir.",
@@ -75,6 +80,7 @@ export const rehberData = [
     dugmeAdi: "Kadro Nasıl Kurulur? / Bütçe - Oyuncu Seçimi",
     slug: "fantezi-lig-kadrosu-nasil-kurulur",
     title: "TFF Fantezi Lig Kadrosu Nasıl Kurulur? Bütçe ve Oyuncu Seçimi",
+    tarih: "6 Aralık 2026",
     description: "TFF Fantezi Lig'de 100 milyon TL bütçeyle kadro oluşturma, oyuncu seçimi, mevki dağılımı ve doğru kadro planlaması hakkında ipuçları.",
     content: [
       "TFF Fantezi Lig'de kadro oluştururken 100 milyon TL bütçeyi ve 15 kişilik takım sınırını birlikte değerlendirmek gerekir. Amaç, yalnızca yüksek piyasa değerine sahip futbolcuları kadroya almak değil, mevcut bütçeyle farklı mevkilerde ihtiyaç duyulan oyuncuları bir araya getirmektir. İlk 11 ve yedek kulübesi için yapılacak tercihler, takımın genel dengesini ve haftalık puan potansiyelini etkiler. Bu nedenle kadro kurma sürecinde bütçe dağılımı ve mevki dengesi birlikte planlanmalıdır.",
@@ -90,6 +96,7 @@ export const rehberData = [
     dugmeAdi: "TFF Fantezi Lig Nedir? Nasıl Oynanır? / Başlangıç Rehberi",
     slug: "tff-fantezi-lig-nedir-nasil-oynanir",
     title: "TFF Fantezi Lig Nedir, Nasıl Oynanır? Oyuncular İçin Başlangıç Rehberi",
+    tarih: "6 Aralık 2026",
     description: "TFF Fantezi Lig'in temel kurallarını, takım oluşturma sistemini, bütçeyi ve puanlama mantığını öğrenin. Yeni başlayanlar için kapsamlı başlangıç rehberi.",
     content: [
       "TFF Fantezi Lig, Türkiye Futbol Federasyonu tarafından hayata geçirilen, Trendyol Süper Lig'de forma giyen gerçek futbolcuların maç performanslarına dayalı dijital bir fantezi futbol oyunudur. Oyuncular kendi takımlarını kurarak gerçek karşılaşmalarda alınan performanslar üzerinden puan toplar. Amaç, futbol bilginizi ve doğru tercihlerinizi kullanarak haftalık ve sezonluk sıralamalarda üst sıralara çıkmaktır.",

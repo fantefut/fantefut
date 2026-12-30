@@ -1,7 +1,8 @@
+
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { Navbar, Header, Footer, ICERIK_FONTU, BAŞLIK_FONTU } from '../../utils';
-import { blogsData } from '../../../data/blogs'; 
+import { blogsData } from '../../../data/blogs';
 import { rehberData } from '../../../data/rehber';
 
 export async function generateStaticParams() {
@@ -33,7 +34,7 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;
-  
+
   let bulunanYazi = null;
   if (Array.isArray(blogsData)) {
     for (const grup of blogsData) {
@@ -63,6 +64,7 @@ export async function generateMetadata({ params }) {
     }
   };
 }
+
 export default async function BlogDetailPage({ params }) {
   const { slug } = await params;
 
@@ -92,25 +94,36 @@ export default async function BlogDetailPage({ params }) {
       <Header altBaslik="" />
 
       <div className="w-full mx-auto max-w-[650px] lg:max-w-[1024px]" style={{ fontFamily: ICERIK_FONTU }}>
-        
+
         <Navbar aktifSayfa="blog" />
 
         <article style={{ marginTop: '20px' }}>
-          <h1 style={{ 
-            fontSize: '1.4rem', 
-            color: '#0f172a', 
-            marginBottom: '10px', 
-            fontFamily: BAŞLIK_FONTU, 
+          <h1 style={{
+            fontSize: '1.4rem',
+            color: '#0f172a',
+            marginBottom: '10px',
+            fontFamily: BAŞLIK_FONTU,
             fontWeight: 'bold',
-            lineHeight: '1.3' 
+            lineHeight: '1.3'
           }}>
             {aktifYazi.title}
           </h1>
 
-          <p style={{ 
-            fontSize: '0.95rem', 
-            color: '#64748b', 
-            fontStyle: 'italic', 
+          {aktifYazi.tarih && (
+            <p style={{
+              fontSize: '12px',
+              color: '#64748b',
+              marginBottom: '12px',
+              lineHeight: '1.5'
+            }}>
+              Yayın tarihi: {aktifYazi.tarih}
+            </p>
+          )}
+
+          <p style={{
+            fontSize: '0.95rem',
+            color: '#64748b',
+            fontStyle: 'italic',
             marginBottom: '20px',
             lineHeight: '1.5',
             borderLeft: '3px solid #cbd5e1',
