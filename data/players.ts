@@ -40,7 +40,7 @@ export const players: Player[] = [
   { id: 23, name: "İlkay", team: "Galatasaray", position: "OS", price: 5.5 },
   { id: 24, name: "Eyüp", team: "Galatasaray", position: "OS", price: 4.0 },
   { id: 25, name: "Can", team: "Galatasaray", position: "OS", price: 4.0 },
-  { id: 26, name: "Osimhen", team: "Galatasaray", position: "FV", price: 12.0 },
+  { id: 26, name: "Osimhen", team: "Galatasaray", position: "FV", price: 14.0 },
   { id: 27, name: "Deniz", team: "Galatasaray", position: "FV", price: 6.0 },
   { id: 28, name: "Berat", team: "Galatasaray", position: "FV", price: 4.0 },
 
