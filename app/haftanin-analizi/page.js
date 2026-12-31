@@ -37,7 +37,7 @@ const REHBER_DATA = {
     { isim: "Bayo", takim: "Samsunspor", fiyat: "6.5M" },
     { isim: "Borrelli", takim: "Rizespor", fiyat: "5M" },
     { isim: "Dju", takim: "Trabzonspor", fiyat: "9.5M" },
-    { isim: "Osimhen", rozet: "K", takim: "Galatasaray", fiyat: "12M" },
+    { isim: "Osimhen", rozet: "K", takim: "Galatasaray", fiyat: "14M" },
     { isim: "Shomurodov", takim: "Başakşehir", fiyat: "7.5M" }
   ]
 };
