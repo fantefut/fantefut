@@ -15,7 +15,7 @@ const REHBER_DATA = {
   ],
   "Defans": [
     { isim: "Tomasson", takim: "Samsunspor", fiyat: "4.5M" },
-    { isim: "Pina", takim: "Trabzonspor", fiyat: "5M" },
+    { isim: "Pina", takim: "Trabzonspor", fiyat: "6M" },
     { isim: "Mithat", takim: "Rizespor", fiyat: "4.5M" },
     { isim: "Davinson", takim: "Galatasaray", fiyat: "5.5M" },
     { isim: "Abdülkerim", takim: "Galatasaray", fiyat: "5.5M" },
@@ -26,17 +26,17 @@ const REHBER_DATA = {
   "Orta Saha": [
     { isim: "Coulibaly", rozet: "Y", takim: "Samsunspor", fiyat: "4.5M" },
     { isim: "Sekongo", takim: "Samsunspor", fiyat: "5.5M" },
-    { isim: "Salah", takim: "Trabzonspor", fiyat: "12M" },
+    { isim: "Salah", takim: "Trabzonspor", fiyat: "14M" },
     { isim: "Orkun", takim: "Beşiktaş", fiyat: "9M" },
-    { isim: "Muçi", takim: "Trabzonspor", fiyat: "8M" },
+    { isim: "Muçi", takim: "Trabzonspor", fiyat: "8.5M" },
     { isim: "Kzyridis", takim: "Çorum FK", fiyat: "5.5M" },
     { isim: "Laçi", takim: "Rizespor", fiyat: "6M" },
-    { isim: "Barış", takim: "Galatasaray", fiyat: "8.5M" }
+    { isim: "Barış", takim: "Galatasaray", fiyat: "9M" }
   ],
   "Forvet": [
     { isim: "Bayo", takim: "Samsunspor", fiyat: "6.5M" },
     { isim: "Borrelli", takim: "Rizespor", fiyat: "5M" },
-    { isim: "Dju", takim: "Trabzonspor", fiyat: "9.5M" },
+    { isim: "Dju", takim: "Trabzonspor", fiyat: "8M" },
     { isim: "Osimhen", rozet: "K", takim: "Galatasaray", fiyat: "14M" },
     { isim: "Shomurodov", takim: "Başakşehir", fiyat: "7.5M" }
   ]
